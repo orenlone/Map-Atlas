@@ -1,0 +1,6089 @@
+{
+  "continents": [
+    {
+      "key": "avarra",
+      "name": "Avarra",
+      "coastline": [
+        [
+          420.0,
+          50.0
+        ],
+        [
+          600.0,
+          90.0
+        ],
+        [
+          710.0,
+          160.0
+        ],
+        [
+          690.0,
+          250.0
+        ],
+        [
+          870.0,
+          310.0
+        ],
+        [
+          960.0,
+          385.0
+        ],
+        [
+          880.0,
+          430.0
+        ],
+        [
+          730.0,
+          400.0
+        ],
+        [
+          700.0,
+          500.0
+        ],
+        [
+          610.0,
+          600.0
+        ],
+        [
+          450.0,
+          700.0
+        ],
+        [
+          260.0,
+          670.0
+        ],
+        [
+          160.0,
+          560.0
+        ],
+        [
+          100.0,
+          420.0
+        ],
+        [
+          140.0,
+          290.0
+        ],
+        [
+          250.0,
+          230.0
+        ],
+        [
+          300.0,
+          130.0
+        ]
+      ],
+      "ridges": [
+        [
+          [
+            315.0,
+            160.0
+          ],
+          [
+            365.0,
+            200.0
+          ],
+          [
+            415.0,
+            250.0
+          ]
+        ]
+      ],
+      "rivers": [
+        [
+          [
+            440.0,
+            160.0
+          ],
+          [
+            460.0,
+            270.0
+          ]
+        ],
+        [
+          [
+            460.0,
+            270.0
+          ],
+          [
+            550.0,
+            365.0
+          ]
+        ],
+        [
+          [
+            460.0,
+            270.0
+          ],
+          [
+            420.0,
+            310.0
+          ],
+          [
+            440.0,
+            345.0
+          ],
+          [
+            490.0,
+            370.0
+          ],
+          [
+            550.0,
+            365.0
+          ]
+        ],
+        [
+          [
+            550.0,
+            365.0
+          ],
+          [
+            640.0,
+            460.0
+          ]
+        ],
+        [
+          [
+            550.0,
+            365.0
+          ],
+          [
+            390.0,
+            465.0
+          ]
+        ],
+        [
+          [
+            640.0,
+            460.0
+          ],
+          [
+            540.0,
+            455.0
+          ],
+          [
+            470.0,
+            475.0
+          ],
+          [
+            390.0,
+            465.0
+          ]
+        ],
+        [
+          [
+            390.0,
+            465.0
+          ],
+          [
+            290.0,
+            600.0
+          ],
+          [
+            265.0,
+            670.0
+          ],
+          [
+            264.878378,
+            670.77027
+          ]
+        ],
+        [
+          [
+            640.0,
+            460.0
+          ],
+          [
+            615.0,
+            530.0
+          ],
+          [
+            580.0,
+            595.0
+          ],
+          [
+            530.0,
+            650.0
+          ]
+        ]
+      ],
+      "regions": [
+        {
+          "kind": "Upland",
+          "profile_id": "plain",
+          "color": "#ddcca7",
+          "points": [
+            [
+              345,
+              100
+            ],
+            [
+              300,
+              130
+            ],
+            [
+              250,
+              230
+            ],
+            [
+              220,
+              246.363636
+            ],
+            [
+              220,
+              320
+            ],
+            [
+              650,
+              320
+            ],
+            [
+              650,
+              121.818182
+            ],
+            [
+              615.714286,
+              100
+            ]
+          ],
+          "holes": [],
+          "description": "Drier rolling upland and raised ground among the supplied neighboring terrain."
+        },
+        {
+          "kind": "Forest",
+          "profile_id": "forest",
+          "color": "#b0c5ac",
+          "points": [
+            [
+              450,
+              570
+            ],
+            [
+              450,
+              270
+            ],
+            [
+              176.666667,
+              270
+            ],
+            [
+              140,
+              290
+            ],
+            [
+              130,
+              322.5
+            ],
+            [
+              130,
+              490
+            ],
+            [
+              160,
+              560
+            ],
+            [
+              169.090909,
+              570
+            ]
+          ],
+          "holes": [],
+          "description": "Forest; use its supplied boundaries and ordinary physical terrain."
+        },
+        {
+          "kind": "Wetland",
+          "profile_id": "wetland",
+          "color": "#a8cfc1",
+          "points": [
+            [
+              330,
+              681.052632
+            ],
+            [
+              450,
+              700
+            ],
+            [
+              475,
+              620
+            ],
+            [
+              540,
+              535
+            ],
+            [
+              570,
+              460
+            ],
+            [
+              555,
+              390
+            ],
+            [
+              630,
+              355
+            ],
+            [
+              700,
+              300
+            ],
+            [
+              330,
+              300
+            ]
+          ],
+          "holes": [],
+          "description": "Wetland; use its supplied boundaries and ordinary physical terrain."
+        },
+        {
+          "kind": "Wetland",
+          "profile_id": "wetland",
+          "color": "#a8cfc1",
+          "points": [
+            [
+              840,
+              300
+            ],
+            [
+              700,
+              300
+            ],
+            [
+              870,
+              310
+            ]
+          ],
+          "holes": [],
+          "description": "Wetland; use its supplied boundaries and ordinary physical terrain."
+        },
+        {
+          "kind": "Forest",
+          "profile_id": "forest",
+          "color": "#b0c5ac",
+          "points": [
+            [
+              400,
+              430
+            ],
+            [
+              580,
+              430
+            ],
+            [
+              580,
+              260
+            ],
+            [
+              400,
+              260
+            ]
+          ],
+          "holes": [],
+          "description": "Forest; use its supplied boundaries and ordinary physical terrain."
+        },
+        {
+          "kind": "Coastal woodland hills",
+          "profile_id": "coastal_woodland_hills",
+          "color": "#b5bd86",
+          "points": [
+            [
+              700,
+              300
+            ],
+            [
+              630,
+              355
+            ],
+            [
+              555,
+              390
+            ],
+            [
+              570,
+              460
+            ],
+            [
+              540,
+              535
+            ],
+            [
+              475,
+              620
+            ],
+            [
+              450,
+              700
+            ],
+            [
+              610,
+              600
+            ],
+            [
+              700,
+              500
+            ],
+            [
+              730,
+              400
+            ],
+            [
+              880,
+              430
+            ],
+            [
+              960,
+              385
+            ],
+            [
+              870,
+              310
+            ]
+          ],
+          "holes": [],
+          "description": "Coastal woodland hills; use its supplied boundaries and ordinary physical terrain."
+        }
+      ],
+      "hubs": [
+        {
+          "name": "Dawnmere",
+          "position": [
+            490.0,
+            320.0
+          ]
+        },
+        {
+          "name": "Bellwater",
+          "position": [
+            630.0,
+            480.0
+          ]
+        }
+      ],
+      "sites": [
+        {
+          "name": "Fen Lantern / T08",
+          "position": [
+            850.0,
+            370.0
+          ]
+        },
+        {
+          "name": "Sedge Neck to The Vael",
+          "position": [
+            755.0,
+            395.0
+          ]
+        },
+        {
+          "name": "Dry ridges / forest enclaves",
+          "position": [
+            330.0,
+            235.0
+          ]
+        },
+        {
+          "name": "Orchard islands",
+          "position": [
+            470.0,
+            430.0
+          ]
+        },
+        {
+          "name": "Brackish steps / locathah homes",
+          "position": [
+            500.0,
+            580.0
+          ]
+        },
+        {
+          "name": "Foothill gardens",
+          "position": [
+            245.0,
+            510.0
+          ]
+        },
+        {
+          "id": "A-SE-CAVE",
+          "name": "Cave entrance",
+          "position": [
+            690.0,
+            390.0
+          ],
+          "description": "One small opening on the inland northern rocky slope of the amended hills; no giant portal or additional northern caves.",
+          "access": "overland foot track",
+          "register_scope": "descriptive terrain site; not another S-series settlement"
+        },
+        {
+          "id": "A-SE-RUINS",
+          "name": "Ruins",
+          "position": [
+            840.0,
+            377.0
+          ],
+          "description": "Small broken stonework on the eastern low ridge, not a large castle.",
+          "access": "overland foot track",
+          "register_scope": "descriptive terrain site; not another S-series settlement"
+        },
+        {
+          "id": "A-SE-BONES",
+          "name": "Bone yard",
+          "position": [
+            610.0,
+            570.0
+          ],
+          "description": "Scattered pale remains in the sheltered southern hollow; no enormous skull icon.",
+          "access": "overland foot track",
+          "register_scope": "descriptive terrain site; not another S-series settlement"
+        },
+        {
+          "id": "A-SE-CEMETERY",
+          "name": "Cemetery",
+          "position": [
+            590.0,
+            605.0
+          ],
+          "description": "Modest old burial site, tiny at continent scale.",
+          "access": "overland foot track",
+          "register_scope": "descriptive terrain site; not another S-series settlement"
+        }
+      ],
+      "notes": [
+        "Broad western leaf, central river islands, and an eastern partly drowned Sedge Neck toward The Vael.",
+        "Low northwest ridges divide drainage; most country is river plain, not alpine mountain.",
+        "Central freshwater channels divide and rejoin around raised gravel/orchard islands.",
+        "Southern and western low reaches retain brackish reeds; the southeast is connected wild coastal woodland hills.",
+        "Cave, ruins, bone yard and cemetery use continuous overland tracks without routine boat transfers.",
+        "Boats are ordinary lowland transport; the Sedge Neck warded path is seasonal and has boat/airship alternatives."
+      ],
+      "map_specification": {
+        "schema_version": 1,
+        "map": {
+          "name": "Avarra",
+          "purpose": "regional",
+          "scale_tier": "landmass",
+          "frame": {
+            "width": 1200,
+            "height": 800,
+            "units": "schematic"
+          },
+          "extent": {
+            "mode": "full_landmass"
+          },
+          "background_profile_id": "water"
+        },
+        "geometry": {
+          "features": [
+            {
+              "id": "avarra_land",
+              "kind": "land",
+              "profile_id": "plain",
+              "description": "Leaf-shaped mainland with an eastern Sedge Neck projection and generous ocean margins. Preserve the coastline and the central river-island divisions. The southeast is connected coastal country, not a fragmented delta maze.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    520,
+                    75
+                  ],
+                  [
+                    700,
+                    115
+                  ],
+                  [
+                    810,
+                    185
+                  ],
+                  [
+                    790,
+                    275
+                  ],
+                  [
+                    970,
+                    335
+                  ],
+                  [
+                    1060,
+                    410
+                  ],
+                  [
+                    980,
+                    455
+                  ],
+                  [
+                    830,
+                    425
+                  ],
+                  [
+                    800,
+                    525
+                  ],
+                  [
+                    710,
+                    625
+                  ],
+                  [
+                    550,
+                    725
+                  ],
+                  [
+                    360,
+                    695
+                  ],
+                  [
+                    260,
+                    585
+                  ],
+                  [
+                    200,
+                    445
+                  ],
+                  [
+                    240,
+                    315
+                  ],
+                  [
+                    350,
+                    255
+                  ],
+                  [
+                    400,
+                    155
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "terrain_0",
+              "kind": "terrain",
+              "profile_id": "plain",
+              "description": "Low drier inland foothills and gravel ridges, not a high snow-covered mountain chain.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    445,
+                    125
+                  ],
+                  [
+                    400,
+                    155
+                  ],
+                  [
+                    350,
+                    255
+                  ],
+                  [
+                    320,
+                    271.363636
+                  ],
+                  [
+                    320,
+                    345
+                  ],
+                  [
+                    750,
+                    345
+                  ],
+                  [
+                    750,
+                    146.818182
+                  ],
+                  [
+                    715.714286,
+                    125
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "terrain_1",
+              "kind": "biome",
+              "profile_id": "forest",
+              "description": "Retained western/inland woodland; protect river channels and keep settlements tiny.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    550,
+                    595
+                  ],
+                  [
+                    550,
+                    295
+                  ],
+                  [
+                    276.666667,
+                    295
+                  ],
+                  [
+                    240,
+                    315
+                  ],
+                  [
+                    230,
+                    347.5
+                  ],
+                  [
+                    230,
+                    515
+                  ],
+                  [
+                    260,
+                    585
+                  ],
+                  [
+                    269.090909,
+                    595
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "terrain_2",
+              "kind": "biome",
+              "profile_id": "wetland",
+              "description": "Central and western floodplain, reeds and freshwater-to-brackish reaches; no coastal micro-island maze in the amended hills.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    430,
+                    706.052632
+                  ],
+                  [
+                    550,
+                    725
+                  ],
+                  [
+                    575,
+                    645
+                  ],
+                  [
+                    640,
+                    560
+                  ],
+                  [
+                    670,
+                    485
+                  ],
+                  [
+                    655,
+                    415
+                  ],
+                  [
+                    730,
+                    380
+                  ],
+                  [
+                    800,
+                    325
+                  ],
+                  [
+                    430,
+                    325
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "terrain_2_2",
+              "kind": "biome",
+              "profile_id": "wetland",
+              "description": "Central and western floodplain, reeds and freshwater-to-brackish reaches; no coastal micro-island maze in the amended hills.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    940,
+                    325
+                  ],
+                  [
+                    800,
+                    325
+                  ],
+                  [
+                    970,
+                    335
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "terrain_3",
+              "kind": "biome",
+              "profile_id": "forest",
+              "description": "Retained western/inland woodland; protect river channels and keep settlements tiny.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    500,
+                    455
+                  ],
+                  [
+                    680,
+                    455
+                  ],
+                  [
+                    680,
+                    285
+                  ],
+                  [
+                    500,
+                    285
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "coastal_hills",
+              "kind": "terrain",
+              "profile_id": "coastal_woodland_hills",
+              "description": "Continuous wild wooded ridges, rocky coastal slopes, clearings and a few natural bays. Narrow simple drainage valleys. Maintain usable overland access to the four modest descriptive sites, without routine boat changes or artificial causeway chains.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    800,
+                    325
+                  ],
+                  [
+                    730,
+                    380
+                  ],
+                  [
+                    655,
+                    415
+                  ],
+                  [
+                    670,
+                    485
+                  ],
+                  [
+                    640,
+                    560
+                  ],
+                  [
+                    575,
+                    645
+                  ],
+                  [
+                    550,
+                    725
+                  ],
+                  [
+                    710,
+                    625
+                  ],
+                  [
+                    800,
+                    525
+                  ],
+                  [
+                    830,
+                    425
+                  ],
+                  [
+                    980,
+                    455
+                  ],
+                  [
+                    1060,
+                    410
+                  ],
+                  [
+                    970,
+                    335
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "northwest_ridge",
+              "kind": "ridge",
+              "description": "Low interior ridge dividing drainage; avoid tall alpine peaks.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    415,
+                    185
+                  ],
+                  [
+                    465,
+                    225
+                  ],
+                  [
+                    515,
+                    275
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "principal_channels",
+              "kind": "water",
+              "profile_id": "water",
+              "description": "Principal channels split and rejoin around stable central islands. Two simple broad mouths; do not invent extra southeastern distributaries.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    388.283939,
+                    623.972802
+                  ],
+                  [
+                    363.116516,
+                    694.327327
+                  ],
+                  [
+                    366.883484,
+                    695.672673
+                  ],
+                  [
+                    391.783702,
+                    625.952062
+                  ],
+                  [
+                    490.911522,
+                    492.129505
+                  ],
+                  [
+                    569.952622,
+                    501.999439
+                  ],
+                  [
+                    640.230949,
+                    482.014046
+                  ],
+                  [
+                    737.210903,
+                    486.863044
+                  ],
+                  [
+                    713.167372,
+                    554.184932
+                  ],
+                  [
+                    678.355255,
+                    618.836006
+                  ],
+                  [
+                    628.52012,
+                    673.654654
+                  ],
+                  [
+                    630,
+                    675
+                  ],
+                  [
+                    636.259397,
+                    671.087877
+                  ],
+                  [
+                    681.760942,
+                    620.9482
+                  ],
+                  [
+                    716.827413,
+                    555.812749
+                  ],
+                  [
+                    741.883484,
+                    485.672673
+                  ],
+                  [
+                    740,
+                    485
+                  ],
+                  [
+                    741.451905,
+                    483.624511
+                  ],
+                  [
+                    561.861264,
+                    294.056611
+                  ],
+                  [
+                    541.96774,
+                    184.642229
+                  ],
+                  [
+                    538.03226,
+                    185.357771
+                  ],
+                  [
+                    557.844805,
+                    294.326768
+                  ],
+                  [
+                    518.585786,
+                    333.585786
+                  ],
+                  [
+                    518.033505,
+                    334.635448
+                  ],
+                  [
+                    518.172842,
+                    335.813323
+                  ],
+                  [
+                    538.625569,
+                    371.452907
+                  ],
+                  [
+                    589.105573,
+                    396.788854
+                  ],
+                  [
+                    590.166091,
+                    396.993092
+                  ],
+                  [
+                    641.940749,
+                    392.678537
+                  ],
+                  [
+                    488.940002,
+                    488.304003
+                  ],
+                  [
+                    490,
+                    490
+                  ],
+                  [
+                    488.392886,
+                    488.809545
+                  ]
+                ],
+                "holes": [
+                  [
+                    [
+                      649.672989,
+                      392.562877
+                    ],
+                    [
+                      735.116576,
+                      482.75333
+                    ],
+                    [
+                      639.881148,
+                      478.003535
+                    ],
+                    [
+                      569.843037,
+                      497.964815
+                    ],
+                    [
+                      495.83208,
+                      488.713446
+                    ]
+                  ],
+                  [
+                    [
+                      645.6844,
+                      388.352701
+                    ],
+                    [
+                      590.392804,
+                      392.960334
+                    ],
+                    [
+                      541.436049,
+                      368.481956
+                    ],
+                    [
+                      522.494384,
+                      335.334043
+                    ],
+                    [
+                      559.961262,
+                      297.867166
+                    ]
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "headwater",
+              "kind": "junction",
+              "profile_id": "water",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  540,
+                  185
+                ]
+              }
+            },
+            {
+              "id": "upper_split",
+              "kind": "junction",
+              "profile_id": "water",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  560,
+                  295
+                ]
+              }
+            },
+            {
+              "id": "central_join",
+              "kind": "junction",
+              "profile_id": "water",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  650,
+                  390
+                ]
+              }
+            },
+            {
+              "id": "main_split",
+              "kind": "junction",
+              "profile_id": "water",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  740,
+                  485
+                ]
+              }
+            },
+            {
+              "id": "western_join",
+              "kind": "junction",
+              "profile_id": "water",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  490,
+                  490
+                ]
+              }
+            },
+            {
+              "id": "western_mouth",
+              "kind": "junction",
+              "profile_id": "water",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  365,
+                  695
+                ]
+              }
+            },
+            {
+              "id": "southern_mouth",
+              "kind": "junction",
+              "profile_id": "water",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  630,
+                  675
+                ]
+              }
+            },
+            {
+              "id": "headwaters",
+              "kind": "river",
+              "width": 2.5,
+              "description": "Downstream principal channel, narrow at continent scale. Guide junction dots are not buildings.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    540,
+                    185
+                  ],
+                  [
+                    560,
+                    295
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "central_river",
+              "kind": "river",
+              "width": 2.5,
+              "description": "Downstream principal channel, narrow at continent scale. Guide junction dots are not buildings.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    560,
+                    295
+                  ],
+                  [
+                    650,
+                    390
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "dawnmere_channel",
+              "kind": "river",
+              "width": 2.5,
+              "description": "Downstream principal channel, narrow at continent scale. Guide junction dots are not buildings.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    560,
+                    295
+                  ],
+                  [
+                    520,
+                    335
+                  ],
+                  [
+                    540,
+                    370
+                  ],
+                  [
+                    590,
+                    395
+                  ],
+                  [
+                    650,
+                    390
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "main_river",
+              "kind": "river",
+              "width": 2.5,
+              "description": "Downstream principal channel, narrow at continent scale. Guide junction dots are not buildings.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    650,
+                    390
+                  ],
+                  [
+                    740,
+                    485
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "western_channel",
+              "kind": "river",
+              "width": 2.5,
+              "description": "Downstream principal channel, narrow at continent scale. Guide junction dots are not buildings.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    650,
+                    390
+                  ],
+                  [
+                    490,
+                    490
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "orchard_channel",
+              "kind": "river",
+              "width": 2.5,
+              "description": "Downstream principal channel, narrow at continent scale. Guide junction dots are not buildings.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    740,
+                    485
+                  ],
+                  [
+                    640,
+                    480
+                  ],
+                  [
+                    570,
+                    500
+                  ],
+                  [
+                    490,
+                    490
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "western_outlet",
+              "kind": "river",
+              "width": 2.5,
+              "description": "Downstream principal channel, narrow at continent scale. Guide junction dots are not buildings.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    490,
+                    490
+                  ],
+                  [
+                    390,
+                    625
+                  ],
+                  [
+                    365,
+                    695
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "southern_outlet",
+              "kind": "river",
+              "width": 2.5,
+              "description": "Downstream principal channel, narrow at continent scale. Guide junction dots are not buildings.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    740,
+                    485
+                  ],
+                  [
+                    715,
+                    555
+                  ],
+                  [
+                    680,
+                    620
+                  ],
+                  [
+                    630,
+                    675
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "dawnmere",
+              "kind": "site",
+              "name": "Dawnmere",
+              "description": "H3: charter hall, orchard court, several merchant houses and a landing. Tiny roof cluster at continent scale, not a sprawling city.",
+              "physical_support": "Raised inland island above ordinary floodwater.",
+              "importance": "regional",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  590,
+                  345
+                ]
+              }
+            },
+            {
+              "id": "bellwater",
+              "kind": "site",
+              "name": "Bellwater",
+              "description": "H4: two piers, six stilt houses, workshop hall and market boat. Tiny riverside cluster.",
+              "physical_support": "Freshwater-to-brackish transition, riverside stilt platforms.",
+              "importance": "regional",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  730,
+                  505
+                ]
+              }
+            },
+            {
+              "id": "fen_lantern",
+              "kind": "site",
+              "name": "Fen Lantern",
+              "description": "S061/T08: one mast, raised waiting platform and keeper room. A small transfer stop, not an airport.",
+              "physical_support": "Raised ground by the Sedge Neck approach.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  950,
+                  395
+                ]
+              }
+            },
+            {
+              "id": "sedge_neck",
+              "kind": "site",
+              "name": "Sedge Neck",
+              "description": "Eastern partly drowned approach and warded marsh path toward The Vael, beyond this continent sheet. Do not add another continent in the ocean margin.",
+              "physical_support": "Shallow marsh country along the eastern projection.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  855,
+                  420
+                ]
+              }
+            },
+            {
+              "id": "dry_ridges",
+              "kind": "site",
+              "name": "Dry ridges and woodland enclaves",
+              "description": "Small enclaves on drier gravel ridges.",
+              "physical_support": "Supplied local landform and flood-safe ground.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  430,
+                  260
+                ]
+              }
+            },
+            {
+              "id": "orchard_islands",
+              "kind": "site",
+              "name": "Orchard Islands",
+              "description": "Stable raised islands and compact orchards; no continent-wide farmland.",
+              "physical_support": "Supplied local landform and flood-safe ground.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  570,
+                  455
+                ]
+              }
+            },
+            {
+              "id": "brackish_steps",
+              "kind": "site",
+              "name": "Brackish Steps",
+              "description": "Tiny waterside steps for river/tidal households.",
+              "physical_support": "Supplied local landform and flood-safe ground.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  600,
+                  605
+                ]
+              }
+            },
+            {
+              "id": "foothill_gardens",
+              "kind": "site",
+              "name": "Foothill Gardens",
+              "description": "Small garden clearings subordinate to wild foothill terrain.",
+              "physical_support": "Supplied local landform and flood-safe ground.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  345,
+                  535
+                ]
+              }
+            },
+            {
+              "id": "mainland_approach",
+              "kind": "site",
+              "name": "Mainland path approach",
+              "description": "Unmarked meeting of overland tracks, not a settlement.",
+              "physical_support": "Continuous mainland.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  760,
+                  415
+                ]
+              }
+            },
+            {
+              "id": "cave",
+              "kind": "site",
+              "name": "Cave entrance",
+              "description": "One small opening on the inland northern rocky slope of the amended hills; no giant portal or additional northern caves.",
+              "physical_support": "Rocky hillside reached on foot.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  790,
+                  415
+                ]
+              }
+            },
+            {
+              "id": "ruins",
+              "kind": "site",
+              "name": "Ruins",
+              "description": "Small broken stonework on the eastern low ridge, not a large castle.",
+              "physical_support": "Low rocky ridge and winding track.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  940,
+                  402
+                ]
+              }
+            },
+            {
+              "id": "bone_yard",
+              "kind": "site",
+              "name": "Bone yard",
+              "description": "Scattered pale remains in the sheltered southern hollow; no enormous skull icon.",
+              "physical_support": "Natural sheltered ground reached on foot.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  710,
+                  595
+                ]
+              }
+            },
+            {
+              "id": "cemetery",
+              "kind": "site",
+              "name": "Cemetery",
+              "description": "Modest old burial site, tiny at continent scale.",
+              "physical_support": "Dry southeastern coastal high ground.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  690,
+                  630
+                ]
+              }
+            },
+            {
+              "id": "mainland_track",
+              "kind": "path",
+              "width": 0.9,
+              "description": "Fine overland track on connected hills, without routine boat changes or artificial causeway chains.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    760,
+                    415
+                  ],
+                  [
+                    790,
+                    415
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "eastern_track",
+              "kind": "path",
+              "width": 0.9,
+              "description": "Fine overland track on connected hills, without routine boat changes or artificial causeway chains.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    790,
+                    415
+                  ],
+                  [
+                    830,
+                    400
+                  ],
+                  [
+                    880,
+                    395
+                  ],
+                  [
+                    940,
+                    402
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "southern_track",
+              "kind": "path",
+              "width": 0.9,
+              "description": "Fine overland track on connected hills, without routine boat changes or artificial causeway chains.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    790,
+                    415
+                  ],
+                  [
+                    780,
+                    455
+                  ],
+                  [
+                    765,
+                    500
+                  ],
+                  [
+                    740,
+                    545
+                  ],
+                  [
+                    710,
+                    595
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "burial_track",
+              "kind": "path",
+              "width": 0.9,
+              "description": "Fine overland track on connected hills, without routine boat changes or artificial causeway chains.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    710,
+                    595
+                  ],
+                  [
+                    703,
+                    615
+                  ],
+                  [
+                    690,
+                    630
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "fen_access_track",
+              "kind": "path",
+              "width": 0.9,
+              "description": "Short dry-land connection between Fen Lantern and the eastern hill track; not a boat transfer.",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    950,
+                    395
+                  ],
+                  [
+                    940,
+                    402
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "register_s041",
+              "kind": "site",
+              "name": "The Unclaimed Floodgate",
+              "description": "One gatehouse controls irrigation between two Avarran islands. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  610.0,
+                  415.0
+                ]
+              }
+            },
+            {
+              "id": "register_s042",
+              "kind": "site",
+              "name": "The Floating Granary",
+              "description": "A single grain barge moves between orchard islands when water rises. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  570.0,
+                  455.0
+                ]
+              }
+            },
+            {
+              "id": "register_s043",
+              "kind": "site",
+              "name": "The Deep Steps",
+              "description": "Six submerged stairs descend beside a Bellwater trading platform. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  730.0,
+                  505.0
+                ]
+              }
+            },
+            {
+              "id": "register_s044",
+              "kind": "site",
+              "name": "The Reed Advocate's House",
+              "description": "One dry-room cottage stores copies of local flood agreements. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  585.0,
+                  340.0
+                ]
+              }
+            },
+            {
+              "id": "register_s045",
+              "kind": "site",
+              "name": "The Orchard on Stilts",
+              "description": "Twelve dwarf-grown fruit trees stand in elevated planting boxes on a small raised ridge. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  580.0,
+                  445.0
+                ]
+              }
+            },
+            {
+              "id": "register_s046",
+              "kind": "site",
+              "name": "The Glass Minnow Workshop",
+              "description": "A gnome family builds tiny glass floats in one waterside shed to mark safe depths for boats. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  610.0,
+                  465.0
+                ]
+              }
+            },
+            {
+              "id": "register_s047",
+              "kind": "site",
+              "name": "The Dry Witness Stone",
+              "description": "A stone platform remains above the highest ordinary flood and serves minotaur households as a place for public testimony. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  560.0,
+                  445.0
+                ]
+              }
+            },
+            {
+              "id": "register_s048",
+              "kind": "site",
+              "name": "The Night Market Boat",
+              "description": "One lantern-lit barge visits three communities after working hours, carrying food, tools, and news. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  600.0,
+                  495.0
+                ]
+              }
+            },
+            {
+              "id": "register_s049",
+              "kind": "site",
+              "name": "The Waterlily Infirmary",
+              "description": "Two rooms above a warm backwater house a water genasi healer and visiting assistants. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  635.0,
+                  480.0
+                ]
+              }
+            },
+            {
+              "id": "register_s050",
+              "kind": "site",
+              "name": "The Empty Wedding Island",
+              "description": "A gazebo and four fruit trees occupy an island shared for marriage ceremonies among neighboring halfling communities. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  575.0,
+                  370.0
+                ]
+              }
+            },
+            {
+              "id": "register_s051",
+              "kind": "site",
+              "name": "The Bell Beneath the Eel Run",
+              "description": "An underwater bell hangs under a footbridge on a locathah spawning route. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  590.0,
+                  427.5
+                ]
+              }
+            },
+            {
+              "id": "register_s052",
+              "kind": "site",
+              "name": "The Rain Ledger",
+              "description": "A halfling record keeper's hut contains flood measurements on hanging copper leaves. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  600.0,
+                  330.0
+                ]
+              }
+            },
+            {
+              "id": "register_s053",
+              "kind": "site",
+              "name": "The Candle Duck Landing",
+              "description": "A single reed landing hosts a seasonal lantern release tended by forest gnome families. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  560.0,
+                  400.0
+                ]
+              }
+            },
+            {
+              "id": "register_s054",
+              "kind": "site",
+              "name": "The Borrowing Shrine",
+              "description": "A small shrine on a raised path lends dry cloaks and tools under a customary promise of return. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  775.0,
+                  345.0
+                ]
+              }
+            },
+            {
+              "id": "register_s055",
+              "kind": "site",
+              "name": "The Rootwater School",
+              "description": "One classroom sits between a gnome ridge village and water genasi homes, teaching children to read both current marks and dry-land signs. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  455.0,
+                  380.0
+                ]
+              }
+            },
+            {
+              "id": "register_s056",
+              "kind": "site",
+              "name": "The Tethered Raincloud",
+              "description": "A tiny vegetable plot beneath a bound cloud belongs to a fire genasi household that settled in Avarra through marriage. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  420.0,
+                  280.0
+                ]
+              }
+            },
+            {
+              "id": "register_s057",
+              "kind": "site",
+              "name": "The Oath Ferry",
+              "description": "Two boats share one ferry shed maintained by hobgoblin and halfling households. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  600.0,
+                  425.0
+                ]
+              }
+            },
+            {
+              "id": "register_s058",
+              "kind": "site",
+              "name": "The Stone Seed Garden",
+              "description": "Earth genasi gardeners maintain a plot of porous stones that shelter young marsh plants. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  545.0,
+                  530.0
+                ]
+              }
+            },
+            {
+              "id": "register_s059",
+              "kind": "site",
+              "name": "The Heron Stage",
+              "description": "A small performance platform stands where three channels meet, maintained by changeling and halfling storytellers as a common gathering place. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  650.0,
+                  390.0
+                ]
+              }
+            },
+            {
+              "id": "register_s060",
+              "kind": "site",
+              "name": "The Last Dry Bed",
+              "description": "A six-bunk refuge occupies an old ridge tower above the marsh. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  740.0,
+                  360.0
+                ]
+              }
+            },
+            {
+              "id": "register_s062",
+              "kind": "site",
+              "name": "The Sedge Neck Toll Mat",
+              "description": "A woven reed causeway crosses one flooded reach between Avarra and The Vael. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  1000.0,
+                  410.0
+                ]
+              }
+            },
+            {
+              "id": "register_s063",
+              "kind": "site",
+              "name": "The Two-Water Tea House",
+              "description": "A single house straddles a fresh spring and a brackish channel, serving travelers from land and submerged settlements. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  660.0,
+                  555.0
+                ]
+              }
+            },
+            {
+              "id": "register_s064",
+              "kind": "site",
+              "name": "The Reed Letter Rack",
+              "description": "A covered rack above the marsh holds sealed messages awaiting households that travel seasonally. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  880.0,
+                  390.0
+                ]
+              }
+            },
+            {
+              "id": "register_s065",
+              "kind": "site",
+              "name": "The Sleeping Barge Shrine",
+              "description": "One beached cargo hull houses a locathah and water genasi remembrance place, accessible from water and land. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  615.0,
+                  580.0
+                ]
+              }
+            },
+            {
+              "id": "register_s066",
+              "kind": "site",
+              "name": "The Waxwing Orchard",
+              "description": "A small orchard on Avarra's dry foothills supports a halfling household that trades grafts rather than whole fruit trees. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  345.0,
+                  535.0
+                ]
+              }
+            },
+            {
+              "id": "register_s067",
+              "kind": "site",
+              "name": "The Red Thread Causeway",
+              "description": "One narrow path uses woven markers to cross ground that shifts under the Shroud. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  920.0,
+                  395.0
+                ]
+              }
+            },
+            {
+              "id": "register_s068",
+              "kind": "site",
+              "name": "The Driftwood Court",
+              "description": "A roofless ring of benches on a gravel island hosts meetings between minotaur causeway households and locathah channelside communities. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  570.0,
+                  465.0
+                ]
+              }
+            },
+            {
+              "id": "register_s069",
+              "kind": "site",
+              "name": "The Hollow Reeve's Tree",
+              "description": "A single inhabited tree and a public notice board serve a forest gnome woodland enclave. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  430.0,
+                  260.0
+                ]
+              }
+            },
+            {
+              "id": "register_s070",
+              "kind": "site",
+              "name": "The Far-bank Kitchen",
+              "description": "One communal kitchen feeds seasonal route crews at Avarra's channel edge. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  1040.0,
+                  410.0
+                ]
+              }
+            },
+            {
+              "id": "register_s071",
+              "kind": "site",
+              "name": "The Paired Mile Shelters",
+              "description": "Two matching stone huts stand on opposite shores of the Vael-Avarra crossing, each kept by a different household. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  1045.0,
+                  410.0
+                ]
+              }
+            },
+            {
+              "id": "register_s072",
+              "kind": "site",
+              "name": "The Empty Pilot's Chair",
+              "description": "A chair and a wind gauge stand on an exposed headland used for ship-to-ship pilot transfers. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  1030.0,
+                  410.0
+                ]
+              }
+            },
+            {
+              "id": "register_s073",
+              "kind": "site",
+              "name": "The Border Seedhouse",
+              "description": "One stone seed store at the landmass crossing preserves crops exchanged before the Shattering. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  1010.0,
+                  400.0
+                ]
+              }
+            },
+            {
+              "id": "register_s074",
+              "kind": "site",
+              "name": "The Quiet Keel Anchorage",
+              "description": "Three mooring posts in a sheltered inlet hold airships grounded for repairs. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  985.0,
+                  430.0
+                ]
+              }
+            }
+          ],
+          "connections": [
+            {
+              "id": "drain_headwaters",
+              "kind": "drainage",
+              "directed": true,
+              "from": "headwater",
+              "to": "upper_split",
+              "via": "headwaters"
+            },
+            {
+              "id": "drain_central_river",
+              "kind": "drainage",
+              "directed": true,
+              "from": "upper_split",
+              "to": "central_join",
+              "via": "central_river"
+            },
+            {
+              "id": "drain_dawnmere_channel",
+              "kind": "drainage",
+              "directed": true,
+              "from": "upper_split",
+              "to": "central_join",
+              "via": "dawnmere_channel"
+            },
+            {
+              "id": "drain_main_river",
+              "kind": "drainage",
+              "directed": true,
+              "from": "central_join",
+              "to": "main_split",
+              "via": "main_river"
+            },
+            {
+              "id": "drain_western_channel",
+              "kind": "drainage",
+              "directed": true,
+              "from": "central_join",
+              "to": "western_join",
+              "via": "western_channel"
+            },
+            {
+              "id": "drain_orchard_channel",
+              "kind": "drainage",
+              "directed": true,
+              "from": "main_split",
+              "to": "western_join",
+              "via": "orchard_channel"
+            },
+            {
+              "id": "drain_western_outlet",
+              "kind": "drainage",
+              "directed": true,
+              "from": "western_join",
+              "to": "western_mouth",
+              "via": "western_outlet"
+            },
+            {
+              "id": "drain_southern_outlet",
+              "kind": "drainage",
+              "directed": true,
+              "from": "main_split",
+              "to": "southern_mouth",
+              "via": "southern_outlet"
+            },
+            {
+              "id": "access_mainland_track",
+              "kind": "access",
+              "directed": false,
+              "from": "mainland_approach",
+              "to": "cave",
+              "via": "mainland_track"
+            },
+            {
+              "id": "access_eastern_track",
+              "kind": "access",
+              "directed": false,
+              "from": "cave",
+              "to": "ruins",
+              "via": "eastern_track"
+            },
+            {
+              "id": "access_southern_track",
+              "kind": "access",
+              "directed": false,
+              "from": "cave",
+              "to": "bone_yard",
+              "via": "southern_track"
+            },
+            {
+              "id": "access_burial_track",
+              "kind": "access",
+              "directed": false,
+              "from": "bone_yard",
+              "to": "cemetery",
+              "via": "burial_track"
+            },
+            {
+              "id": "access_fen_track",
+              "from": "fen_lantern",
+              "to": "ruins",
+              "via": "fen_access_track",
+              "kind": "access",
+              "directed": false
+            }
+          ],
+          "constraints": [
+            {
+              "type": "contains",
+              "a": "avarra_land",
+              "b": "mainland_track"
+            },
+            {
+              "type": "disjoint",
+              "a": "mainland_track",
+              "b": "principal_channels"
+            },
+            {
+              "type": "contains",
+              "a": "avarra_land",
+              "b": "eastern_track"
+            },
+            {
+              "type": "disjoint",
+              "a": "eastern_track",
+              "b": "principal_channels"
+            },
+            {
+              "type": "contains",
+              "a": "avarra_land",
+              "b": "southern_track"
+            },
+            {
+              "type": "disjoint",
+              "a": "southern_track",
+              "b": "principal_channels"
+            },
+            {
+              "type": "contains",
+              "a": "avarra_land",
+              "b": "burial_track"
+            },
+            {
+              "type": "disjoint",
+              "a": "burial_track",
+              "b": "principal_channels"
+            },
+            {
+              "type": "contains",
+              "a": "coastal_hills",
+              "b": "mainland_approach"
+            },
+            {
+              "type": "contains",
+              "a": "coastal_hills",
+              "b": "cave"
+            },
+            {
+              "type": "contains",
+              "a": "coastal_hills",
+              "b": "ruins"
+            },
+            {
+              "type": "contains",
+              "a": "coastal_hills",
+              "b": "bone_yard"
+            },
+            {
+              "type": "contains",
+              "a": "coastal_hills",
+              "b": "cemetery"
+            },
+            {
+              "type": "connected",
+              "a": "mainland_approach",
+              "b": "ruins"
+            },
+            {
+              "type": "connected",
+              "a": "mainland_approach",
+              "b": "bone_yard"
+            },
+            {
+              "type": "connected",
+              "a": "mainland_approach",
+              "b": "cemetery"
+            },
+            {
+              "type": "north_of",
+              "a": "cave",
+              "b": "bone_yard"
+            },
+            {
+              "type": "connected",
+              "a": "fen_lantern",
+              "b": "cave"
+            }
+          ],
+          "profile_definitions": [
+            {
+              "id": "coastal_woodland_hills",
+              "description": "Connected wild maritime woodland hills from the current southeast amendment; a physical profile, not a named-continent preset.",
+              "environment": {
+                "geologicalSubstrate": "Rocky slopes and low wooded ridges; lithology not specified in the Atlas.",
+                "hydrologicBehavior": "Narrow simple outlets and connected overland ground, without a fragmented coastal delta.",
+                "climateEnergyBalance": "Existing wooded coastal conditions; no measured climate supplied. No new snow, desert or magical anomaly.",
+                "biologicalStructure": "Wooded ridges, ordinary understory, grassy clearings and exposed rock; mostly wild land.",
+                "faunalCapacity": "No specific fauna prescribed; do not add decorative monster or animal landmarks.",
+                "resourcesGeochemistry": "Woodland and rock; no new mineral deposits or industrial districts specified.",
+                "stabilityAndEcotones": "Route-bearing coastal slopes grade into central waterlands and a few bays."
+              }
+            }
+          ]
+        },
+        "presentation": {
+          "style_id": "ultima_fantasy",
+          "view": "pictorial",
+          "landmark_prominence": "geographic"
+        }
+      },
+      "paths": [
+        {
+          "id": "mainland_track",
+          "points": [
+            [
+              660,
+              390
+            ],
+            [
+              690,
+              390
+            ]
+          ]
+        },
+        {
+          "id": "eastern_track",
+          "points": [
+            [
+              690,
+              390
+            ],
+            [
+              730,
+              375
+            ],
+            [
+              780,
+              370
+            ],
+            [
+              840,
+              377
+            ]
+          ]
+        },
+        {
+          "id": "southern_track",
+          "points": [
+            [
+              690,
+              390
+            ],
+            [
+              680,
+              430
+            ],
+            [
+              665,
+              475
+            ],
+            [
+              640,
+              520
+            ],
+            [
+              610,
+              570
+            ]
+          ]
+        },
+        {
+          "id": "burial_track",
+          "points": [
+            [
+              610,
+              570
+            ],
+            [
+              603,
+              590
+            ],
+            [
+              590,
+              605
+            ]
+          ]
+        },
+        {
+          "id": "fen_access_track",
+          "points": [
+            [
+              850,
+              370
+            ],
+            [
+              840,
+              377
+            ]
+          ]
+        }
+      ],
+      "water_regions": [
+        {
+          "points": [
+            [
+              288.283939,
+              598.972802
+            ],
+            [
+              263.116516,
+              669.327327
+            ],
+            [
+              266.883484,
+              670.672673
+            ],
+            [
+              291.783702,
+              600.952062
+            ],
+            [
+              390.911522,
+              467.129505
+            ],
+            [
+              469.952622,
+              476.999439
+            ],
+            [
+              540.230949,
+              457.014046
+            ],
+            [
+              637.210903,
+              461.863044
+            ],
+            [
+              613.167372,
+              529.184932
+            ],
+            [
+              578.355255,
+              593.836006
+            ],
+            [
+              528.52012,
+              648.654654
+            ],
+            [
+              530,
+              650
+            ],
+            [
+              536.259397,
+              646.087877
+            ],
+            [
+              581.760942,
+              595.9482
+            ],
+            [
+              616.827413,
+              530.812749
+            ],
+            [
+              641.883484,
+              460.672673
+            ],
+            [
+              640,
+              460
+            ],
+            [
+              641.451905,
+              458.624511
+            ],
+            [
+              461.861264,
+              269.056611
+            ],
+            [
+              441.96774,
+              159.642229
+            ],
+            [
+              438.03226,
+              160.357771
+            ],
+            [
+              457.844805,
+              269.326768
+            ],
+            [
+              418.585786,
+              308.585786
+            ],
+            [
+              418.033505,
+              309.635448
+            ],
+            [
+              418.172842,
+              310.813323
+            ],
+            [
+              438.625569,
+              346.452907
+            ],
+            [
+              489.105573,
+              371.788854
+            ],
+            [
+              490.166091,
+              371.993092
+            ],
+            [
+              541.940749,
+              367.678537
+            ],
+            [
+              388.940002,
+              463.304003
+            ],
+            [
+              390,
+              465
+            ],
+            [
+              388.392886,
+              463.809545
+            ]
+          ],
+          "holes": [
+            [
+              [
+                549.672989,
+                367.562877
+              ],
+              [
+                635.116576,
+                457.75333
+              ],
+              [
+                539.881148,
+                453.003535
+              ],
+              [
+                469.843037,
+                472.964815
+              ],
+              [
+                395.83208,
+                463.713446
+              ]
+            ],
+            [
+              [
+                545.6844,
+                363.352701
+              ],
+              [
+                490.392804,
+                367.960334
+              ],
+              [
+                441.436049,
+                343.481956
+              ],
+              [
+                422.494384,
+                310.334043
+              ],
+              [
+                459.961262,
+                272.867166
+              ]
+            ]
+          ]
+        }
+      ],
+      "amendment_status": "Reconciled into current playable schematic geometry, 2026-12-03.",
+      "land_key": "avarra",
+      "coordinate_units": "schematic",
+      "geographic_status": "current playable atlas geometry",
+      "map_specification_status": "Current agent-prepared generic Map App input; changing presentation does not change geography."
+    },
+    {
+      "key": "serevain",
+      "name": "Serevain",
+      "coastline": [
+        [
+          250.0,
+          90.0
+        ],
+        [
+          400.0,
+          60.0
+        ],
+        [
+          550.0,
+          110.0
+        ],
+        [
+          680.0,
+          80.0
+        ],
+        [
+          820.0,
+          160.0
+        ],
+        [
+          910.0,
+          280.0
+        ],
+        [
+          930.0,
+          450.0
+        ],
+        [
+          840.0,
+          600.0
+        ],
+        [
+          710.0,
+          710.0
+        ],
+        [
+          530.0,
+          680.0
+        ],
+        [
+          380.0,
+          730.0
+        ],
+        [
+          240.0,
+          640.0
+        ],
+        [
+          130.0,
+          500.0
+        ],
+        [
+          100.0,
+          340.0
+        ],
+        [
+          160.0,
+          210.0
+        ]
+      ],
+      "ridges": [
+        [
+          [
+            330.0,
+            150.0
+          ],
+          [
+            395.0,
+            205.0
+          ],
+          [
+            455.0,
+            270.0
+          ],
+          [
+            485.0,
+            335.0
+          ]
+        ]
+      ],
+      "rivers": [
+        [
+          [
+            415.0,
+            140.0
+          ],
+          [
+            400.0,
+            165.0
+          ],
+          [
+            400.0,
+            190.0
+          ],
+          [
+            400.0,
+            215.0
+          ],
+          [
+            390.0,
+            250.0
+          ],
+          [
+            310.0,
+            350.0
+          ],
+          [
+            220.0,
+            500.0
+          ],
+          [
+            140.0,
+            500.0
+          ]
+        ],
+        [
+          [
+            385.0,
+            190.0
+          ],
+          [
+            270.0,
+            250.0
+          ],
+          [
+            170.0,
+            370.0
+          ],
+          [
+            140.0,
+            500.0
+          ]
+        ],
+        [
+          [
+            460.0,
+            380.0
+          ],
+          [
+            360.0,
+            510.0
+          ],
+          [
+            310.0,
+            665.0
+          ],
+          [
+            300.902527,
+            679.151625
+          ]
+        ]
+      ],
+      "regions": [
+        {
+          "kind": "Forest",
+          "color": "#b0c5ac",
+          "points": [
+            [
+              380.0,
+              190.0
+            ],
+            [
+              175.0,
+              190.0
+            ],
+            [
+              160.0,
+              210.0
+            ],
+            [
+              110.0,
+              318.333333
+            ],
+            [
+              110.0,
+              393.333333
+            ],
+            [
+              130.0,
+              500.0
+            ],
+            [
+              220.357143,
+              615.0
+            ],
+            [
+              380.0,
+              615.0
+            ]
+          ],
+          "description": "Forest; use its supplied boundaries and ordinary physical terrain."
+        },
+        {
+          "kind": "Mountain",
+          "color": "#bdb7b3",
+          "points": [
+            [
+              270.0,
+              420.0
+            ],
+            [
+              570.0,
+              420.0
+            ],
+            [
+              570.0,
+              105.384615
+            ],
+            [
+              550.0,
+              110.0
+            ],
+            [
+              520.0,
+              100.0
+            ],
+            [
+              270.0,
+              100.0
+            ]
+          ],
+          "description": "Mountain; use its supplied boundaries and ordinary physical terrain."
+        },
+        {
+          "kind": "Snow",
+          "color": "#e7edef",
+          "points": [
+            [
+              500.0,
+              260.0
+            ],
+            [
+              500.0,
+              110.0
+            ],
+            [
+              300.0,
+              110.0
+            ],
+            [
+              300.0,
+              260.0
+            ]
+          ],
+          "description": "Snow; use its supplied boundaries and ordinary physical terrain."
+        },
+        {
+          "kind": "Upland",
+          "color": "#ddcca7",
+          "points": [
+            [
+              485.0,
+              670.0
+            ],
+            [
+              757.272727,
+              670.0
+            ],
+            [
+              840.0,
+              600.0
+            ],
+            [
+              930.0,
+              450.0
+            ],
+            [
+              910.0,
+              280.0
+            ],
+            [
+              880.0,
+              240.0
+            ],
+            [
+              485.0,
+              240.0
+            ]
+          ],
+          "description": "Drier rolling upland and raised ground among the supplied neighboring terrain."
+        },
+        {
+          "kind": "Cavern margins",
+          "color": "#d4c6dd",
+          "points": [
+            [
+              545.0,
+              510.0
+            ],
+            [
+              545.0,
+              360.0
+            ],
+            [
+              420.0,
+              360.0
+            ],
+            [
+              420.0,
+              510.0
+            ]
+          ],
+          "description": "Cool inhabited basalt lava-tube/fracture caves beneath living surface hills. Show small access points and ordinary vegetation; this is not a purple blighted surface."
+        },
+        {
+          "kind": "Volcanic upland",
+          "color": "#ddcca7",
+          "points": [
+            [
+              660.0,
+              430.0
+            ],
+            [
+              660.0,
+              690.0
+            ],
+            [
+              733.636364,
+              690.0
+            ],
+            [
+              840.0,
+              600.0
+            ],
+            [
+              905.0,
+              491.666667
+            ],
+            [
+              905.0,
+              430.0
+            ]
+          ],
+          "description": "Old basalt/volcanic ridges and dry scrub/grass uplands, with localized warm seams only; not an enormous active volcanic wasteland."
+        }
+      ],
+      "hubs": [
+        {
+          "name": "Khar Dorum",
+          "position": [
+            395.0,
+            220.0
+          ]
+        },
+        {
+          "name": "Embercrown",
+          "position": [
+            690.0,
+            490.0
+          ]
+        }
+      ],
+      "sites": [
+        {
+          "name": "Salt Ladder / T11",
+          "position": [
+            210.0,
+            205.0
+          ]
+        },
+        {
+          "name": "Cool cavern margins",
+          "position": [
+            455.0,
+            400.0
+          ]
+        },
+        {
+          "name": "Escarpment villages",
+          "position": [
+            285.0,
+            355.0
+          ]
+        },
+        {
+          "name": "Spring compact terraces",
+          "position": [
+            640.0,
+            420.0
+          ]
+        },
+        {
+          "name": "Old volcanic ridges",
+          "position": [
+            780.0,
+            580.0
+          ]
+        },
+        {
+          "name": "Northern estuary approach",
+          "position": [
+            435.0,
+            100.0
+          ]
+        }
+      ],
+      "notes": [
+        "Outline: broad northern shoulder and estuary, steep western coast, wide southern foot, volcanic eastern promontories.",
+        "Highest ground lies inland of the northwestern escarpment. Snow persists by elevation.",
+        "Rain reaches western slopes; the inland rain shadow supports dry grasslands and cultivated terraces.",
+        "Mountain runoff supplies lake outlets, foothill channels, and the spring compact country.",
+        "Cinder ridges are old volcanic ground, with localized warm seams and active vents.",
+        "Cool basalt cavern margins support inhabited underground routes; the violet map tint marks caverns, not evil or blight."
+      ],
+      "water_regions": [
+        {
+          "id": "khar_dorum_source_lake",
+          "name": "Khar Dorum source lake",
+          "points": [
+            [
+              445.0,
+              190.0
+            ],
+            [
+              444.445975,
+              193.910862
+            ],
+            [
+              442.797543,
+              197.725425
+            ],
+            [
+              440.095294,
+              201.349762
+            ],
+            [
+              436.405765,
+              204.694631
+            ],
+            [
+              431.819805,
+              207.67767
+            ],
+            [
+              426.450336,
+              210.225425
+            ],
+            [
+              420.429572,
+              212.275163
+            ],
+            [
+              413.905765,
+              213.776413
+            ],
+            [
+              407.039551,
+              214.692209
+            ],
+            [
+              400.0,
+              215.0
+            ],
+            [
+              392.960449,
+              214.692209
+            ],
+            [
+              386.094235,
+              213.776413
+            ],
+            [
+              379.570428,
+              212.275163
+            ],
+            [
+              373.549664,
+              210.225425
+            ],
+            [
+              368.180195,
+              207.67767
+            ],
+            [
+              363.594235,
+              204.694631
+            ],
+            [
+              359.904706,
+              201.349762
+            ],
+            [
+              357.202457,
+              197.725425
+            ],
+            [
+              355.554025,
+              193.910862
+            ],
+            [
+              355.0,
+              190.0
+            ],
+            [
+              355.554025,
+              186.089138
+            ],
+            [
+              357.202457,
+              182.274575
+            ],
+            [
+              359.904706,
+              178.650238
+            ],
+            [
+              363.594235,
+              175.305369
+            ],
+            [
+              368.180195,
+              172.32233
+            ],
+            [
+              373.549664,
+              169.774575
+            ],
+            [
+              379.570428,
+              167.724837
+            ],
+            [
+              386.094235,
+              166.223587
+            ],
+            [
+              392.960449,
+              165.307791
+            ],
+            [
+              400.0,
+              165.0
+            ],
+            [
+              407.039551,
+              165.307791
+            ],
+            [
+              413.905765,
+              166.223587
+            ],
+            [
+              420.429572,
+              167.724837
+            ],
+            [
+              426.450336,
+              169.774575
+            ],
+            [
+              431.819805,
+              172.32233
+            ],
+            [
+              436.405765,
+              175.305369
+            ],
+            [
+              440.095294,
+              178.650238
+            ],
+            [
+              442.797543,
+              182.274575
+            ],
+            [
+              444.445975,
+              186.089138
+            ]
+          ],
+          "holes": []
+        }
+      ],
+      "land_key": "serevain",
+      "coordinate_units": "schematic",
+      "geographic_status": "current playable atlas geometry",
+      "map_specification": {
+        "schema_version": 1,
+        "map": {
+          "name": "Serevain",
+          "purpose": "regional",
+          "scale_tier": "landmass",
+          "frame": {
+            "width": 1200,
+            "height": 800,
+            "units": "schematic"
+          },
+          "extent": {
+            "mode": "full_landmass"
+          },
+          "background_profile_id": "water"
+        },
+        "geometry": {
+          "features": [
+            {
+              "id": "landmass",
+              "kind": "land",
+              "profile_id": "plain",
+              "description": "Current full continent outline; keep water beyond every coast.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    350.0,
+                    115.0
+                  ],
+                  [
+                    500.0,
+                    85.0
+                  ],
+                  [
+                    650.0,
+                    135.0
+                  ],
+                  [
+                    780.0,
+                    105.0
+                  ],
+                  [
+                    920.0,
+                    185.0
+                  ],
+                  [
+                    1010.0,
+                    305.0
+                  ],
+                  [
+                    1030.0,
+                    475.0
+                  ],
+                  [
+                    940.0,
+                    625.0
+                  ],
+                  [
+                    810.0,
+                    735.0
+                  ],
+                  [
+                    630.0,
+                    705.0
+                  ],
+                  [
+                    480.0,
+                    755.0
+                  ],
+                  [
+                    340.0,
+                    665.0
+                  ],
+                  [
+                    230.0,
+                    525.0
+                  ],
+                  [
+                    200.0,
+                    365.0
+                  ],
+                  [
+                    260.0,
+                    235.0
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "region_0",
+              "kind": "biome",
+              "profile_id": "forest",
+              "description": "Forest; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    480.0,
+                    215.0
+                  ],
+                  [
+                    275.0,
+                    215.0
+                  ],
+                  [
+                    260.0,
+                    235.0
+                  ],
+                  [
+                    210.0,
+                    343.333333
+                  ],
+                  [
+                    210.0,
+                    418.333333
+                  ],
+                  [
+                    230.0,
+                    525.0
+                  ],
+                  [
+                    320.357143,
+                    640.0
+                  ],
+                  [
+                    480.0,
+                    640.0
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "region_1",
+              "kind": "terrain",
+              "profile_id": "rock",
+              "description": "Mountain; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    370.0,
+                    445.0
+                  ],
+                  [
+                    670.0,
+                    445.0
+                  ],
+                  [
+                    670.0,
+                    130.384615
+                  ],
+                  [
+                    650.0,
+                    135.0
+                  ],
+                  [
+                    620.0,
+                    125.0
+                  ],
+                  [
+                    370.0,
+                    125.0
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "region_2",
+              "kind": "terrain",
+              "profile_id": "snow",
+              "description": "Snow; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    600.0,
+                    285.0
+                  ],
+                  [
+                    600.0,
+                    135.0
+                  ],
+                  [
+                    400.0,
+                    135.0
+                  ],
+                  [
+                    400.0,
+                    285.0
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "region_3",
+              "kind": "terrain",
+              "profile_id": "plain",
+              "description": "Drier rolling upland and raised ground among the supplied neighboring terrain. Retain its supplied land boundaries.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    585.0,
+                    695.0
+                  ],
+                  [
+                    857.272727,
+                    695.0
+                  ],
+                  [
+                    940.0,
+                    625.0
+                  ],
+                  [
+                    1030.0,
+                    475.0
+                  ],
+                  [
+                    1010.0,
+                    305.0
+                  ],
+                  [
+                    980.0,
+                    265.0
+                  ],
+                  [
+                    585.0,
+                    265.0
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "region_4",
+              "kind": "terrain",
+              "profile_id": "plain",
+              "description": "Cool inhabited basalt lava-tube/fracture caves beneath living surface hills. Show small access points and ordinary vegetation; this is not a purple blighted surface. Retain its supplied land boundaries.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    645.0,
+                    535.0
+                  ],
+                  [
+                    645.0,
+                    385.0
+                  ],
+                  [
+                    520.0,
+                    385.0
+                  ],
+                  [
+                    520.0,
+                    535.0
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "region_5",
+              "kind": "terrain",
+              "profile_id": "rock",
+              "description": "Old basalt/volcanic ridges and dry scrub/grass uplands, with localized warm seams only; not an enormous active volcanic wasteland. Retain its supplied land boundaries.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    760.0,
+                    455.0
+                  ],
+                  [
+                    760.0,
+                    715.0
+                  ],
+                  [
+                    833.636364,
+                    715.0
+                  ],
+                  [
+                    940.0,
+                    625.0
+                  ],
+                  [
+                    1005.0,
+                    516.666667
+                  ],
+                  [
+                    1005.0,
+                    455.0
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "lake_0",
+              "kind": "water",
+              "profile_id": "water",
+              "description": "Khar Dorum source lake",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    545.0,
+                    215.0
+                  ],
+                  [
+                    544.445975,
+                    218.910862
+                  ],
+                  [
+                    542.797543,
+                    222.725425
+                  ],
+                  [
+                    540.095294,
+                    226.349762
+                  ],
+                  [
+                    536.405765,
+                    229.694631
+                  ],
+                  [
+                    531.819805,
+                    232.67767
+                  ],
+                  [
+                    526.450336,
+                    235.225425
+                  ],
+                  [
+                    520.429572,
+                    237.275163
+                  ],
+                  [
+                    513.905765,
+                    238.776413
+                  ],
+                  [
+                    507.039551,
+                    239.692209
+                  ],
+                  [
+                    500.0,
+                    240.0
+                  ],
+                  [
+                    492.960449,
+                    239.692209
+                  ],
+                  [
+                    486.094235,
+                    238.776413
+                  ],
+                  [
+                    479.570428,
+                    237.275163
+                  ],
+                  [
+                    473.549664,
+                    235.225425
+                  ],
+                  [
+                    468.180195,
+                    232.67767
+                  ],
+                  [
+                    463.594235,
+                    229.694631
+                  ],
+                  [
+                    459.904706,
+                    226.349762
+                  ],
+                  [
+                    457.202457,
+                    222.725425
+                  ],
+                  [
+                    455.554025,
+                    218.910862
+                  ],
+                  [
+                    455.0,
+                    215.0
+                  ],
+                  [
+                    455.554025,
+                    211.089138
+                  ],
+                  [
+                    457.202457,
+                    207.274575
+                  ],
+                  [
+                    459.904706,
+                    203.650238
+                  ],
+                  [
+                    463.594235,
+                    200.305369
+                  ],
+                  [
+                    468.180195,
+                    197.32233
+                  ],
+                  [
+                    473.549664,
+                    194.774575
+                  ],
+                  [
+                    479.570428,
+                    192.724837
+                  ],
+                  [
+                    486.094235,
+                    191.223587
+                  ],
+                  [
+                    492.960449,
+                    190.307791
+                  ],
+                  [
+                    500.0,
+                    190.0
+                  ],
+                  [
+                    507.039551,
+                    190.307791
+                  ],
+                  [
+                    513.905765,
+                    191.223587
+                  ],
+                  [
+                    520.429572,
+                    192.724837
+                  ],
+                  [
+                    526.450336,
+                    194.774575
+                  ],
+                  [
+                    531.819805,
+                    197.32233
+                  ],
+                  [
+                    536.405765,
+                    200.305369
+                  ],
+                  [
+                    540.095294,
+                    203.650238
+                  ],
+                  [
+                    542.797543,
+                    207.274575
+                  ],
+                  [
+                    544.445975,
+                    211.089138
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "ridge_0",
+              "kind": "ridge",
+              "description": "ridge",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    430.0,
+                    175.0
+                  ],
+                  [
+                    495.0,
+                    230.0
+                  ],
+                  [
+                    555.0,
+                    295.0
+                  ],
+                  [
+                    585.0,
+                    360.0
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "river_0",
+              "kind": "river",
+              "description": "river",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    515.0,
+                    165.0
+                  ],
+                  [
+                    500.0,
+                    190.0
+                  ],
+                  [
+                    500.0,
+                    215.0
+                  ],
+                  [
+                    500.0,
+                    240.0
+                  ],
+                  [
+                    490.0,
+                    275.0
+                  ],
+                  [
+                    410.0,
+                    375.0
+                  ],
+                  [
+                    320.0,
+                    525.0
+                  ],
+                  [
+                    240.0,
+                    525.0
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "river_1",
+              "kind": "river",
+              "description": "river",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    485.0,
+                    215.0
+                  ],
+                  [
+                    370.0,
+                    275.0
+                  ],
+                  [
+                    270.0,
+                    395.0
+                  ],
+                  [
+                    240.0,
+                    525.0
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "river_2",
+              "kind": "river",
+              "description": "river",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    560.0,
+                    405.0
+                  ],
+                  [
+                    460.0,
+                    535.0
+                  ],
+                  [
+                    410.0,
+                    690.0
+                  ],
+                  [
+                    400.902527,
+                    704.151625
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "register_h5",
+              "kind": "site",
+              "name": "Khar Dorum",
+              "description": "Serevain; three inhabited halls, a daylight trading terrace, and two gate towers. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "regional",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  495.0,
+                  245.0
+                ]
+              }
+            },
+            {
+              "id": "register_h6",
+              "kind": "site",
+              "name": "Embercrown",
+              "description": "Serevain; a walled meeting court, glass gardens, two kiln compounds, and surrounding terrace homes. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "regional",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  790.0,
+                  515.0
+                ]
+              }
+            },
+            {
+              "id": "register_s075",
+              "kind": "site",
+              "name": "Salt Ladder",
+              "description": "A switchback stair, a cargo winch, and two shelters link Serevain's estuary edge to its escarpment. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  310.0,
+                  230.0
+                ]
+              }
+            },
+            {
+              "id": "register_s076",
+              "kind": "site",
+              "name": "The Southern Sounding Hut",
+              "description": "One tide keeper's hut watches the Serevain-side northern estuary beyond the Harrowed corridor. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  325.0,
+                  195.0
+                ]
+              }
+            },
+            {
+              "id": "register_s077",
+              "kind": "site",
+              "name": "The Ash-and-Reed Exchange",
+              "description": "A two-stall market on Serevain's northern Salt Ladder approach trades Avarran fiber for Serevain kilnware. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  340.0,
+                  255.0
+                ]
+              }
+            },
+            {
+              "id": "register_s079",
+              "kind": "site",
+              "name": "The Return Parcel Cairn",
+              "description": "A small stone locker beside Embercrown's long-range landing in Serevain stores possessions of people who missed their passage. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  800.0,
+                  505.0
+                ]
+              }
+            },
+            {
+              "id": "register_s080",
+              "kind": "site",
+              "name": "The Open Table",
+              "description": "A roofed table and a rain cistern near Salt Ladder in northern Serevain mark neutral ground where pilots from three named lands exchange weather and notices. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  350.0,
+                  240.0
+                ]
+              }
+            },
+            {
+              "id": "register_s081",
+              "kind": "site",
+              "name": "The Goat Parliament",
+              "description": "A stone pen and a shepherd's hut sit beside a dwarf hill community's grazing ground. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  490.0,
+                  295.0
+                ]
+              }
+            },
+            {
+              "id": "register_s082",
+              "kind": "site",
+              "name": "The Warm Stair Bakery",
+              "description": "One bakehouse uses heat escaping from a mountain spring, feeding dwarf and deep gnome route crews. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  450.0,
+                  265.0
+                ]
+              }
+            },
+            {
+              "id": "register_s083",
+              "kind": "site",
+              "name": "The Unfired Bridge",
+              "description": "Three completed stone arches wait beside a gorge where a dwarf mason's family promised a crossing. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  510.0,
+                  315.0
+                ]
+              }
+            },
+            {
+              "id": "register_s084",
+              "kind": "site",
+              "name": "The Cistern Market",
+              "description": "Mark a discreet access point for this underground/rock-cut site, not a large exposed structure. Four stalls occupy a deep gnome water chamber between inhabited mountain routes. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  540.0,
+                  385.0
+                ]
+              }
+            },
+            {
+              "id": "register_s085",
+              "kind": "site",
+              "name": "The Seven Echoes Room",
+              "description": "One public rehearsal chamber helps dwarf singers carry warnings through resonant stone. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  490.0,
+                  250.0
+                ]
+              }
+            },
+            {
+              "id": "register_s086",
+              "kind": "site",
+              "name": "The Silverleaf Shadehouse",
+              "description": "A drow woman botanist grows cool-water plants under three sheltered screens at the escarpment. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  460.0,
+                  365.0
+                ]
+              }
+            },
+            {
+              "id": "register_s087",
+              "kind": "site",
+              "name": "The Copper Tooth Forge",
+              "description": "A dwarf craft household runs one repair forge for the hill paths. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  510.0,
+                  285.0
+                ]
+              }
+            },
+            {
+              "id": "register_s088",
+              "kind": "site",
+              "name": "The Weightless Bell Cradle",
+              "description": "Mark a discreet access point for this underground/rock-cut site, not a large exposed structure. A gnome workshop suspended over a narrow shaft tests balanced signal bells for mountain settlements. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  550.0,
+                  370.0
+                ]
+              }
+            },
+            {
+              "id": "register_s089",
+              "kind": "site",
+              "name": "The Blue Salt Pantry",
+              "description": "Mark a discreet access point for this underground/rock-cut site, not a large exposed structure. A dwarven communal store occupies one dry cave near a spring. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  545.0,
+                  390.0
+                ]
+              }
+            },
+            {
+              "id": "register_s090",
+              "kind": "site",
+              "name": "The Hearth Under the Stairs",
+              "description": "A small deep gnome inn fills a hollow beneath a mountain stair, with three guest alcoves and a common stove. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  535.0,
+                  375.0
+                ]
+              }
+            },
+            {
+              "id": "register_s091",
+              "kind": "site",
+              "name": "The Daylight Basket",
+              "description": "Mark a discreet access point for this underground/rock-cut site, not a large exposed structure. One pulley platform lowers fresh produce to a drow cavern settlement in exchange for medicines. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  555.0,
+                  410.0
+                ]
+              }
+            },
+            {
+              "id": "register_s092",
+              "kind": "site",
+              "name": "The Basalt Courtyard",
+              "description": "A small shaded meeting court joins two drow households who jointly tend a spring. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  560.0,
+                  425.0
+                ]
+              }
+            },
+            {
+              "id": "register_s093",
+              "kind": "site",
+              "name": "The Axe Orchard",
+              "description": "A dozen hardy fruit trees grow among old dwarf quarry cuts. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  460.0,
+                  285.0
+                ]
+              }
+            },
+            {
+              "id": "register_s094",
+              "kind": "site",
+              "name": "The Sleeping Lift",
+              "description": "A tiny earth genasi hamlet relies on one water-powered platform to reach its fields. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  560.0,
+                  355.0
+                ]
+              }
+            },
+            {
+              "id": "register_s095",
+              "kind": "site",
+              "name": "The Pillow Stone Camp",
+              "description": "Two tents and a warm flat rock shelter goliath travelers whose kin crossed from The Vael to work the Serevain routes. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  580.0,
+                  305.0
+                ]
+              }
+            },
+            {
+              "id": "register_s096",
+              "kind": "site",
+              "name": "The Low Ceiling Library",
+              "description": "Mark a discreet access point for this underground/rock-cut site, not a large exposed structure. One deep gnome family keeps flood and construction histories in a cramped dry chamber. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  565.0,
+                  400.0
+                ]
+              }
+            },
+            {
+              "id": "register_s097",
+              "kind": "site",
+              "name": "The Black Sand Candlehouse",
+              "description": "A drow chandler makes steady-burning lamps from a local mineral wax. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  570.0,
+                  435.0
+                ]
+              }
+            },
+            {
+              "id": "register_s098",
+              "kind": "site",
+              "name": "The Outlaw's Washhouse",
+              "description": "Mark a discreet access point for this underground/rock-cut site, not a large exposed structure. A two-basin washhouse at a neutral cavern crossing is maintained by a retired orc guard. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  585.0,
+                  410.0
+                ]
+              }
+            },
+            {
+              "id": "register_s099",
+              "kind": "site",
+              "name": "The Unlit Summit Lamp",
+              "description": "One shrine and a keeper's room mark a mountain death anniversary observed by several peoples. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  530.0,
+                  195.0
+                ]
+              }
+            },
+            {
+              "id": "register_s100",
+              "kind": "site",
+              "name": "The Lake Listener's Hut",
+              "description": "A dwarf woman maintains a hut above Khar Dorum's source lake, reading changes in the sound of the outflow. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  520.0,
+                  235.0
+                ]
+              }
+            },
+            {
+              "id": "register_s101",
+              "kind": "site",
+              "name": "The Spring Compact Table",
+              "description": "A stone table and three shelter walls mark the meeting place of orc terrace councils and dragonborn spring households. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  740.0,
+                  445.0
+                ]
+              }
+            },
+            {
+              "id": "register_s102",
+              "kind": "site",
+              "name": "The Glass Garden Nursery",
+              "description": "Two shaded growing beds and colored screens supply Embercrown with drought-resistant plants. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  780.0,
+                  505.0
+                ]
+              }
+            },
+            {
+              "id": "register_s103",
+              "kind": "site",
+              "name": "The Red Chalk School",
+              "description": "One open-sided classroom on an orc farming terrace teaches water measures, writing, and local history. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  750.0,
+                  465.0
+                ]
+              }
+            },
+            {
+              "id": "register_s104",
+              "kind": "site",
+              "name": "The Bronze Rain Steps",
+              "description": "A short stepped shrine catches stormwater above a dragonborn house's fields. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  820.0,
+                  475.0
+                ]
+              }
+            },
+            {
+              "id": "register_s105",
+              "kind": "site",
+              "name": "The Half-Fired Kiln",
+              "description": "One abandoned kiln compound lies outside a tiefling artisan village. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  830.0,
+                  535.0
+                ]
+              }
+            },
+            {
+              "id": "register_s106",
+              "kind": "site",
+              "name": "The Wind-Harp Camp",
+              "description": "Two tents and a stone harp occupy a dry saddle used by orc shepherd households. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  750.0,
+                  545.0
+                ]
+              }
+            },
+            {
+              "id": "register_s107",
+              "kind": "site",
+              "name": "The Little Observatory",
+              "description": "A dragonborn astronomer keeps a two-room tower above the Cinder Uplands, continuing a house tradition distinct from elven star weaving. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  880.0,
+                  605.0
+                ]
+              }
+            },
+            {
+              "id": "register_s108",
+              "kind": "site",
+              "name": "The Terracotta Jury",
+              "description": "A small orc village uses a ring of pottery seats for public dispute hearings. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  770.0,
+                  525.0
+                ]
+              }
+            },
+            {
+              "id": "register_s109",
+              "kind": "site",
+              "name": "The Ash Plum Orchard",
+              "description": "Eight fruit trees grow beside a fire genasi household's stone cottage, warmed by a dormant volcanic seam. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  850.0,
+                  575.0
+                ]
+              }
+            },
+            {
+              "id": "register_s110",
+              "kind": "site",
+              "name": "The Hollow Drum Ford",
+              "description": "A shallow crossing uses large fixed drums to signal when the spring release makes it unsafe. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  720.0,
+                  485.0
+                ]
+              }
+            },
+            {
+              "id": "register_s111",
+              "kind": "site",
+              "name": "The Indigo Tent Shrine",
+              "description": "A single shade tent serves human caravan households with West African-inspired naming and visual references, long settled along the upland trade route. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  730.0,
+                  565.0
+                ]
+              }
+            },
+            {
+              "id": "register_s112",
+              "kind": "site",
+              "name": "The Broken Racecourse",
+              "description": "Four markers and a practice shelter form a running ground used by dragonborn and orc youths for an annual relay. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  800.0,
+                  555.0
+                ]
+              }
+            },
+            {
+              "id": "register_s113",
+              "kind": "site",
+              "name": "The Goat-Milk Scriptorium",
+              "description": "One orc household produces durable writing sheets and copies agreements in a terrace workshop. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  760.0,
+                  495.0
+                ]
+              }
+            },
+            {
+              "id": "register_s114",
+              "kind": "site",
+              "name": "The Ember Bath",
+              "description": "A single spring pool with changing screens serves neighboring kiln workers and field households. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  810.0,
+                  515.0
+                ]
+              }
+            },
+            {
+              "id": "register_s115",
+              "kind": "site",
+              "name": "The Unpaid Shade",
+              "description": "A small roadside grove was planted under a dragonborn house's promise to shelter every traveler. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  830.0,
+                  495.0
+                ]
+              }
+            },
+            {
+              "id": "register_s116",
+              "kind": "site",
+              "name": "The Sky Clay Pit",
+              "description": "A shallow pit supplies a gnome and tiefling pottery partnership with unusually light clay for airship fittings. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  860.0,
+                  545.0
+                ]
+              }
+            },
+            {
+              "id": "register_s117",
+              "kind": "site",
+              "name": "The Honey Guardhouse",
+              "description": "One old watchroom now shelters an orc beekeeper's hives and a seasonal market table. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  775.0,
+                  570.0
+                ]
+              }
+            },
+            {
+              "id": "register_s118",
+              "kind": "site",
+              "name": "The Obsidian Looking Pool",
+              "description": "A small shaded pool lets a fire genasi memory keeper show images of household ceremonies impressed into polished stone. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  890.0,
+                  610.0
+                ]
+              }
+            },
+            {
+              "id": "register_s119",
+              "kind": "site",
+              "name": "The Cinder Post House",
+              "description": "A two-room relay house serves letters between the upland households and Khar Dorum. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  750.0,
+                  425.0
+                ]
+              }
+            },
+            {
+              "id": "register_s120",
+              "kind": "site",
+              "name": "The Thirteen Seeds",
+              "description": "A dragonborn exile cultivates thirteen pots in a ruined shelter, preserving plants from a household whose land was lost. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  820.0,
+                  565.0
+                ]
+              }
+            }
+          ],
+          "connections": [],
+          "constraints": [],
+          "crossings": []
+        },
+        "presentation": {
+          "style_id": "ultima_fantasy",
+          "view": "pictorial",
+          "landmark_prominence": "geographic"
+        }
+      },
+      "map_specification_status": "Current agent-prepared generic Map App input; changing presentation does not change geography."
+    },
+    {
+      "key": "nacre",
+      "name": "The Nacre Crown",
+      "coastline": [
+        [
+          450.0,
+          50.0
+        ],
+        [
+          650.0,
+          80.0
+        ],
+        [
+          790.0,
+          160.0
+        ],
+        [
+          850.0,
+          290.0
+        ],
+        [
+          800.0,
+          450.0
+        ],
+        [
+          720.0,
+          540.0
+        ],
+        [
+          750.0,
+          680.0
+        ],
+        [
+          610.0,
+          710.0
+        ],
+        [
+          550.0,
+          590.0
+        ],
+        [
+          630.0,
+          460.0
+        ],
+        [
+          570.0,
+          330.0
+        ],
+        [
+          400.0,
+          300.0
+        ],
+        [
+          280.0,
+          360.0
+        ],
+        [
+          170.0,
+          400.0
+        ],
+        [
+          230.0,
+          300.0
+        ],
+        [
+          250.0,
+          200.0
+        ],
+        [
+          360.0,
+          125.0
+        ]
+      ],
+      "ridges": [
+        [
+          [
+            730.0,
+            170.0
+          ],
+          [
+            765.0,
+            250.0
+          ],
+          [
+            750.0,
+            335.0
+          ],
+          [
+            735.0,
+            430.0
+          ],
+          [
+            690.0,
+            525.0
+          ]
+        ]
+      ],
+      "rivers": [
+        [
+          [
+            730.0,
+            185.0
+          ],
+          [
+            760.0,
+            210.0
+          ],
+          [
+            805.0,
+            245.0
+          ],
+          [
+            824.97561,
+            235.780488
+          ]
+        ],
+        [
+          [
+            745.0,
+            335.0
+          ],
+          [
+            770.0,
+            365.0
+          ],
+          [
+            800.0,
+            410.0
+          ],
+          [
+            811.3879,
+            413.558719
+          ]
+        ],
+        [
+          [
+            720.0,
+            510.0
+          ],
+          [
+            734.859181,
+            523.208161
+          ],
+          [
+            734.306184,
+            523.830283
+          ],
+          [
+            733.753188,
+            524.452404
+          ],
+          [
+            733.200191,
+            525.074525
+          ],
+          [
+            732.647194,
+            525.696647
+          ],
+          [
+            732.094197,
+            526.318768
+          ],
+          [
+            731.5412,
+            526.94089
+          ],
+          [
+            730.988203,
+            527.563011
+          ],
+          [
+            730.435207,
+            528.185133
+          ],
+          [
+            729.88221,
+            528.807254
+          ],
+          [
+            729.329213,
+            529.429376
+          ],
+          [
+            728.776216,
+            530.051497
+          ],
+          [
+            728.223219,
+            530.673618
+          ],
+          [
+            727.670222,
+            531.29574
+          ],
+          [
+            727.117226,
+            531.917861
+          ],
+          [
+            726.564229,
+            532.539983
+          ],
+          [
+            726.011232,
+            533.162104
+          ],
+          [
+            725.458235,
+            533.784226
+          ],
+          [
+            724.905238,
+            534.406347
+          ],
+          [
+            724.352241,
+            535.028468
+          ],
+          [
+            723.799245,
+            535.65059
+          ],
+          [
+            723.246248,
+            536.272711
+          ],
+          [
+            722.693251,
+            536.894833
+          ],
+          [
+            722.140254,
+            537.516954
+          ],
+          [
+            721.587257,
+            538.139076
+          ],
+          [
+            721.03426,
+            538.761197
+          ],
+          [
+            720.481264,
+            539.383319
+          ],
+          [
+            719.952127,
+            540.015222
+          ],
+          [
+            720.126533,
+            540.829116
+          ],
+          [
+            720.300938,
+            541.64301
+          ],
+          [
+            720.475344,
+            542.456904
+          ],
+          [
+            720.64975,
+            543.270797
+          ],
+          [
+            720.824156,
+            544.084691
+          ],
+          [
+            720.998562,
+            544.898585
+          ],
+          [
+            721.172968,
+            545.712479
+          ],
+          [
+            721.347373,
+            546.526373
+          ],
+          [
+            721.521779,
+            547.340267
+          ],
+          [
+            721.696185,
+            548.154161
+          ],
+          [
+            721.870591,
+            548.968054
+          ],
+          [
+            722.044997,
+            549.781948
+          ],
+          [
+            722.219403,
+            550.595842
+          ],
+          [
+            722.219403,
+            550.595842
+          ],
+          [
+            730.0,
+            600.0
+          ],
+          [
+            732.731707,
+            599.414634
+          ]
+        ]
+      ],
+      "regions": [
+        {
+          "kind": "Cloud forest",
+          "color": "#d0d3df",
+          "points": [
+            [
+              590.0,
+              373.333333
+            ],
+            [
+              630.0,
+              460.0
+            ],
+            [
+              617.692308,
+              480.0
+            ],
+            [
+              773.333333,
+              480.0
+            ],
+            [
+              800.0,
+              450.0
+            ],
+            [
+              845.0,
+              306.0
+            ],
+            [
+              845.0,
+              279.166667
+            ],
+            [
+              790.0,
+              160.0
+            ],
+            [
+              685.0,
+              100.0
+            ],
+            [
+              590.0,
+              100.0
+            ]
+          ],
+          "description": "Wild moist maritime upland woodland with layered canopy, fern and moss groundcover, interrupted by rock and accessible shelves."
+        },
+        {
+          "kind": "Mountain",
+          "color": "#bdb7b3",
+          "points": [
+            [
+              690.0,
+              550.0
+            ],
+            [
+              722.142857,
+              550.0
+            ],
+            [
+              720.0,
+              540.0
+            ],
+            [
+              800.0,
+              450.0
+            ],
+            [
+              850.0,
+              290.0
+            ],
+            [
+              790.0,
+              160.0
+            ],
+            [
+              720.0,
+              120.0
+            ],
+            [
+              690.0,
+              120.0
+            ]
+          ],
+          "description": "Mountain; use its supplied boundaries and ordinary physical terrain."
+        },
+        {
+          "kind": "Forest",
+          "color": "#b0c5ac",
+          "points": [
+            [
+              730.0,
+              180.0
+            ],
+            [
+              520.0,
+              180.0
+            ],
+            [
+              520.0,
+              321.176471
+            ],
+            [
+              570.0,
+              330.0
+            ],
+            [
+              625.384615,
+              450.0
+            ],
+            [
+              730.0,
+              450.0
+            ]
+          ],
+          "description": "Forest; use its supplied boundaries and ordinary physical terrain."
+        },
+        {
+          "kind": "Upland",
+          "color": "#ddcca7",
+          "points": [
+            [
+              630.0,
+              100.0
+            ],
+            [
+              390.0,
+              100.0
+            ],
+            [
+              360.0,
+              125.0
+            ],
+            [
+              290.0,
+              172.727273
+            ],
+            [
+              290.0,
+              340.0
+            ],
+            [
+              320.0,
+              340.0
+            ],
+            [
+              400.0,
+              300.0
+            ],
+            [
+              570.0,
+              330.0
+            ],
+            [
+              574.615385,
+              340.0
+            ],
+            [
+              630.0,
+              340.0
+            ]
+          ],
+          "description": "Sheltered meadow, grass, scrub and rocky open ground; small household gardens do not become extensive gridded farmland."
+        },
+        {
+          "kind": "Upland",
+          "color": "#ddcca7",
+          "points": [
+            [
+              617.692308,
+              480.0
+            ],
+            [
+              610.0,
+              492.5
+            ],
+            [
+              610.0,
+              680.0
+            ],
+            [
+              750.0,
+              680.0
+            ],
+            [
+              720.0,
+              540.0
+            ],
+            [
+              750.0,
+              506.25
+            ],
+            [
+              750.0,
+              480.0
+            ]
+          ],
+          "description": "Sheltered meadow, grass, scrub and rocky open ground; small household gardens do not become extensive gridded farmland."
+        }
+      ],
+      "hubs": [
+        {
+          "name": "Lumenreach",
+          "position": [
+            710.0,
+            345.0
+          ]
+        }
+      ],
+      "sites": [
+        {
+          "name": "Windward Mooring / T14",
+          "position": [
+            755.0,
+            470.0
+          ]
+        },
+        {
+          "name": "Cliff garden households",
+          "position": [
+            420.0,
+            190.0
+          ]
+        },
+        {
+          "name": "Cloud forest sites",
+          "position": [
+            660.0,
+            245.0
+          ]
+        },
+        {
+          "name": "Lower shelf refuges",
+          "position": [
+            727.780378,
+            576.547062
+          ]
+        },
+        {
+          "name": "Reef Window",
+          "position": [
+            800.0,
+            285.0
+          ]
+        },
+        {
+          "name": "Exposed weather posts",
+          "position": [
+            650.0,
+            115.0
+          ]
+        }
+      ],
+      "notes": [
+        "Outline: crescent main island, convex eastern sea wall, deeply indented west, two exposed horns.",
+        "A high rock spine follows the eastern curve above reefs and sheer sea cliffs.",
+        "Moist outer slopes support cloud forest and water collection.",
+        "Sheltered inner shelves support gardens and short grass. Habitable level ground is scarce.",
+        "Short steep streams drain toward the outer cliffs; cisterns preserve supplies on the shelves.",
+        "Airship access follows isolated receiving ledges. The wireframe does not create a safe sea harbor."
+      ],
+      "land_key": "the-nacre-crown",
+      "coordinate_units": "schematic",
+      "geographic_status": "current playable atlas geometry",
+      "map_specification": {
+        "schema_version": 1,
+        "map": {
+          "name": "The Nacre Crown",
+          "purpose": "regional",
+          "scale_tier": "landmass",
+          "frame": {
+            "width": 1200,
+            "height": 800,
+            "units": "schematic"
+          },
+          "extent": {
+            "mode": "full_landmass"
+          },
+          "background_profile_id": "water"
+        },
+        "geometry": {
+          "features": [
+            {
+              "id": "landmass",
+              "kind": "land",
+              "profile_id": "plain",
+              "description": "Current full continent outline; keep water beyond every coast.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    550.0,
+                    75.0
+                  ],
+                  [
+                    750.0,
+                    105.0
+                  ],
+                  [
+                    890.0,
+                    185.0
+                  ],
+                  [
+                    950.0,
+                    315.0
+                  ],
+                  [
+                    900.0,
+                    475.0
+                  ],
+                  [
+                    820.0,
+                    565.0
+                  ],
+                  [
+                    850.0,
+                    705.0
+                  ],
+                  [
+                    710.0,
+                    735.0
+                  ],
+                  [
+                    650.0,
+                    615.0
+                  ],
+                  [
+                    730.0,
+                    485.0
+                  ],
+                  [
+                    670.0,
+                    355.0
+                  ],
+                  [
+                    500.0,
+                    325.0
+                  ],
+                  [
+                    380.0,
+                    385.0
+                  ],
+                  [
+                    270.0,
+                    425.0
+                  ],
+                  [
+                    330.0,
+                    325.0
+                  ],
+                  [
+                    350.0,
+                    225.0
+                  ],
+                  [
+                    460.0,
+                    150.0
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "region_0",
+              "kind": "biome",
+              "profile_id": "forest",
+              "description": "Wild moist maritime upland woodland with layered canopy, fern and moss groundcover, interrupted by rock and accessible shelves. Retain its supplied land boundaries.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    690.0,
+                    398.333333
+                  ],
+                  [
+                    730.0,
+                    485.0
+                  ],
+                  [
+                    717.692308,
+                    505.0
+                  ],
+                  [
+                    873.333333,
+                    505.0
+                  ],
+                  [
+                    900.0,
+                    475.0
+                  ],
+                  [
+                    945.0,
+                    331.0
+                  ],
+                  [
+                    945.0,
+                    304.166667
+                  ],
+                  [
+                    890.0,
+                    185.0
+                  ],
+                  [
+                    785.0,
+                    125.0
+                  ],
+                  [
+                    690.0,
+                    125.0
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "region_1",
+              "kind": "terrain",
+              "profile_id": "rock",
+              "description": "Mountain; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    790.0,
+                    575.0
+                  ],
+                  [
+                    822.142857,
+                    575.0
+                  ],
+                  [
+                    820.0,
+                    565.0
+                  ],
+                  [
+                    900.0,
+                    475.0
+                  ],
+                  [
+                    950.0,
+                    315.0
+                  ],
+                  [
+                    890.0,
+                    185.0
+                  ],
+                  [
+                    820.0,
+                    145.0
+                  ],
+                  [
+                    790.0,
+                    145.0
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "region_2",
+              "kind": "biome",
+              "profile_id": "forest",
+              "description": "Forest; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    830.0,
+                    205.0
+                  ],
+                  [
+                    620.0,
+                    205.0
+                  ],
+                  [
+                    620.0,
+                    346.176471
+                  ],
+                  [
+                    670.0,
+                    355.0
+                  ],
+                  [
+                    725.384615,
+                    475.0
+                  ],
+                  [
+                    830.0,
+                    475.0
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "region_3",
+              "kind": "terrain",
+              "profile_id": "plain",
+              "description": "Sheltered meadow, grass, scrub and rocky open ground; small household gardens do not become extensive gridded farmland. Retain its supplied land boundaries.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    730.0,
+                    125.0
+                  ],
+                  [
+                    490.0,
+                    125.0
+                  ],
+                  [
+                    460.0,
+                    150.0
+                  ],
+                  [
+                    390.0,
+                    197.727273
+                  ],
+                  [
+                    390.0,
+                    365.0
+                  ],
+                  [
+                    420.0,
+                    365.0
+                  ],
+                  [
+                    500.0,
+                    325.0
+                  ],
+                  [
+                    670.0,
+                    355.0
+                  ],
+                  [
+                    674.615385,
+                    365.0
+                  ],
+                  [
+                    730.0,
+                    365.0
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "region_4",
+              "kind": "terrain",
+              "profile_id": "plain",
+              "description": "Sheltered meadow, grass, scrub and rocky open ground; small household gardens do not become extensive gridded farmland. Retain its supplied land boundaries.",
+              "geometry": {
+                "type": "polygon",
+                "outer": [
+                  [
+                    717.692308,
+                    505.0
+                  ],
+                  [
+                    710.0,
+                    517.5
+                  ],
+                  [
+                    710.0,
+                    705.0
+                  ],
+                  [
+                    850.0,
+                    705.0
+                  ],
+                  [
+                    820.0,
+                    565.0
+                  ],
+                  [
+                    850.0,
+                    531.25
+                  ],
+                  [
+                    850.0,
+                    505.0
+                  ]
+                ],
+                "holes": []
+              }
+            },
+            {
+              "id": "ridge_0",
+              "kind": "ridge",
+              "description": "ridge",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    830.0,
+                    195.0
+                  ],
+                  [
+                    865.0,
+                    275.0
+                  ],
+                  [
+                    850.0,
+                    360.0
+                  ],
+                  [
+                    835.0,
+                    455.0
+                  ],
+                  [
+                    790.0,
+                    550.0
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "river_0",
+              "kind": "river",
+              "description": "river",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    830.0,
+                    210.0
+                  ],
+                  [
+                    860.0,
+                    235.0
+                  ],
+                  [
+                    905.0,
+                    270.0
+                  ],
+                  [
+                    924.97561,
+                    260.780488
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "river_1",
+              "kind": "river",
+              "description": "river",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    845.0,
+                    360.0
+                  ],
+                  [
+                    870.0,
+                    390.0
+                  ],
+                  [
+                    900.0,
+                    435.0
+                  ],
+                  [
+                    911.3879,
+                    438.558719
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "river_2",
+              "kind": "river",
+              "description": "river",
+              "geometry": {
+                "type": "polyline",
+                "points": [
+                  [
+                    820.0,
+                    535.0
+                  ],
+                  [
+                    834.859181,
+                    548.208161
+                  ],
+                  [
+                    834.306184,
+                    548.830283
+                  ],
+                  [
+                    833.753188,
+                    549.452404
+                  ],
+                  [
+                    833.200191,
+                    550.074525
+                  ],
+                  [
+                    832.647194,
+                    550.696647
+                  ],
+                  [
+                    832.094197,
+                    551.318768
+                  ],
+                  [
+                    831.5412,
+                    551.94089
+                  ],
+                  [
+                    830.988203,
+                    552.563011
+                  ],
+                  [
+                    830.435207,
+                    553.185133
+                  ],
+                  [
+                    829.88221,
+                    553.807254
+                  ],
+                  [
+                    829.329213,
+                    554.429376
+                  ],
+                  [
+                    828.776216,
+                    555.051497
+                  ],
+                  [
+                    828.223219,
+                    555.673618
+                  ],
+                  [
+                    827.670222,
+                    556.29574
+                  ],
+                  [
+                    827.117226,
+                    556.917861
+                  ],
+                  [
+                    826.564229,
+                    557.539983
+                  ],
+                  [
+                    826.011232,
+                    558.162104
+                  ],
+                  [
+                    825.458235,
+                    558.784226
+                  ],
+                  [
+                    824.905238,
+                    559.406347
+                  ],
+                  [
+                    824.352241,
+                    560.028468
+                  ],
+                  [
+                    823.799245,
+                    560.65059
+                  ],
+                  [
+                    823.246248,
+                    561.272711
+                  ],
+                  [
+                    822.693251,
+                    561.894833
+                  ],
+                  [
+                    822.140254,
+                    562.516954
+                  ],
+                  [
+                    821.587257,
+                    563.139076
+                  ],
+                  [
+                    821.03426,
+                    563.761197
+                  ],
+                  [
+                    820.481264,
+                    564.383319
+                  ],
+                  [
+                    819.952127,
+                    565.015222
+                  ],
+                  [
+                    820.126533,
+                    565.829116
+                  ],
+                  [
+                    820.300938,
+                    566.64301
+                  ],
+                  [
+                    820.475344,
+                    567.456904
+                  ],
+                  [
+                    820.64975,
+                    568.270797
+                  ],
+                  [
+                    820.824156,
+                    569.084691
+                  ],
+                  [
+                    820.998562,
+                    569.898585
+                  ],
+                  [
+                    821.172968,
+                    570.712479
+                  ],
+                  [
+                    821.347373,
+                    571.526373
+                  ],
+                  [
+                    821.521779,
+                    572.340267
+                  ],
+                  [
+                    821.696185,
+                    573.154161
+                  ],
+                  [
+                    821.870591,
+                    573.968054
+                  ],
+                  [
+                    822.044997,
+                    574.781948
+                  ],
+                  [
+                    822.219403,
+                    575.595842
+                  ],
+                  [
+                    822.219403,
+                    575.595842
+                  ],
+                  [
+                    830.0,
+                    625.0
+                  ],
+                  [
+                    832.731707,
+                    624.414634
+                  ]
+                ]
+              }
+            },
+            {
+              "id": "register_h7",
+              "kind": "site",
+              "name": "Lumenreach",
+              "description": "The Nacre Crown; one college court, the DFA's hall, a book arcade, a shrine, and inhabited terrace houses. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "regional",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  810.0,
+                  370.0
+                ]
+              }
+            },
+            {
+              "id": "register_s121",
+              "kind": "site",
+              "name": "Windward Mooring",
+              "description": "One safe ledge, a pilot's room, and a waiting shelter form the Nacre Crown's outside entry station. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  855.0,
+                  495.0
+                ]
+              }
+            },
+            {
+              "id": "register_s122",
+              "kind": "site",
+              "name": "The Narrow Guest Stair",
+              "description": "Seven stone steps and two guest rooms stand between Windward and an inhabited shelf. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  840.0,
+                  475.0
+                ]
+              }
+            },
+            {
+              "id": "register_s123",
+              "kind": "site",
+              "name": "The Cloud Orchard",
+              "description": "A tiefling household cultivates six fruit trees on a misty terrace, using woven screens to capture cloud water. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  700.0,
+                  285.0
+                ]
+              }
+            },
+            {
+              "id": "register_s124",
+              "kind": "site",
+              "name": "The Kite Chapel",
+              "description": "One air genasi shrine keeps memorial kites above a sheltered headland. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  750.0,
+                  140.0
+                ]
+              }
+            },
+            {
+              "id": "register_s125",
+              "kind": "site",
+              "name": "The Brass Weather Bench",
+              "description": "A gnome instrument keeper works from a roofed bench above the island's exposed side. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  890.0,
+                  275.0
+                ]
+              }
+            },
+            {
+              "id": "register_s126",
+              "kind": "site",
+              "name": "The Shell Ink Room",
+              "description": "A tiefling scribe's single workshop prepares mineral inks for sea-air-resistant records. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  805.0,
+                  365.0
+                ]
+              }
+            },
+            {
+              "id": "register_s127",
+              "kind": "site",
+              "name": "The Hanging Tea Garden",
+              "description": "Three narrow planting shelves and a family kitchen supply tea to Lumenreach's markets. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  750.0,
+                  415.0
+                ]
+              }
+            },
+            {
+              "id": "register_s128",
+              "kind": "site",
+              "name": "The Glass Wing Loft",
+              "description": "One gnome loft repairs delicate vanes for the island's local ships. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  820.0,
+                  385.0
+                ]
+              }
+            },
+            {
+              "id": "register_s129",
+              "kind": "site",
+              "name": "The Moonless Clearing",
+              "description": "A small cloud forest opening shelters a visiting moon-elven research camp. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  760.0,
+                  270.0
+                ]
+              }
+            },
+            {
+              "id": "register_s130",
+              "kind": "site",
+              "name": "The Shared Mask House",
+              "description": "Two rooms host changeling performers whose family settled on the island through a traveling theater. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  780.0,
+                  360.0
+                ]
+              }
+            },
+            {
+              "id": "register_s131",
+              "kind": "site",
+              "name": "The Reef Window",
+              "description": "A small lookout hut stands above a natural opening in the sea cliff. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  900.0,
+                  310.0
+                ]
+              }
+            },
+            {
+              "id": "register_s132",
+              "kind": "site",
+              "name": "The Blue Rope School",
+              "description": "One sheltered yard teaches island children and visiting apprentices safe mooring practice. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  840.0,
+                  495.0
+                ]
+              }
+            },
+            {
+              "id": "register_s133",
+              "kind": "site",
+              "name": "The Empty Reading Hammock",
+              "description": "A single sheltered tree platform serves a tiefling elder's public reading circle. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  800.0,
+                  395.0
+                ]
+              }
+            },
+            {
+              "id": "register_s134",
+              "kind": "site",
+              "name": "The White Moss Observatory",
+              "description": "Two roofless observation rings in the cloud forest are maintained by tabaxi weather households. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  760.0,
+                  285.0
+                ]
+              }
+            },
+            {
+              "id": "register_s135",
+              "kind": "site",
+              "name": "The Porcelain Refuge",
+              "description": "One tiny house clad in glazed tiles shelters travelers caught above the cloud line. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  800.0,
+                  535.0
+                ]
+              }
+            },
+            {
+              "id": "register_s136",
+              "kind": "site",
+              "name": "The Copper Rain Choir",
+              "description": "A small cluster of tuned roof pipes marks a shrine maintained by several tiefling households. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  820.0,
+                  360.0
+                ]
+              }
+            },
+            {
+              "id": "register_s137",
+              "kind": "site",
+              "name": "The Unfinished Landing",
+              "description": "Four cut sockets and a stone shelter mark a proposed passenger station on an isolated shelf. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  820.0,
+                  575.0
+                ]
+              }
+            },
+            {
+              "id": "register_s138",
+              "kind": "site",
+              "name": "The Mirror Seedhouse",
+              "description": "A little gnome garden building uses mirrors to bring daylight onto a sheltered terrace. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  770.0,
+                  380.0
+                ]
+              }
+            },
+            {
+              "id": "register_s139",
+              "kind": "site",
+              "name": "The Low Cloud Guesthouse",
+              "description": "A three-bed house provides affordable lodging below Lumenreach's college shelf. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  800.0,
+                  390.0
+                ]
+              }
+            },
+            {
+              "id": "register_s140",
+              "kind": "site",
+              "name": "The Hall's Field Cabinet",
+              "description": "One roofed storage room outside Lumenreach serves DFA teams returning with awkward finds. Keep this mark tiny at continent scale.",
+              "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+              "importance": "common",
+              "geometry": {
+                "type": "point",
+                "position": [
+                  815.0,
+                  375.0
+                ]
+              }
+            }
+          ],
+          "connections": [],
+          "constraints": [],
+          "crossings": []
+        },
+        "presentation": {
+          "style_id": "ultima_fantasy",
+          "view": "pictorial",
+          "landmark_prominence": "geographic"
+        }
+      },
+      "map_specification_status": "Current agent-prepared generic Map App input; changing presentation does not change geography.",
+      "water_management": "Short streams descend from the high spine toward the outer sea cliffs; sheltered shelves use roof/mist capture and cisterns. No maintained sea harbor."
+    }
+  ],
+  "source": "Current schematic continent geography reconciled against owner corrections on 2026-12-03. Existing identities retained; historical painting coordinates are not authority.",
+  "output": "Separate landscape 4K maps; generous ocean; no text, compass, north star or frame."
+}

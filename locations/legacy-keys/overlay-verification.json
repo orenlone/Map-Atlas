@@ -1,0 +1,318 @@
+[
+  {
+    "continent": "The Vael",
+    "clean_master": "C:\\temp-new-content\\continent-maps\\the-vael-clean-master-v2.png",
+    "source_sha256": "51314519cdb86aabae45b2ba42102336f7ddc3a848c9b24c0e45dff4d61c806d",
+    "keyed_map": "C:\\temp-new-content\\map-keys\\continent-key-set-v1\\vael-keyed-4k.png",
+    "transparent_overlay": "C:\\temp-new-content\\map-keys\\continent-key-set-v1\\vael-transparent-overlay.png",
+    "size": [
+      5056,
+      3392
+    ],
+    "markers": [
+      [
+        "A1",
+        3249,
+        899
+      ],
+      [
+        "A2",
+        3559,
+        1092
+      ],
+      [
+        "A3",
+        3287,
+        1525
+      ],
+      [
+        "A4",
+        3628,
+        1212
+      ],
+      [
+        "A5",
+        3619,
+        773
+      ],
+      [
+        "A6",
+        4393,
+        1825
+      ],
+      [
+        "A7",
+        3976,
+        2053
+      ],
+      [
+        "A8",
+        3739,
+        2186
+      ],
+      [
+        "A9",
+        4077,
+        2176
+      ],
+      [
+        "A10",
+        4228,
+        2369
+      ],
+      [
+        "A11",
+        4083,
+        2514
+      ],
+      [
+        "A12",
+        3875,
+        2647
+      ],
+      [
+        "A13",
+        1268,
+        1550
+      ],
+      [
+        "A14",
+        1249,
+        1206
+      ],
+      [
+        "A15",
+        1138,
+        1411
+      ],
+      [
+        "A16",
+        1533,
+        1399
+      ],
+      [
+        "A17",
+        1637,
+        1478
+      ],
+      [
+        "A18",
+        1542,
+        1557
+      ],
+      [
+        "A19",
+        1460,
+        2619
+      ],
+      [
+        "A20",
+        1786,
+        773
+      ],
+      [
+        "A21",
+        1685,
+        886
+      ],
+      [
+        "A22",
+        1612,
+        1016
+      ],
+      [
+        "A23",
+        1457,
+        1086
+      ],
+      [
+        "A24",
+        1473,
+        1168
+      ],
+      [
+        "A25",
+        1975,
+        1133
+      ],
+      [
+        "A26",
+        4560,
+        1411
+      ],
+      [
+        "A27",
+        3151,
+        2277
+      ],
+      [
+        "A28",
+        2538,
+        621
+      ]
+    ],
+    "outside_overlay_unchanged": true
+  },
+  {
+    "continent": "Avarra",
+    "clean_master": "C:\\temp-new-content\\continent-maps\\avarra-closer-v2-final.png",
+    "source_sha256": "15045ac6ee6398b566812698f9415a33c6065b34b8da5678024728cd53df86c4",
+    "keyed_map": "C:\\temp-new-content\\map-keys\\continent-key-set-v1\\avarra-keyed-4k.png",
+    "transparent_overlay": "C:\\temp-new-content\\map-keys\\continent-key-set-v1\\avarra-transparent-overlay.png",
+    "size": [
+      5056,
+      3392
+    ],
+    "markers": [
+      [
+        "B1",
+        2202,
+        1290
+      ],
+      [
+        "B2",
+        2831,
+        2166
+      ],
+      [
+        "B3",
+        4344,
+        1661
+      ],
+      [
+        "B4",
+        3619,
+        1728
+      ],
+      [
+        "B5",
+        1661,
+        764
+      ],
+      [
+        "B6",
+        1963,
+        1768
+      ],
+      [
+        "B7",
+        2377,
+        2525
+      ],
+      [
+        "B8",
+        996,
+        1824
+      ]
+    ],
+    "outside_overlay_unchanged": true
+  },
+  {
+    "continent": "Serevain",
+    "clean_master": "C:\\temp-new-content\\continent-maps\\serevain-closer-v2-final.png",
+    "source_sha256": "0e5f78294962c8970981ed6be8edd82064a298409888d077ba4ed601084a0cea",
+    "keyed_map": "C:\\temp-new-content\\map-keys\\continent-key-set-v1\\serevain-keyed-4k.png",
+    "transparent_overlay": "C:\\temp-new-content\\map-keys\\continent-key-set-v1\\serevain-transparent-overlay.png",
+    "size": [
+      5056,
+      3392
+    ],
+    "markers": [
+      [
+        "C1",
+        2166,
+        1193
+      ],
+      [
+        "C2",
+        3242,
+        2417
+      ],
+      [
+        "C3",
+        822,
+        860
+      ],
+      [
+        "C4",
+        1905,
+        1747
+      ],
+      [
+        "C5",
+        1075,
+        1293
+      ],
+      [
+        "C6",
+        2872,
+        1823
+      ],
+      [
+        "C7",
+        3843,
+        1903
+      ],
+      [
+        "C8",
+        2792,
+        639
+      ]
+    ],
+    "outside_overlay_unchanged": true
+  },
+  {
+    "continent": "The Nacre Crown",
+    "clean_master": "C:\\temp-new-content\\continent-maps\\nacre-crown-closer-v2-final.png",
+    "source_sha256": "c021b2fabd563631eb02567732fe0576d1813614b83c52bc8ac3ea56d9802122",
+    "keyed_map": "C:\\temp-new-content\\map-keys\\continent-key-set-v1\\nacre-keyed-4k.png",
+    "transparent_overlay": "C:\\temp-new-content\\map-keys\\continent-key-set-v1\\nacre-transparent-overlay.png",
+    "size": [
+      5056,
+      3392
+    ],
+    "markers": [
+      [
+        "D1",
+        2866,
+        1415
+      ],
+      [
+        "D2",
+        3909,
+        2115
+      ],
+      [
+        "D3",
+        2171,
+        763
+      ],
+      [
+        "D4",
+        3518,
+        1531
+      ],
+      [
+        "D5",
+        2454,
+        2842
+      ],
+      [
+        "D6",
+        4117,
+        1463
+      ],
+      [
+        "D7",
+        1807,
+        308
+      ],
+      [
+        "D8",
+        2350,
+        1699
+      ]
+    ],
+    "outside_overlay_unchanged": true
+  }
+]

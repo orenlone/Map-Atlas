@@ -1,0 +1,22 @@
+[
+  {
+    "file": "C:\\temp-new-content\\continent-maps\\nacre-crown-closer-v2-final.png",
+    "role": "IMAGE 1: Exact Nacre Crown map to edit. Preserve geography; eliminate ALL cultivated land, field rows and artificial agricultural terraces.",
+    "size": [
+      5056,
+      3392
+    ],
+    "sha256": "c021b2fabd563631eb02567732fe0576d1813614b83c52bc8ac3ea56d9802122",
+    "input_encoding": "original file bytes; no resizing or recompression"
+  },
+  {
+    "file": "C:\\temp-new-content\\continent-maps\\avarra-from-scratch-v3-final.png",
+    "role": "IMAGE 2: Varied rich COLOR QUALITY only. Do not transfer its terrain, farmland, orchards, roads, buildings or silhouette.",
+    "size": [
+      5056,
+      3392
+    ],
+    "sha256": "d539063d8eb392112ce09393a15e4d26ecf9c3ab7bde645ccbe32790f6422b40",
+    "input_encoding": "original file bytes; no resizing or recompression"
+  }
+]

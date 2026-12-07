@@ -1,0 +1,42 @@
+{
+  "status": "provisional_coordinates_lock_after_control_only",
+  "instruction": "Review C00A before single-term requests. If needed adjust these inspection boxes once, without changing the image or wireframe, then lock them for all comparisons. Use identical canvas coordinates; do not realign images to hide drift.",
+  "regions": [
+    {
+      "id": "mountains",
+      "box_normalized": [
+        0.27,
+        0.18,
+        0.56,
+        0.46
+      ]
+    },
+    {
+      "id": "western_forest",
+      "box_normalized": [
+        0.19,
+        0.4,
+        0.43,
+        0.73
+      ]
+    },
+    {
+      "id": "eastern_rock",
+      "box_normalized": [
+        0.53,
+        0.41,
+        0.75,
+        0.68
+      ]
+    },
+    {
+      "id": "coast_ocean",
+      "box_normalized": [
+        0.61,
+        0.66,
+        0.86,
+        0.86
+      ]
+    }
+  ]
+}

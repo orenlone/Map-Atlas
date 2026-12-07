@@ -1,0 +1,31 @@
+{
+  "workspace_root": "../Map-App",
+  "gcp_project": "agro-5noh",
+  "gcp_location": "global",
+  "vertex_model": "gemini-3.1-flash-image",
+  "vertex_endpoint": "https://aiplatform.googleapis.com/v1/projects/agro-5noh/locations/global/publishers/google/models/gemini-3.1-flash-image:generateContent",
+  "gcloud_executable": "C:\\Users\\Internet Outreach\\AppData\\Local\\Google\\Cloud SDK\\google-cloud-sdk\\bin\\gcloud.cmd",
+  "python_executable": "C:\\Users\\Internet Outreach\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "ai_studio_compiler_url": "https://ais-pre-bwgbcauu6yc2yytrvhciub-601440732548.us-west2.run.app/api/compile",
+  "style_anchor_png": "../Map-App/style_anchor/the-vael-sample.png",
+  "default_generation_config": {
+    "aspect_ratio": "3:2",
+    "image_size": "4K",
+    "expected_dimensions": [
+      5056,
+      3392
+    ],
+    "preview_dimensions": [
+      1600,
+      1073
+    ],
+    "timeout_seconds": 240,
+    "max_429_retries": 4,
+    "retry_backoff_seconds": [
+      30,
+      45,
+      60,
+      90
+    ]
+  }
+}

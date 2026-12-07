@@ -1,0 +1,506 @@
+{
+  "status": "Final clean-master targets. Apply overlays after visual review. Site coordinates identify illustrative areas rather than measured distances.",
+  "maps": [
+    {
+      "key": "vael",
+      "name": "The Vael",
+      "source": "the-vael-clean-master-v2.png",
+      "transform_from_previous_preview": false,
+      "markers": [
+        {
+          "code": "A1",
+          "name": "Eagle's Nest",
+          "previous_preview_xy": [
+            1018,
+            292
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A2",
+          "name": "Talon Outpost",
+          "previous_preview_xy": [
+            1116,
+            353
+          ],
+          "notes": "North of the T-junction."
+        },
+        {
+          "code": "A3",
+          "name": "Vey's Fortress",
+          "previous_preview_xy": [
+            1030,
+            490
+          ],
+          "notes": "Upper houses of Vey's Fortress (not elven, within a former elven province); the main arcane complex lies below."
+        },
+        {
+          "code": "A4",
+          "name": "Main T-junction",
+          "previous_preview_xy": [
+            1138,
+            391
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A5",
+          "name": "Needlewash Gorge",
+          "previous_preview_xy": [
+            1135,
+            252
+          ],
+          "notes": "Beyond the local ravine at Eagle's Nest."
+        },
+        {
+          "code": "A6",
+          "name": "Elen-Solaar",
+          "previous_preview_xy": [
+            1380,
+            585
+          ],
+          "notes": "Lower eastern elven valley and ruins."
+        },
+        {
+          "code": "A7",
+          "name": "Elven Highland Meadow",
+          "previous_preview_xy": [
+            1248,
+            657
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A8",
+          "name": "West Ravine Gate",
+          "previous_preview_xy": [
+            1173,
+            699
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A9",
+          "name": "Eastern Harrowed entrance",
+          "previous_preview_xy": [
+            1280,
+            696
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A10",
+          "name": "Harrowed Lands / Verge",
+          "previous_preview_xy": [
+            1328,
+            757
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A11",
+          "name": "Vael-Solaar",
+          "previous_preview_xy": [
+            1282,
+            803
+          ],
+          "notes": "Ruin site in the Harrowed corridor."
+        },
+        {
+          "code": "A12",
+          "name": "Sanctuary of the Broken Vigil",
+          "previous_preview_xy": [
+            1216,
+            845
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A13",
+          "name": "Oakhaven",
+          "previous_preview_xy": [
+            391,
+            498
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A14",
+          "name": "Ironwood forest country",
+          "previous_preview_xy": [
+            385,
+            389
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A15",
+          "name": "Thorne's Folly",
+          "previous_preview_xy": [
+            350,
+            454
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A16",
+          "name": "Old Ada-Rell Estate",
+          "previous_preview_xy": [
+            475,
+            450
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A17",
+          "name": "Spore-scarred Logging Camp",
+          "previous_preview_xy": [
+            508,
+            475
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A18",
+          "name": "Timber flumes",
+          "previous_preview_xy": [
+            478,
+            500
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A19",
+          "name": "The Drowned March",
+          "previous_preview_xy": [
+            452,
+            836
+          ],
+          "notes": "Basin-side wetland, distant from the Harrowed corridor."
+        },
+        {
+          "code": "A20",
+          "name": "Reliquary Grounds",
+          "previous_preview_xy": [
+            555,
+            252
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A21",
+          "name": "Ghost Woods",
+          "previous_preview_xy": [
+            523,
+            288
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A22",
+          "name": "The Shrouded Switchbacks",
+          "previous_preview_xy": [
+            500,
+            329
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A23",
+          "name": "Iron Canopy Outpost",
+          "previous_preview_xy": [
+            451,
+            351
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A24",
+          "name": "Dead Man's Curve",
+          "previous_preview_xy": [
+            456,
+            377
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A25",
+          "name": "Mistwater Corridor",
+          "previous_preview_xy": [
+            615,
+            366
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A26",
+          "name": "Ilyrath",
+          "previous_preview_xy": [
+            1433,
+            454
+          ],
+          "notes": "Woodland hub in the eastern coastal country."
+        },
+        {
+          "code": "A27",
+          "name": "Western swamp and wet woods",
+          "previous_preview_xy": [
+            987,
+            728
+          ],
+          "notes": ""
+        },
+        {
+          "code": "A28",
+          "name": "Arctic tower (unnamed)",
+          "previous_preview_xy": [
+            793,
+            204
+          ],
+          "notes": "The retained Arctic-tower alternate shows this structure; this marker records its site."
+        }
+      ]
+    },
+    {
+      "key": "avarra",
+      "name": "Avarra",
+      "source": "avarra-closer-v2-final.png",
+      "transform_from_previous_preview": true,
+      "markers": [
+        {
+          "code": "B1",
+          "name": "Dawnmere",
+          "previous_preview_xy": [
+            790,
+            440
+          ],
+          "notes": ""
+        },
+        {
+          "code": "B2",
+          "name": "Bellwater",
+          "previous_preview_xy": [
+            948,
+            660
+          ],
+          "notes": ""
+        },
+        {
+          "code": "B3",
+          "name": "Fen Lantern",
+          "previous_preview_xy": [
+            1328,
+            533
+          ],
+          "notes": ""
+        },
+        {
+          "code": "B4",
+          "name": "Sedge Neck",
+          "previous_preview_xy": [
+            1146,
+            550
+          ],
+          "notes": "Drowned marsh approach toward The Vael."
+        },
+        {
+          "code": "B5",
+          "name": "Dry ridges and woodland enclaves",
+          "previous_preview_xy": [
+            654,
+            308
+          ],
+          "notes": ""
+        },
+        {
+          "code": "B6",
+          "name": "Orchard Islands",
+          "previous_preview_xy": [
+            730,
+            560
+          ],
+          "notes": ""
+        },
+        {
+          "code": "B7",
+          "name": "Brackish Steps",
+          "previous_preview_xy": [
+            834,
+            750
+          ],
+          "notes": "River and tidal households."
+        },
+        {
+          "code": "B8",
+          "name": "Foothill Gardens",
+          "previous_preview_xy": [
+            487,
+            574
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "key": "serevain",
+      "name": "Serevain",
+      "source": "serevain-closer-v2-final.png",
+      "transform_from_previous_preview": true,
+      "markers": [
+        {
+          "code": "C1",
+          "name": "Khar Dorum",
+          "previous_preview_xy": [
+            812,
+            423
+          ],
+          "notes": ""
+        },
+        {
+          "code": "C2",
+          "name": "Embercrown",
+          "previous_preview_xy": [
+            1080,
+            728
+          ],
+          "notes": ""
+        },
+        {
+          "code": "C3",
+          "name": "Salt Ladder",
+          "previous_preview_xy": [
+            477,
+            340
+          ],
+          "notes": ""
+        },
+        {
+          "code": "C4",
+          "name": "Cool Cavern Margins",
+          "previous_preview_xy": [
+            747,
+            561
+          ],
+          "notes": "Inhabited underground margins, not a surface blight."
+        },
+        {
+          "code": "C5",
+          "name": "Escarpment Villages",
+          "previous_preview_xy": [
+            540,
+            448
+          ],
+          "notes": ""
+        },
+        {
+          "code": "C6",
+          "name": "Spring Compact Terraces",
+          "previous_preview_xy": [
+            988,
+            580
+          ],
+          "notes": ""
+        },
+        {
+          "code": "C7",
+          "name": "Old Volcanic Ridges",
+          "previous_preview_xy": [
+            1230,
+            600
+          ],
+          "notes": ""
+        },
+        {
+          "code": "C8",
+          "name": "Northern Estuary Approach",
+          "previous_preview_xy": [
+            968,
+            285
+          ],
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "key": "nacre",
+      "name": "The Nacre Crown",
+      "source": "nacre-crown-closer-v2-final.png",
+      "transform_from_previous_preview": true,
+      "markers": [
+        {
+          "code": "D1",
+          "name": "Lumenreach",
+          "previous_preview_xy": [
+            1009,
+            470
+          ],
+          "notes": ""
+        },
+        {
+          "code": "D2",
+          "name": "Windward Mooring",
+          "previous_preview_xy": [
+            1270,
+            645
+          ],
+          "notes": "Receiving ledge on the outer eastern curve; airship access."
+        },
+        {
+          "code": "D3",
+          "name": "Cliff Garden Households",
+          "previous_preview_xy": [
+            835,
+            307
+          ],
+          "notes": ""
+        },
+        {
+          "code": "D4",
+          "name": "Cloud Forest Sites",
+          "previous_preview_xy": [
+            1172,
+            499
+          ],
+          "notes": ""
+        },
+        {
+          "code": "D5",
+          "name": "Lower Shelf Refuges",
+          "previous_preview_xy": [
+            906,
+            827
+          ],
+          "notes": ""
+        },
+        {
+          "code": "D6",
+          "name": "Reef Window",
+          "previous_preview_xy": [
+            1322,
+            482
+          ],
+          "notes": ""
+        },
+        {
+          "code": "D7",
+          "name": "Exposed Weather Posts",
+          "previous_preview_xy": [
+            744,
+            193
+          ],
+          "notes": ""
+        },
+        {
+          "code": "D8",
+          "name": "Inner Cliff Landing",
+          "previous_preview_xy": [
+            880,
+            541
+          ],
+          "notes": "Descriptive reference to the illustrated landing platform; no sea harbor is implied."
+        }
+      ]
+    }
+  ],
+  "authority_status": "Historical image-coordinate reference only. Use current layout/map_specification and register coordinates for new maps."
+}

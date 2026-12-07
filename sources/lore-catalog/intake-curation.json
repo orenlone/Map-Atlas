@@ -1,0 +1,92 @@
+{
+  "revision":"2026-12-04.4",
+  "source_commit":"5d7bad6d1818d074fa713d961b1837baad0679ad",
+  "source_root":"C:/Work/Agro_Repos_General/Severed_Valleys_Lore_Catalog",
+  "record_destination":"sources/lore-catalog/records",
+  "schema_destination":"sources/lore-catalog/schemas",
+  "ruling_destination":"sources/lore-catalog/rulings",
+  "regions":[
+    {"file":"the-vael.yaml","id":"sv:the-vael","existing":true,"parent_id":null,"biomes":[],"atlas_entry":{"file":"config/atlas-config.json","pointer":"/lands/0","expected_name":"The Vael"},"note":"Existing world-plan landmass scope. Canonical location_kind remains region; map format never changes it."},
+    {"file":"blackwood-basin.yaml","id":"location.severed-valleys.blackwood-basin","parent_id":"sv:the-vael","biomes":["blackwood_pines","blackwood_farms","blackwood_slate","shroud_margin","blackwood_marsh"],"note":"The owner explicitly places Blackwood Basin within The Vael. The local record is updated accordingly; the source Catalog is unchanged."},
+    {"file":"blackwood-forest.yaml","id":"location.severed-valleys.blackwood-forest","parent_id":"location.severed-valleys.blackwood-basin","biomes":["blackwood_pines"],"note":"The source places this vast forest under the Basin; no new forest boundary or scale is invented."},
+    {"file":"reliquary-road.yaml","id":"location.severed-valleys.reliquary-road","parent_id":"sv:the-vael:region_0","biomes":["reliquary_slate","ghost_white_pines","slate_switchback","silver_stag_chasm"],"note":"Northern Alpine regional context follows the owner's clarification; route sequence is described in the copied local regional geography. No surveyed road geometry is supplied here."},
+    {"file":"drowned-march.yaml","id":"sv:the-vael:region_6","existing":true,"parent_id":"sv:the-vael","biomes":["drowned_march"],"atlas_entry":{"file":"geography/layouts/The_Vael_Continent_Layout.json","pointer":"/regions/6","expected_name":"Drowned March"},"note":"Same named existing region. Preserve the accepted broad spatial polygon and its UI identity."},
+    {"file":"drowned-coast.yaml","id":"location.severed-valleys.drowned-coast","parent_id":null,"biomes":["drowned_coast"],"note":"Specific world placement remains unassigned in the Catalog. This is a selectable local scope, not a new island or a placement on The Vael."},
+    {"file":"ashen-wastes.yaml","id":"location.severed-valleys.ashen-wastes","parent_id":null,"biomes":["ashen_city"],"note":"Specific world placement remains unassigned. Ash-covered ruined city ground is not automatically a desert biome."}
+  ],
+  "region_updates":[
+    {
+      "id":"sv:the-vael:region_0","name":"Alpine","parent_id":"sv:the-vael",
+      "landmark_ids":["sv:landmark.LM001"],
+      "short_description":"Northern mountainous country of The Vael: high crags, slate routes, mountain settlements, gorge country, the Reliquary grouping and Ghost Woods. Sites within this large region are not assumed to be immediate neighbors.",
+      "atlas_entry":{"file":"geography/layouts/The_Vael_Continent_Layout.json","pointer":"/regions/0","expected_names":["Northern alpine belt","Alpine"]},
+      "aliases":["Northern alpine belt","Northern Alpine Heights"],
+      "canonical_record":{
+        "schema_version":2,"id":"location.severed-valleys.alpine","record_type":"location","title":"Alpine","aliases":["Northern alpine belt","Northern Alpine Heights"],"status":"canon","visibility":"gm-only",
+        "summary":"The northern mountainous region of The Vael, including its mountain-route/Reliquary country, Ghost Woods and established Alpine settlements and gorge country.",
+        "collection_ids":["severed-valleys"],"location_ids":["location.severed-valleys.the-vael"],"area_ids":[],"keywords":["Alpine","North Vael","mountains","Reliquary Road","Ghost Woods"],"tags":["region","alpine"],"canon_dependencies":["location.severed-valleys.the-vael"],"related_ids":[],"source_manuscripts":[],"asset_ids":[],"conflict_ids":[],
+        "source_references":[{"source_path":"sources/the-vael/regional-geography.md","ingestion_batch_id":null,"locator":"Named regions within The Vael and Alpine geographic content","evidence_kind":"operator-ruling","notes":"Owner-confirmed regional context on 4 December 2026, completed locally in Map-Atlas from copied geographic data. This record is not claimed to have been copied from a missing Catalog file."}],
+        "claims":[],"provenance":{"source_type":"operator-confirmed-geography","source_paths":["sources/the-vael/regional-geography.md"],"ingestion_batch_ids":[],"creator":"Developer AI following owner clarification","source":"Owner's explicit regional placement and the copied geographic descriptions","created_or_acquired":"2026-12-04","ownership_or_license":"operator-supplied","source_asset_id":null,"transformations":["Completed the existing Alpine regional entry with named geographic data; retained its accepted outline and position."],"notes":"Local Atlas completion under the shared location schema; no external Catalog record was created or modified."},
+        "publication":{"intended_game":"None","foundry_targets":[]},"notes":"A geographic region, not a map style or a diagram division. Regional membership does not make distant sites immediate neighbors.",
+        "geography":{
+        "location_kind":"region","parent_location_id":"location.severed-valleys.the-vael",
+        "child_location_ids":["location.severed-valleys.reliquary-road","location.severed-valleys.eagles-nest","location.severed-valleys.needlewash-gorge"],
+        "contained_location_ids":["location.severed-valleys.reliquary-road","location.severed-valleys.ghost-woods","location.severed-valleys.eagles-nest","location.severed-valleys.talon-outpost","location.severed-valleys.needlewash-gorge"],
+        "connected_location_ids":[],
+        "biomes":[
+          {"name":"slate mountain","role":"primary","notes":"Steep cliffs, high plateaus and mountain-route ground; actual boundaries remain those already supplied."},
+          {"name":"high alpine crags","role":"secondary","notes":"The exposed mountainside country around the Alpine settlements."},
+          {"name":"sub-alpine timberline shelf","role":"secondary","notes":"Local shelves such as Talon Outpost's road setting."},
+          {"name":"petrified white-pine grove","role":"secondary","notes":"The Ghost Woods environment; not a description of every Alpine or Blackwood tree."}
+        ],
+        "access_notes":"Mountain roads, switchbacks and distinct gorge crossings serve the region. Eagle's Nest has multiple approaches and a north-south road to Talon Outpost. The Reliquary route and Ghost Woods retain their own approach relationships; membership in Alpine does not shorten distant travel.",
+        "spatial_notes":"Northern Vael's mountainous region, distinct from Blackwood Basin. The mountain-ascent/Reliquary grouping and Ghost Woods belong to this regional context. Graphic presentation is not a world layout, a new set of regions or proof of distances. Silver Stag and Needlewash remain separate chasms."
+        },
+        "population":{"resident_ids":[],"creature_ids":[],"faction_ids":[]},
+        "story_links":{"story_ids":[],"adventure_ids":[],"encounter_ids":[],"event_ids":[],"concept_ids":[]},
+        "maps":{"primary_map_asset_id":null,"other_map_asset_ids":[],"map_revision_notes":"Retains the existing Northern alpine belt outline; no new surveyed geometry."},
+        "current_condition":{"summary":"Northern mountain country with inhabited approaches, high routes, distinct gorge crossings and the local Ghost Woods environment.","effective_from_event_id":null,"source_references":[],"notes":""}
+      }
+    }
+  ],
+  "locations":[
+    {"file":"oakhaven.yaml","region_id":"location.severed-valleys.blackwood-basin","biomes":["oakhaven_ground"]},
+    {"file":"thornes-folly.yaml","region_id":"location.severed-valleys.blackwood-basin","biomes":["thornes_farmyard"]},
+    {"file":"the-ironwood-watch.yaml","region_id":"location.severed-valleys.blackwood-basin","biomes":["blackwood_pines"]},
+    {"file":"shrouded-road-mire.yaml","region_id":"location.severed-valleys.blackwood-basin","biomes":["road_mire"]},
+    {"file":"old-ada-rell-estate.yaml","id":"sv:S024","existing":true,"region_id":"location.severed-valleys.blackwood-basin","biomes":["blackwood_pines"],"atlas_entry":{"file":"locations/location_register.json","pointer":"/small_places/23","expected_id":"S024"}},
+    {"file":"spore-scarred-logging-camp.yaml","id":"sv:S025","existing":true,"region_id":"location.severed-valleys.blackwood-basin","biomes":["spore_logging"],"atlas_entry":{"file":"locations/location_register.json","pointer":"/small_places/24","expected_id":"S025"}},
+    {"file":"limber-flumes.yaml","region_id":"location.severed-valleys.blackwood-basin","biomes":["blackwood_pines"]},
+    {"file":"fallow-family-farmstead.yaml","region_id":"location.severed-valleys.blackwood-basin","biomes":["fallow_fields"]},
+    {"file":"reed-family-cattle-grounds.yaml","region_id":"location.severed-valleys.blackwood-basin","biomes":["reed_pasture"]},
+    {"file":"millers-watermill.yaml","region_id":"location.severed-valleys.blackwood-basin","biomes":["blackwood_pines"]},
+    {"file":"mud-markets.yaml","region_id":"location.severed-valleys.blackwood-basin","biomes":["blackwood_pines"]},
+    {"file":"parish-of-the-dawn.yaml","region_id":"location.severed-valleys.blackwood-basin","biomes":["parish_temple_ground"]},
+    {"file":"the-leaky-flagon.yaml","region_id":"location.severed-valleys.blackwood-basin","biomes":["blackwood_tap_ground"]},
+    {"file":"eagles-nest.yaml","id":"sv:H1","existing":true,"region_id":"sv:the-vael:region_0","biomes":["eagles_alpine"],"atlas_entry":{"file":"locations/location_register.json","pointer":"/hubs/0","expected_id":"H1"}},
+    {"file":"talon-outpost.yaml","id":"sv:S001","existing":true,"region_id":"sv:the-vael:region_0","biomes":["talon_shelf"],"atlas_entry":{"file":"locations/location_register.json","pointer":"/small_places/0","expected_id":"S001"}},
+    {"file":"ironwood-canopy-outpost.yaml","id":"sv:S023","existing":true,"region_id":"location.severed-valleys.reliquary-road","biomes":["reliquary_slate"],"atlas_entry":{"file":"locations/location_register.json","pointer":"/small_places/22","expected_id":"S023"},"note":"Existing Iron Canopy Outpost is the same northern treetop-platform site in the Atlas regional review; retain its S023 identity and display alias. Canonical title is Ironwood Canopy Outpost."},
+    {"file":"ghost-woods.yaml","region_id":"location.severed-valleys.reliquary-road","biomes":["ghost_white_pines"]},
+    {"file":"shrouded-switchbacks.yaml","region_id":"location.severed-valleys.reliquary-road","biomes":["slate_switchback"]},
+    {"file":"chasm-of-the-silver-stag.yaml","region_id":"location.severed-valleys.reliquary-road","biomes":["silver_stag_chasm"]},
+    {"file":"dead-mans-curve.yaml","region_id":"location.severed-valleys.reliquary-road","biomes":["reliquary_slate"]},
+    {"file":"abandoned-toll-house.yaml","region_id":"location.severed-valleys.reliquary-road","biomes":["reliquary_slate"]},
+    {"file":"reliquary-grounds.yaml","region_id":"location.severed-valleys.reliquary-road","biomes":["reliquary_slate"]},
+    {"file":"false-cathedral.yaml","region_id":"location.severed-valleys.reliquary-road","biomes":["reliquary_slate"]},
+    {"file":"sealed-outbuilding.yaml","region_id":"location.severed-valleys.reliquary-road","biomes":["reliquary_slate"]},
+    {"file":"abyssal-peak.yaml","region_id":"location.severed-valleys.reliquary-road","biomes":["reliquary_slate"]},
+    {"file":"vael-solaar.yaml","region_id":"sv:the-vael:region_9","biomes":["vael_ruin_ground"]},
+    {"file":"harrowed-verge.yaml","region_id":"sv:the-vael:region_9","biomes":["harrowed_lowland"]}
+  ],
+  "landmarks":[
+    {"file":"elen-solaar.yaml","id":"sv:landmark.LM002","existing":true,"region_id":"sv:the-vael:region_8","biomes":["elen_valley"],"atlas_entry":{"file":"locations/landmark_register.json","pointer":"/landmarks/1","expected_id":"LM002"}},
+    {"file":"needlewash-gorge.yaml","id":"sv:landmark.LM003","existing":true,"region_id":"sv:the-vael:region_0","biomes":["needlewash"],"atlas_entry":{"file":"locations/landmark_register.json","pointer":"/landmarks/2","expected_id":"LM003"}}
+  ],
+  "reference_only":["severed-valleys.yaml","unassigned.yaml"],
+  "excluded":[
+    {"file":"veys-dungeon.yaml","reason":"Private fortress adventure plots, NPC dossiers and room/map operations are excluded by Atlas ownership instructions. Public Vey's Overlook remains the existing LM001 designation."},
+    {"file":"sanguine-reliquary-cathedral.yaml","reason":"Private dungeon-room record; exterior temple geography is represented by false-cathedral."},
+    {"file":"sanguine-reliquary-portal-sanctum.yaml","reason":"Private dungeon-room/secret portal details are outside the world geography extraction."},
+    {"file":"sanguine-reliquary-torture-chamber.yaml","reason":"Private dungeon-room encounter details are outside the world geography extraction."}
+  ]
+}

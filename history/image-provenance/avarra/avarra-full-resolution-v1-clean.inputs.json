@@ -1,0 +1,12 @@
+[
+  {
+    "file": "C:\\temp-new-content\\continent-maps\\avarra-full-resolution-v1.png",
+    "role": "The actual full-resolution refinement. Make only the tiny bone-yard hut-removal correction; preserve its finished painting and all other locations.",
+    "size": [
+      5056,
+      3392
+    ],
+    "sha256": "bf6840b881bc94baab60c53d20e69c14e05e54308bc4c141b56d9953b2f73565",
+    "input_encoding": "original file bytes; no resizing or recompression"
+  }
+]

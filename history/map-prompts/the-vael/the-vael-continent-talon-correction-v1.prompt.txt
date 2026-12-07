@@ -1,0 +1,11 @@
+Edit IMAGE 1, the text-free painted continent map, using IMAGE 2 as a same-size edit mask. BLACK patches are the only editable areas; preserve every WHITE area exactly. Keep landscape 3:2, native 4K, the exact same map, art style, geography, lighting, frame and compass. No text or labels.
+
+There are four small editing patches. Perform only these specific corrections:
+
+1. The narrow lower black patch surrounds the tall square tower currently behind the eastern blue-roof house on Vey's high shelf. REMOVE that tall tower from this shelf. Restore the small background area it occupied with matching trees, planted grounds and path. Preserve the surrounding cliff and other buildings.
+
+2. The isolated upper black patch, beside the northbound road just NORTH/NORTHWEST of the T road junction toward the mountain city, is the correct location for TALON OUTPOST. Place the SAME tall square tower there, matching its scale and painted appearance. Add only a very small coherent stone-and-timber annex or two at its base so it reads clearly as an attractive roofed waystation rather than unrecognizable marks. Its base must be north of the east-west road, beside the northbound road, close to the junction. Do not leave a duplicate tall tower next to Vey's houses. The outpost is small in continent scale.
+
+3. The two short black patches cover Vey's two main blue/grey-roofed houses. Restore their graceful ELVEN character while retaining their exact two low horizontal footprints and positions: refined pale carved stone, slender arched windows and doors, delicate leaf-pattern detailing, elegant slightly swept grey-blue slate roofs and a subtle luminous, well-kept finish. Make these small elven residences/work houses clear and beautifully painted, with crisp miniature architectural detail. Tidy only the tiny immediate ground edges within these patches. Leave their surrounding leafy grove and other plateau structures unchanged.
+
+The source tower and new outpost areas are separate, with preserved map between them. Do not paint a big continuous region. Keep every unmasked feature exactly in place: all roads, cliffs, mountains, cities, forests, rivers, shoreline, meadows, ruins, swamp and blight. All geography, framing and composition remain the same. Keep the entire map text-free. Return the completed same landscape 4K map.

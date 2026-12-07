@@ -1,0 +1,22 @@
+[
+  {
+    "file": "C:\\temp-new-content\\continent-maps\\avarra-v3-color-wireframe.png",
+    "role": "IMAGE 1: GEOGRAPHY ONLY. Biome tint colors are diagram categories, NOT the painting palette. Small squares/dots are planning anchors, not visible labels.",
+    "size": [
+      1800,
+      1200
+    ],
+    "sha256": "a1d931c06b0d82adc74cdb52c5ddc3ac538f7625df3c4e23f50d30cc0dbc32bc",
+    "input_encoding": "original file bytes; no resizing or recompression"
+  },
+  {
+    "file": "C:\\temp-new-content\\continent-maps\\painted-continent-style-reference.jpg",
+    "role": "IMAGE 2: PAINTED CRAFT ONLY. Do not copy its muted colors, geography or oversized architecture. Use the much richer varied colors requested in the prompt.",
+    "size": [
+      2048,
+      1131
+    ],
+    "sha256": "0a54ab78c1bcf1ed3a2438a98e0ff682517b048650e93df9fdbb843f0c3229da",
+    "input_encoding": "original file bytes; no resizing or recompression"
+  }
+]

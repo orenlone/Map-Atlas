@@ -1,0 +1,31 @@
+{
+  "preflight": [
+    {
+      "continent": "The Vael",
+      "markers": 28,
+      "bounds_and_separation_pass": true,
+      "source_ready": true
+    },
+    {
+      "continent": "Avarra",
+      "markers": 8,
+      "bounds_and_separation_pass": true,
+      "source_ready": false
+    },
+    {
+      "continent": "Serevain",
+      "markers": 8,
+      "bounds_and_separation_pass": true,
+      "source_ready": false
+    },
+    {
+      "continent": "The Nacre Crown",
+      "markers": 8,
+      "bounds_and_separation_pass": true,
+      "source_ready": true
+    }
+  ],
+  "all_maps_ready": false,
+  "overlays_applied": false,
+  "retry_question_pending": true
+}

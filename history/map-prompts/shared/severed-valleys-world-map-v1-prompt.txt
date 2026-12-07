@@ -1,0 +1,34 @@
+Use case: sketch-to-render / illustrated fantasy cartography.
+Create ONE finished player-facing world map for THE SEVERED VALLEYS, landscape orientation, at the highest available native image resolution. Aim for a 4K-or-better master if supported. The intended uses are a player handout and a beautiful website map. This is the first traditional illustrated map; the alternate game-atlas version will be made separately later.
+
+REFERENCES:
+Image 1 is the GEOGRAPHY AND COMPOSITION AUTHORITY: the world relationship wireframe. Follow its four continent silhouettes, relative sizes, orientations, bays, promontories, and positions. Refine straight polygon edges into convincing finely irregular coastlines while preserving the underlying recognizable outlines. The Vael is the largest central/northern continent; Avarra is west/left; Serevain is south/below The Vael; the Nacre Crown is an isolated crescent-shaped island continent east/right. Preserve these relationships. Adapt the surrounding ocean and margins to an expansive landscape composition without stretching individual landmass proportions.
+Image 2 is ONLY the ARTISTIC STYLE reference: the existing painted Regional Road Map of the Realm. Use its hand-painted high-fantasy terrain, excellent readable serif lettering, parchment banners, finely inked architecture, softly shaded cliffs and mountains, rich woodland detail, restrained gold-and-oak ornamental border, and warm parchment character. Do NOT copy its regional composition, huge building scale, location positions, or frontier farm focus. This new artwork is a continental world atlas, so terrain and coastlines dominate and buildings are small symbolic vignettes.
+
+GEOGRAPHY AND NATURAL TOPOGRAPHY:
+THE VAEL: a long northern shoulder with snowy glacial mountains; a wide western bulge of wet forests and river valleys; a jagged eastern alpine spine of snow peaks, deep gorges and inhabited terraces. Distinct southwest and southeast southern projections. Blackwood Basin is in the western/southwestern forest country and the Drowned March lies farther southwest there. Eagle's Nest and Talon Outpost belong to the eastern mountain shelves. The Harrowed Verge is a localized dusky violet blighted tract on the southeast descent, far across the continent from the Drowned March, never immediately adjacent. Ilyrath is in the wetter western forest interior. Pale pearly Shroud ribbons thread some remote mountain passes and valleys, allowing the land to remain lush and alive.
+AVARRA: broad leaf-shaped body with a narrow eastern marsh neck reaching toward The Vael across a shallow channel. Low northwest wooded ridges, braided freshwater rivers, raised orchard islands, lush reed wetlands, southern estuaries and brackish margins. Dawnmere on a raised inland orchard island; Bellwater downstream by the fresh-to-brackish transition. The Sedge Neck is a discontinuous drowned land connection with a winding warded marsh path, not a broad dry bridge.
+SEREVAIN: broad northern shoulder and estuary approach, steep green western coast, high northwestern Resonant Mountains, snow on the highest ridges, dry cultivated inland terraces in their rain shadow, ochre Cinder Uplands and old volcanic promontories toward the east, a broad irregular southern foot. Khar Dorum at a mountain lake outlet in the northwest; Embercrown on lower dry terraces in the east/southeast. Natural drainage from highlands to lowlands; rivers divide downstream, not uphill.
+THE NACRE CROWN: follow the distinctive hooked crescent silhouette with a deeply indented western side, convex eastern sea cliff wall, and exposed upper and lower horns. A high rocky spine follows the eastern curve. Moist outer cloud forest, sheltered interior gardens and grassy ledges, short steep streams. Lumenreach on a stable inner/eastern shelf. Broken reefs and cliffs prevent a functional sea harbor; only small airship landing ledges. No bridge to another continent.
+
+SETTLEMENT SYMBOLS, SMALL AND DISTINCT:
+Eagle's Nest: compact inhabited white elven terraces with later slate, timber and stone fortifications.
+Ilyrath: a small crown of eight tree dwellings and a shared hall.
+Dawnmere: a modest orchard-island hall with a few merchant roofs, not a gigantic human castle.
+Bellwater: a few stilt houses, two piers and boats.
+Khar Dorum: a dwarven hall gate and small trading terrace beside a high lake.
+Embercrown: red stone courtyard, colored glass gardens and a few kiln roofs.
+Lumenreach: one college court, book arcade and terrace roofs, not a sprawling metropolis.
+Talon Outpost: a tiny fortified roadside compound near Eagle's Nest.
+Vey's Fortress: a small ancient mountain fortress near Talon, subordinate to the geography.
+Show thriving culturally distinct high-fantasy places, no character portraits, no default human medieval kingdom covering every continent.
+
+TEXT:
+Top parchment cartouche: "THE SEVERED VALLEYS".
+Four large elegant continent labels, exact spelling: "THE VAEL", "AVARRA", "SEREVAIN", "THE NACRE CROWN".
+Seven readable smaller hub labels, exact spelling: "Eagle's Nest", "Ilyrath", "Dawnmere", "Bellwater", "Khar Dorum", "Embercrown", "Lumenreach".
+Only these additional geographic labels where space permits: "Talon Outpost", "Vey's Fortress", "Blackwood Basin", "The Drowned March", "The Harrowed Verge", "Reliquary Road", "Sedge Neck". Reliquary Road belongs to the northern/northwestern mountain-and-forest approach on The Vael. Do not duplicate labels.
+Typeset labels legibly in dark ink with unobtrusive light backing or clear open space; never place letters over dense mountains. Prefer fewer correct, well-spaced labels over invented filler names.
+
+FINISH:
+A coherent overhead cartographic view with illustrated relief mountains and miniature settlement vignettes, calm desaturated blue-green sea, pale coastal washes, rich but controlled forest greens, snowy blue-gray highlands, golden dry uplands, parchment margins. An elegant compass rose, fine oak-leaf corner ornament and restrained scroll title match the supplied series. A few delicate dotted airship connections and one tiny airship at sea are appropriate; keep them secondary and never turn the image into a transit diagram. Maintain open sea and visual breathing room. No numeric distance scale, modern grid, worldbuilding notes, draft legends, interface panels, faction secrets, quest spoilers, invented political borders, logos, or watermarks.

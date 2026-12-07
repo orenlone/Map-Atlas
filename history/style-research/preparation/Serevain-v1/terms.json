@@ -1,0 +1,527 @@
+{
+  "factors": [
+    {
+      "id": "S01",
+      "label": "Illustration cue",
+      "test_text": "illustrated",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 1,
+      "source_quote": "finished illustrated fantasy",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S02",
+      "label": "Paint cue",
+      "test_text": "painted",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "finely painted natural forests",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S03",
+      "label": "Ink treatment",
+      "test_text": "subtle fine ink",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "subtle fine ink",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S04",
+      "label": "View angle",
+      "test_text": "high-angle",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "high-angle sweeping pictorial perspective",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S05",
+      "label": "Composition cue",
+      "test_text": "sweeping",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "high-angle sweeping pictorial perspective",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": true,
+      "observed_effect": null
+    },
+    {
+      "id": "S06",
+      "label": "Projection cue",
+      "test_text": "pictorial perspective",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "high-angle sweeping pictorial perspective",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S07",
+      "label": "Dimensional cue",
+      "test_text": "dimensional",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "dimensional cream limestone",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S08",
+      "label": "Relief wording",
+      "test_text": "three-dimensional relief",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "three-dimensional relief",
+      "derivation_note": "Test independently of S07; equivalence is not assumed.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S09",
+      "label": "Modeling wording",
+      "test_text": "richly modeled",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "source_line": 5,
+      "source_quote": "richly modeled warm cream rock",
+      "derivation_note": "Test independently of S07/S08; equivalence is not assumed.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S10",
+      "label": "Material cue",
+      "test_text": "limestone",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "dimensional cream limestone",
+      "derivation_note": "May change geology/content, not merely rendering. Score that separately.",
+      "diagnostic_only_until_reviewed": true,
+      "observed_effect": null
+    },
+    {
+      "id": "S11",
+      "label": "Rock hue",
+      "test_text": "cream rock",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "source_line": 5,
+      "source_quote": "warm cream rock",
+      "derivation_note": "Remove warm from the original compound to isolate the cream-rock wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S12",
+      "label": "Temperature cue",
+      "test_text": "warm",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "source_line": 5,
+      "source_quote": "warm cream rock",
+      "derivation_note": "Isolated source adjective; record whether its effect is global or local.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S13",
+      "label": "Rock shading",
+      "test_text": "shaded rock",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "shaded rock",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S14",
+      "label": "Shadow depth",
+      "test_text": "deep shadows",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "source_line": 5,
+      "source_quote": "deep cool shadows",
+      "derivation_note": "Remove cool from the original compound; retain deep and shadows.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S15",
+      "label": "Shadow hue",
+      "test_text": "cool shadows",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "source_line": 5,
+      "source_quote": "deep cool shadows",
+      "derivation_note": "Remove deep from the original compound; retain cool and shadows.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S16",
+      "label": "Color wording",
+      "test_text": "richly colored",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "source_line": 5,
+      "source_quote": "richly colored",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S17",
+      "label": "Palette restraint",
+      "test_text": "restrained colors",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "rich restrained colors",
+      "derivation_note": "Separate restraint from richness; do not presume they reinforce each other.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S18",
+      "label": "Forest texture",
+      "test_text": "fine natural forest texture",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "source_line": 5,
+      "source_quote": "fine natural forest texture",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S19",
+      "label": "Vegetation variety",
+      "test_text": "varied vegetation",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "source_line": 5,
+      "source_quote": "varied rich vegetation",
+      "derivation_note": "Remove rich so vegetation variety is not bundled with color richness.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S20",
+      "label": "Atmospheric depth",
+      "test_text": "subtle atmospheric depth",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "source_line": 5,
+      "source_quote": "subtle atmospheric depth",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S21",
+      "label": "Biome edges",
+      "test_text": "natural transitions",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 22,
+      "source_quote": "natural transitions",
+      "derivation_note": "Region boundaries stay fixed; any moved boundary is recorded as drift.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S22",
+      "label": "Water treatment",
+      "test_text": "finely painted water",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "source_line": 5,
+      "source_quote": "finely painted water",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S23",
+      "label": "Softness wording",
+      "test_text": "softly painted",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 24,
+      "source_quote": "softly painted blue-green ocean",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S24",
+      "label": "Ocean hue",
+      "test_text": "blue-green ocean",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 24,
+      "source_quote": "softly painted blue-green ocean",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S25",
+      "label": "Coast lighting",
+      "test_text": "modest coastal glow",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 24,
+      "source_quote": "modest coastal glow",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S26",
+      "label": "Negative diagram cue",
+      "test_text": "not a flat diagram",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "source_line": 5,
+      "source_quote": "not a flat diagram or coarse cartoon",
+      "derivation_note": "Literal source wording.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S27",
+      "label": "Negative cartoon cue",
+      "test_text": "not a coarse cartoon",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "source_line": 5,
+      "source_quote": "not a flat diagram or coarse cartoon",
+      "derivation_note": "Restore the shared grammatical negation as a standalone clause; do not test coarse cartoon as a positive request.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S28",
+      "label": "Quality cue: refined",
+      "test_text": "refined",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "source_line": 5,
+      "source_quote": "refined painted Vael finish",
+      "derivation_note": "Vague cue tested explicitly; not presumed to define a visual style.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S29",
+      "label": "Quality cue: finished",
+      "test_text": "finished",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 1,
+      "source_quote": "finished illustrated fantasy",
+      "derivation_note": "Test separately from refined; equivalence is not assumed.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S30",
+      "label": "Quality cue: craftsmanship",
+      "test_text": "craftsmanship",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "craftsmanship",
+      "derivation_note": "Vague source cue; record any actual effect.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S31",
+      "label": "Quality cue: carefully",
+      "test_text": "carefully",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 24,
+      "source_quote": "carefully painted continent",
+      "derivation_note": "Isolate the adverb from painted; no predicted effect is asserted.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S32",
+      "label": "General detail cue",
+      "test_text": "fine detail",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-full-resolution-v1.inputs.json",
+      "source_line": 4,
+      "source_quote": "refine fine painted terrain, water, rock and vegetation detail",
+      "derivation_note": "Extract the generic fine/detail words; the source compound also contains the separately tested painted cue.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S33",
+      "label": "Genre cue",
+      "test_text": "fantasy",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 1,
+      "source_quote": "finished illustrated fantasy",
+      "derivation_note": "Genre can alter style or invent content; score both rather than silently holding this word fixed.",
+      "diagnostic_only_until_reviewed": true,
+      "observed_effect": null
+    },
+    {
+      "id": "S34",
+      "label": "Clarity cue",
+      "test_text": "clear",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "clear miniature architecture",
+      "derivation_note": "Hold site positions/footprints fixed; record if clear instead enlarges symbols.",
+      "diagnostic_only_until_reviewed": true,
+      "observed_effect": null
+    },
+    {
+      "id": "S35",
+      "label": "Quality cue in reference caption",
+      "test_text": "beautiful",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\generate-other-continent.py",
+      "source_line": 46,
+      "source_quote": "beautiful modeled relief",
+      "derivation_note": "This word occurred in an actual reference-role caption, outside the saved main prompt.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S36",
+      "label": "Painterly cue in reference caption",
+      "test_text": "painterly",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\finish-map-pass.py",
+      "source_line": 30,
+      "source_quote": "rich painterly modeling",
+      "derivation_note": "This word occurred in the style-reference role caption. No style image is supplied in this experiment.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S37",
+      "label": "Painterly-depth wording",
+      "test_text": "painterly depth",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 22,
+      "source_quote": "painterly depth",
+      "derivation_note": "Test the complete source phrase separately from painterly and three-dimensional relief; equivalence is not assumed.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S38",
+      "label": "Cleanliness cue",
+      "test_text": "visually clean",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 24,
+      "source_quote": "visually clean",
+      "derivation_note": "May change texture, clutter or contrast. Do not presume it only improves readability.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S39",
+      "label": "Negative flat-shape cue",
+      "test_text": "Do not copy the wireframe's flat shapes",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "Do not copy the wireframe's flat shapes, straight polygon corners or diagram appearance",
+      "derivation_note": "Split the shared source negative into its own clause; test separately from not a flat diagram.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S40",
+      "label": "Negative polygon-corner cue",
+      "test_text": "Do not copy the wireframe's straight polygon corners",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "Do not copy the wireframe's flat shapes, straight polygon corners or diagram appearance",
+      "derivation_note": "Potentially changes the coast geometry; diagnostic until the resulting geographic effect is assessed.",
+      "diagnostic_only_until_reviewed": true,
+      "observed_effect": null
+    },
+    {
+      "id": "S41",
+      "label": "Negative diagram-appearance wording",
+      "test_text": "Do not copy the wireframe's diagram appearance",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 5,
+      "source_quote": "Do not copy the wireframe's flat shapes, straight polygon corners or diagram appearance",
+      "derivation_note": "Test separately from S26 and S39; shared meaning does not establish equal model behavior.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S42",
+      "label": "Water-motion cue",
+      "test_text": "calm water",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 24,
+      "source_quote": "water calm and visually clean",
+      "derivation_note": "Reorder the source water/calm words as a standalone phrase; keep visually clean in its separate condition.",
+      "diagnostic_only_until_reviewed": false,
+      "observed_effect": null
+    },
+    {
+      "id": "S43",
+      "label": "Shallow-water cue",
+      "test_text": "natural shallows",
+      "source_file": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "source_line": 24,
+      "source_quote": "Natural shallows",
+      "derivation_note": "A physical-water/content cue as well as an appearance cue; score invented bathymetry/content separately.",
+      "diagnostic_only_until_reviewed": true,
+      "observed_effect": null
+    }
+  ],
+  "source_context_classification": [
+    {
+      "cue": "miniature architecture / SMALL settlement glyphs / site footprint limits",
+      "treatment": "Fixed content/scale constraint. Test the clear cue separately; do not change site size to obtain a style effect."
+    },
+    {
+      "cue": "warm stone terraces, stone halls, volcanic country, snow, forest, cultivation",
+      "treatment": "Geographic/content requirements stay fixed. The explicit limestone factor is diagnostic and is rejected for production if it changes the required material/content."
+    },
+    {
+      "cue": "fine local paths, organic tributaries, fine believable rocky shores",
+      "treatment": "Existing route, waterway and shoreline placement stays fixed. Test the generic detail cue separately. Never add geography to satisfy a styling term."
+    },
+    {
+      "cue": "rich restrained colors / warm cream rock / deep cool shadows",
+      "treatment": "Split into separately listed factor texts. The full source compound remains in provenance; no claim of equivalence or additivity."
+    },
+    {
+      "cue": "finely painted natural forests / fine painted textures",
+      "treatment": "Paint, forest texture and generic detail are separately tested; G04 is the declared combination. These wordings are not assumed to be interchangeable."
+    },
+    {
+      "cue": "richly painted natural transitions",
+      "treatment": "Paint, richness and transition treatment are separately listed. The untested exact compound is not declared proven by its parts."
+    },
+    {
+      "cue": "artistic refinement, color quality, same care, beautiful modeled relief",
+      "treatment": "Individual quality cues finished/refined/craftsmanship/carefully/beautiful and modeling are explicit tests. Relational phrases referring to an absent reference are not supplied as hidden instructions."
+    },
+    {
+      "cue": "match IMAGE 2 / approved Vael finish / same Nacre improvement treatment",
+      "treatment": "Reference context is excluded from word tests. No style image or undeclared text-only reference is used; reference-image dependence would require a later separate experiment."
+    },
+    {
+      "cue": "finished/full-resolution labels, native 4K, 3:2",
+      "treatment": "Resolution and framing are fixed settings. Finished is also tested as the literal quality word, not as a resolution change."
+    },
+    {
+      "cue": "no frame/text/compass, ocean margins, preserve coast and geography",
+      "treatment": "Fixed presentation/geography requirements in every condition, not artistic factors."
+    },
+    {
+      "cue": "painterly depth / visually clean / calm / natural shallows",
+      "treatment": "Explicit separate conditions S37/S38/S42/S43; these source cues are not silently merged into other factors."
+    },
+    {
+      "cue": "flat shapes / straight polygon corners / diagram appearance",
+      "treatment": "Explicit separate negative conditions S39-S41. Negation is preserved; geometry effects are scored rather than repaired."
+    }
+  ]
+}

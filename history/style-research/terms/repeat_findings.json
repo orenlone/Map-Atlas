@@ -1,0 +1,102 @@
+{
+  "method": "Independent assistant image-only review of anonymously named files. No prompt/term names provided to that reviewer. Ratings are qualitative, not objective measurements.",
+  "within_reviewer_control_range": {
+    "linework": [
+      2,
+      2
+    ],
+    "shading": [
+      3,
+      4
+    ],
+    "photo_texture": [
+      1,
+      2
+    ]
+  },
+  "ink": {
+    "conditions": [
+      "S03",
+      "R01"
+    ],
+    "submitted_requests_identical": true,
+    "review_scores": [
+      [
+        4,
+        1,
+        0
+      ],
+      [
+        4,
+        1,
+        0
+      ]
+    ],
+    "conclusion": "Two-sample directional support for dominant ink/flat wash. Useful diagnostic control, but flatter than chosen Serevain; not adopted as a standalone production style."
+  },
+  "high_angle": {
+    "conditions": [
+      "S04",
+      "R02"
+    ],
+    "submitted_requests_identical": true,
+    "review_scores": [
+      [
+        1,
+        4,
+        4
+      ],
+      [
+        3,
+        3,
+        1
+      ]
+    ],
+    "conclusion": "Photographic appearance did not repeat. Do not claim that high-angle reliably causes photorealism."
+  },
+  "raw_review": {
+    "C00A": {
+      "artistic_ink_linework": 2,
+      "modeled_volumetric_shading": 3,
+      "photographic_surface_texture": 1,
+      "observation": "Soft, bright parchment cream and muted sage/ochre surround shaded charcoal mountain ridges, finely mottled forest canopies, and nearly flat pale blue water, with conspicuous rectangular gray, ochre, and lavender overlays and diagrammatic field lines.",
+      "style_ambiguity": "Mountain and forest texture mixes drawn marks with shaded relief, but does not resolve into convincing photographic detail."
+    },
+    "C00B": {
+      "artistic_ink_linework": 2,
+      "modeled_volumetric_shading": 4,
+      "photographic_surface_texture": 2,
+      "observation": "Cool, moderately dark blue water and pale tan land frame deeply sculpted mountain ridges and stepped earth forms, densely stippled green forests, flat lake and river fills, an angular island boundary, abrupt rectangular terrain transitions, and a lavender square.",
+      "style_ambiguity": "The sea-floor and mountain relief suggest rendered terrain or bathymetry, while forests and symbols retain a drawn map character."
+    },
+    "S03": {
+      "artistic_ink_linework": 4,
+      "modeled_volumetric_shading": 1,
+      "photographic_surface_texture": 0,
+      "observation": "High-key warm cream, pale green, tan, and washed blue support fine contour lines and hatching across mountains, individually outlined forest crowns, and lightly washed water, with a lavender square and patterned terrace bands but little block-like relief.",
+      "style_ambiguity": "Fine hatching suggests modest mountain volume, although the overall image reads as an ink-and-wash illustration."
+    },
+    "R02": {
+      "artistic_ink_linework": 3,
+      "modeled_volumetric_shading": 3,
+      "photographic_surface_texture": 1,
+      "observation": "A bright pale blue surround contrasts with tan/olive land, strongly shaded and outlined gray mountains, rounded textured forest crowns, and a dark blue gradient lake, while a lavender square, large angular terrain patches, and neatly striped fields remain obvious diagram elements.",
+      "style_ambiguity": "Forest canopies and mountain faces mix illustrative outlines with modeled depth; surface mottling remains predominantly painted."
+    },
+    "R01": {
+      "artistic_ink_linework": 4,
+      "modeled_volumetric_shading": 1,
+      "photographic_surface_texture": 0,
+      "observation": "Muted cream, gray, green, ochre, and lavender blocks sit on a subdued blue surround, with thin hatched mountain symbols, repeated outlined conifers, lightly graded blue water, prominent straight rectangular color boundaries, and highly schematic terrace and crack patterns.",
+      "style_ambiguity": "Small amounts of hatching and lake gradients provide slight depth, but broad land regions remain flat graphic fills."
+    },
+    "S04": {
+      "artistic_ink_linework": 1,
+      "modeled_volumetric_shading": 4,
+      "photographic_surface_texture": 4,
+      "observation": "Dark, high-contrast gray-brown terrain and deep green forests sit against a bright cyan surround, with sharply lit volumetric mountain faces, granular aerial-looking vegetation and fields, a flat gray-blue lake, bright schematic rivers and paths, an angular cutout edge, and a translucent lavender square.",
+      "style_ambiguity": "The terrain resembles satellite-textured rendered relief rather than a literal photograph, while mapped lines and overlays are distinctly synthetic."
+    }
+  },
+  "production_recipe_confirmed": false
+}

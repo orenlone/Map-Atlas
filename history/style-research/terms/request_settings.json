@@ -1,0 +1,29 @@
+{
+  "endpoint": "https://aiplatform.googleapis.com/v1/projects/agro-5noh/locations/global/publishers/google/models/gemini-3.1-flash-image:generateContent",
+  "generationConfig": {
+    "responseModalities": [
+      "TEXT",
+      "IMAGE"
+    ],
+    "imageConfig": {
+      "aspectRatio": "3:2",
+      "imageSize": "1K"
+    }
+  },
+  "temperature_top_p_seed": "Omitted consistently; do not invent unsupported settings. Repeated conditions measure ordinary variation.",
+  "request_context": "Fresh single-turn request per trial; no chat history or additional style captions.",
+  "generation_image_input": "C:\\temp-new-content\\prompt-term-test\\inputs\\serevain-generation-wireframe.png",
+  "generation_input_sha256": "3cdf024c5b798b4a3fabf2c62abf39e0591def7084341c9c7098b6b0c13314bd",
+  "generation_input_size": [
+    1800,
+    1200
+  ],
+  "input_encoding": "Original PNG bytes, without resizing or recompression.",
+  "style_image_inputs": [],
+  "comparison_target_not_sent_to_model": "C:\\temp-new-content\\continent-maps\\Chosen\\serevain-full-resolution-v1-clean.png",
+  "expected_output_size": [
+    1264,
+    848
+  ],
+  "experiment_resolution_note": "Owner authorized 1K testing; production-size validation is a separate later step."
+}

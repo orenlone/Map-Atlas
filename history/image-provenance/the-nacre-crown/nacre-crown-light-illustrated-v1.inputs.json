@@ -1,0 +1,22 @@
+[
+  {
+    "file": "C:\\temp-new-content\\continent-maps\\nacre-crown-wild-color-v3-improved.png",
+    "role": "IMAGE 1: The ACTUAL finished Nacre Crown PNG to adjust lightly. Preserve its geography, rich color, composition and most of its painted detail.",
+    "size": [
+      5056,
+      3392
+    ],
+    "sha256": "ff879e3b40ec7884c7bd9691ce1daacd1f2cd701a3ea7037894838b0cc17b1b3",
+    "input_encoding": "original file bytes; no resizing or recompression"
+  },
+  {
+    "file": "C:\\temp-new-content\\continent-maps\\the-vael-full-resolution-v1.png",
+    "role": "IMAGE 2: The Vael, STYLE REFERENCE ONLY for delicate illustrated linework. Borrow a restrained hint of its drawing treatment, not a full transformation. Copy no geography, palette or structures.",
+    "size": [
+      5056,
+      3392
+    ],
+    "sha256": "d16fb6531f3a9ccc284f7610e8eb08897ed08050ba69e9fc630c5ffe16c6ff81",
+    "input_encoding": "original file bytes; no resizing or recompression"
+  }
+]

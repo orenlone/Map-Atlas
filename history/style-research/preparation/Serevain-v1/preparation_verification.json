@@ -1,0 +1,13 @@
+{
+  "status": "ready_for_review_no_images_requested",
+  "single_terms": 43,
+  "initial_calls_planned": 55,
+  "confirmation_reserved": 8,
+  "transfer_reserved": 3,
+  "maximum_reserved": 66,
+  "prompt_isolation_verified": true,
+  "prompt_bytes_and_hashes_verified": true,
+  "source_files_unchanged": true,
+  "dry_run_passed": true,
+  "api_calls_made": 0
+}

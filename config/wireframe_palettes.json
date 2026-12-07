@@ -1,0 +1,2235 @@
+{
+  "schema_version": 1,
+  "workspace_root": ".",
+  "source_inventory": "../Map-App/config/consolidated_inventory.json",
+  "purpose": "Unified inventory of exact existing wireframe colors and symbols, retaining renderer-specific profiles.",
+  "scope": "Geographic guide diagrams only; these swatches do not prescribe the finished illustrated map's artistic palette.",
+  "notes": [
+    "No original renderer or layout was changed by this extraction.",
+    "There was no single shared source palette. This document records differences rather than silently normalizing them.",
+    "Colors are exact authored values; antialiasing creates additional intermediate pixel colors not listed here.",
+    "Lavender Serevain cavern margins (#D4C6DD) mean inhabited underground country, not evil or surface blight.",
+    "Vael Harrowed scar (#B9A4BF) is a separate local blight designation.",
+    "Symbols and line widths refer to each renderer's output pixels, not geographic distances.",
+    "Renderer source line references below refer to the copied local scripts at extraction time."
+  ],
+  "profiles": {
+    "original_atlas_sheets": {
+      "renderer": "../Map-App/geography/renderers/render-wireframes.ps1",
+      "output_dimensions": [
+        1600,
+        1100
+      ],
+      "colors": {
+        "canvas_and_actual_exterior": {
+          "hex": "#F7FAFB",
+          "rgb": [
+            247,
+            250,
+            251
+          ]
+        },
+        "continental_land_base": {
+          "hex": "#F7F5ED",
+          "rgb": [
+            247,
+            245,
+            237
+          ]
+        },
+        "world_land_base": {
+          "hex": "#E4ECE7",
+          "rgb": [
+            228,
+            236,
+            231
+          ]
+        },
+        "ink_and_coast": {
+          "hex": "#213C4B",
+          "rgb": [
+            33,
+            60,
+            75
+          ]
+        },
+        "muted_text": {
+          "hex": "#516C79",
+          "rgb": [
+            81,
+            108,
+            121
+          ]
+        },
+        "indicative_connections": {
+          "hex": "#647D87",
+          "rgb": [
+            100,
+            125,
+            135
+          ]
+        },
+        "rivers": {
+          "hex": "#39849D",
+          "rgb": [
+            57,
+            132,
+            157
+          ]
+        },
+        "grid_and_contours": {
+          "hex": "#BDCBD0",
+          "rgb": [
+            189,
+            203,
+            208
+          ]
+        },
+        "ridges": {
+          "hex": "#788590",
+          "rgb": [
+            120,
+            133,
+            144
+          ]
+        },
+        "snow": {
+          "hex": "#E8F0F5",
+          "rgb": [
+            232,
+            240,
+            245
+          ]
+        },
+        "forest": {
+          "hex": "#D8E8D7",
+          "rgb": [
+            216,
+            232,
+            215
+          ]
+        },
+        "wetland": {
+          "hex": "#CDE6E0",
+          "rgb": [
+            205,
+            230,
+            224
+          ]
+        },
+        "upland": {
+          "hex": "#EEE0C8",
+          "rgb": [
+            238,
+            224,
+            200
+          ]
+        },
+        "mountain": {
+          "hex": "#DEDFE6",
+          "rgb": [
+            222,
+            223,
+            230
+          ]
+        },
+        "cloud": {
+          "hex": "#DEDFF0",
+          "rgb": [
+            222,
+            223,
+            240
+          ]
+        },
+        "blight": {
+          "hex": "#E6D8E9",
+          "rgb": [
+            230,
+            216,
+            233
+          ]
+        },
+        "declared_water_palette": {
+          "hex": "#D7EAF1",
+          "rgb": [
+            215,
+            234,
+            241
+          ]
+        }
+      },
+      "symbols": [
+        {
+          "role": "coast",
+          "shape": "polygon outline",
+          "color_role": "ink_and_coast",
+          "width_px": 3
+        },
+        {
+          "role": "river",
+          "shape": "polyline",
+          "color_role": "rivers",
+          "width_px": 3
+        },
+        {
+          "role": "ridge",
+          "shape": "polyline with triangular peak strokes and pale elliptical contours",
+          "color_role": "ridges",
+          "width_px": 2
+        },
+        {
+          "role": "indicative_hub_connection",
+          "shape": "dashed polyline",
+          "color_role": "indicative_connections",
+          "width_px": 2
+        },
+        {
+          "role": "hub",
+          "shape": "filled square",
+          "size_px": [
+            12,
+            12
+          ],
+          "color_role": "ink_and_coast"
+        },
+        {
+          "role": "small_site_or_landing",
+          "shape": "unfilled circle",
+          "size_px": [
+            10,
+            10
+          ],
+          "color_role": "ink_and_coast"
+        },
+        {
+          "role": "terrain_zone",
+          "shape": "filled ellipse clipped to coastline",
+          "color_role": "named terrain category"
+        },
+        {
+          "role": "airship_hub_terminal",
+          "shape": "outlined rectangular text node",
+          "size_px": [
+            164,
+            58
+          ]
+        },
+        {
+          "role": "airship_minor_terminal",
+          "shape": "outlined elliptical text node",
+          "size_px": [
+            164,
+            58
+          ]
+        }
+      ],
+      "notes": [
+        "The Water palette entry is declared, but open exterior is the pale canvas color, not automatically the Water swatch.",
+        "This historical renderer has hardcoded geometry, text, north arrows and legends; it is not clean finished-map artwork.",
+        "The old legend combines 'cloud / cavern'; later JSONs explicitly distinguish Serevain subterranean habitation."
+      ]
+    },
+    "current_world": {
+      "renderer": "../Map-App/geography/renderers/render-current-world-layout.ps1",
+      "layout": "geography/layouts/World_Map_Layout.json",
+      "output_dimensions": [
+        1800,
+        1200
+      ],
+      "colors": {
+        "ocean": {
+          "hex": "#DCEBEF",
+          "rgb": [
+            220,
+            235,
+            239
+          ]
+        },
+        "land_base": {
+          "hex": "#EEE8D5",
+          "rgb": [
+            238,
+            232,
+            213
+          ]
+        },
+        "ink_and_sites": {
+          "hex": "#263E48",
+          "rgb": [
+            38,
+            62,
+            72
+          ]
+        },
+        "ridges": {
+          "hex": "#8B8682",
+          "rgb": [
+            139,
+            134,
+            130
+          ]
+        },
+        "rivers": {
+          "hex": "#4A91B2",
+          "rgb": [
+            74,
+            145,
+            178
+          ]
+        },
+        "coast": {
+          "hex": "#365563",
+          "rgb": [
+            54,
+            85,
+            99
+          ]
+        }
+      },
+      "symbols": [
+        {
+          "role": "coast",
+          "shape": "polygon outline",
+          "width_px": 2,
+          "color_role": "coast"
+        },
+        {
+          "role": "ridge",
+          "shape": "polyline",
+          "width_px": 3,
+          "color_role": "ridges"
+        },
+        {
+          "role": "river",
+          "shape": "polyline",
+          "width_px": 1.6,
+          "color_role": "rivers"
+        },
+        {
+          "role": "hub",
+          "shape": "filled circle",
+          "diameter_px": 5,
+          "color_role": "ink_and_sites"
+        },
+        {
+          "role": "minor_site",
+          "shape": "filled circle",
+          "diameter_px": 4,
+          "color_role": "ink_and_sites"
+        },
+        {
+          "role": "region",
+          "shape": "filled polygon clipped to coastline",
+          "color_source": "World_Map_Layout.json region.color"
+        }
+      ]
+    },
+    "vael_continent": {
+      "renderer": "../Map-App/geography/renderers/render-continent-layout.ps1",
+      "layout": "geography/layouts/The_Vael_Continent_Layout.json",
+      "output_dimensions": {
+        "annotated": [
+          2000,
+          1400
+        ],
+        "generation": [
+          1800,
+          1200
+        ]
+      },
+      "colors": {
+        "annotated_canvas": {
+          "hex": "#F7F8F5",
+          "rgb": [
+            247,
+            248,
+            245
+          ]
+        },
+        "annotated_ocean_box": {
+          "hex": "#E5EEF0",
+          "rgb": [
+            229,
+            238,
+            240
+          ]
+        },
+        "generation_ocean": {
+          "hex": "#D8E8EB",
+          "rgb": [
+            216,
+            232,
+            235
+          ]
+        },
+        "land_base": {
+          "hex": "#EFE9D8",
+          "rgb": [
+            239,
+            233,
+            216
+          ]
+        },
+        "ink_and_sites": {
+          "hex": "#233C43",
+          "rgb": [
+            35,
+            60,
+            67
+          ]
+        },
+        "ridges": {
+          "hex": "#8C8580",
+          "rgb": [
+            140,
+            133,
+            128
+          ]
+        },
+        "rivers": {
+          "hex": "#438DBA",
+          "rgb": [
+            67,
+            141,
+            186
+          ]
+        },
+        "roads": {
+          "hex": "#A07345",
+          "rgb": [
+            160,
+            115,
+            69
+          ]
+        },
+        "coast": {
+          "hex": "#3C5961",
+          "rgb": [
+            60,
+            89,
+            97
+          ]
+        },
+        "district_box": {
+          "hex": "#8C6597",
+          "rgb": [
+            140,
+            101,
+            151
+          ]
+        },
+        "annotated_peak_fill": {
+          "hex": "#F5F5F5",
+          "rgb": [
+            245,
+            245,
+            245
+          ],
+          "system_drawing_name": "WhiteSmoke"
+        },
+        "annotated_peak_outline": {
+          "hex": "#808080",
+          "rgb": [
+            128,
+            128,
+            128
+          ],
+          "system_drawing_name": "Gray"
+        }
+      },
+      "symbols": [
+        {
+          "role": "coast",
+          "shape": "polygon polyline",
+          "color_role": "coast",
+          "width_px": {
+            "annotated": 2.5,
+            "generation": 2
+          }
+        },
+        {
+          "role": "ridge",
+          "shape": "polyline; annotated chart also adds filled triangles",
+          "width_px": 5,
+          "color_role": "ridges"
+        },
+        {
+          "role": "river",
+          "shape": "polyline",
+          "width_px": {
+            "annotated": 2.5,
+            "generation": 2
+          },
+          "color_role": "rivers"
+        },
+        {
+          "role": "road",
+          "shape": "dashed polyline",
+          "width_px": {
+            "annotated": 2.2,
+            "generation": 1.5
+          },
+          "color_role": "roads"
+        },
+        {
+          "role": "site",
+          "shape": "filled circle",
+          "diameter_px": {
+            "annotated": 6,
+            "generation": 4
+          },
+          "color_role": "ink_and_sites"
+        },
+        {
+          "role": "eastern_adventure_district",
+          "shape": "dotted rectangle, annotated chart only",
+          "width_px": 1.7,
+          "color_role": "district_box"
+        },
+        {
+          "role": "region",
+          "shape": "filled polygon",
+          "color_source": "The_Vael_Continent_Layout.json region.color"
+        }
+      ]
+    },
+    "other_continents": {
+      "renderer": "../Map-App/geography/renderers/render-other-continent-guides.ps1",
+      "layout": "geography/layouts/Other_Continents_Layout.json",
+      "output_dimensions": [
+        1800,
+        1200
+      ],
+      "colors": {
+        "ocean": {
+          "hex": "#D9E8EC",
+          "rgb": [
+            217,
+            232,
+            236
+          ]
+        },
+        "land_base": {
+          "hex": "#E8DFCA",
+          "rgb": [
+            232,
+            223,
+            202
+          ]
+        },
+        "ridges": {
+          "hex": "#817E7C",
+          "rgb": [
+            129,
+            126,
+            124
+          ]
+        },
+        "rivers": {
+          "hex": "#448BB1",
+          "rgb": [
+            68,
+            139,
+            177
+          ]
+        },
+        "coast": {
+          "hex": "#385762",
+          "rgb": [
+            56,
+            87,
+            98
+          ]
+        },
+        "hubs_and_sites": {
+          "hex": "#2F4F4F",
+          "rgb": [
+            47,
+            79,
+            79
+          ],
+          "system_drawing_name": "DarkSlateGray"
+        }
+      },
+      "symbols": [
+        {
+          "role": "coast",
+          "shape": "polygon outline",
+          "width_px": 2,
+          "color_role": "coast"
+        },
+        {
+          "role": "ridge",
+          "shape": "polyline",
+          "width_px": 5,
+          "color_role": "ridges"
+        },
+        {
+          "role": "river",
+          "shape": "polyline",
+          "width_px": 2.5,
+          "color_role": "rivers"
+        },
+        {
+          "role": "hub",
+          "shape": "filled square",
+          "size_px": [
+            6,
+            6
+          ],
+          "color_role": "hubs_and_sites"
+        },
+        {
+          "role": "site",
+          "shape": "filled circle",
+          "diameter_px": 3.6,
+          "color_role": "hubs_and_sites"
+        },
+        {
+          "role": "region",
+          "shape": "filled polygon clipped to coastline",
+          "color_source": "Other_Continents_Layout.json region.color"
+        }
+      ]
+    },
+    "talon_local_correction": {
+      "renderer": "../Map-App/geography/renderers/draw-talon-try-1-wireframe.ps1",
+      "output_dimensions": [
+        1100,
+        860
+      ],
+      "colors": {
+        "canvas": {
+          "hex": "#F8FAF8",
+          "rgb": [
+            248,
+            250,
+            248
+          ]
+        },
+        "ink": {
+          "hex": "#223E46",
+          "rgb": [
+            34,
+            62,
+            70
+          ]
+        },
+        "local_ground": {
+          "hex": "#F1ECDC",
+          "rgb": [
+            241,
+            236,
+            220
+          ]
+        },
+        "tended_elven_grounds": {
+          "hex": "#D4E1C9",
+          "rgb": [
+            212,
+            225,
+            201
+          ]
+        },
+        "roads_and_tracks": {
+          "hex": "#9D724B",
+          "rgb": [
+            157,
+            114,
+            75
+          ]
+        },
+        "tower": {
+          "hex": "#B6C8D3",
+          "rgb": [
+            182,
+            200,
+            211
+          ]
+        },
+        "house_roofs": {
+          "hex": "#C6D2DA",
+          "rgb": [
+            198,
+            210,
+            218
+          ]
+        },
+        "cliff_edge": {
+          "hex": "#7B8084",
+          "rgb": [
+            123,
+            128,
+            132
+          ]
+        },
+        "box_outlines": {
+          "hex": "#2F4F4F",
+          "rgb": [
+            47,
+            79,
+            79
+          ],
+          "system_drawing_name": "DarkSlateGray"
+        }
+      },
+      "symbols": [
+        {
+          "role": "roads_and_tracks",
+          "shape": "solid polylines",
+          "width_px": {
+            "main_roads": 5,
+            "cargo_and_public": 3,
+            "east_cave_track": 2
+          },
+          "color_role": "roads_and_tracks"
+        },
+        {
+          "role": "tower_and_roofs",
+          "shape": "filled rectangles with DarkSlateGray outlines"
+        },
+        {
+          "role": "cliff",
+          "shape": "solid polyline",
+          "width_px": 4,
+          "color_role": "cliff_edge"
+        }
+      ],
+      "notes": [
+        "Diagram is a local labeled correction guide with hardcoded coordinates; not a continental GIS layer or an API inpainting mask."
+      ]
+    }
+  },
+  "layout_region_colors": [
+    {
+      "layout": "geography/layouts/World_Map_Layout.json",
+      "regions": [
+        {
+          "continent_key": "Vael",
+          "continent_name": "The Vael",
+          "region_name": "Northern alpine belt",
+          "kind": null,
+          "label": "Northern alpine belt",
+          "json_pointer": "/continents/0/regions/0/color",
+          "hex": "#E1E5E6",
+          "rgb": [
+            225,
+            229,
+            230
+          ]
+        },
+        {
+          "continent_key": "Vael",
+          "continent_name": "The Vael",
+          "region_name": "Ironwood forest country",
+          "kind": null,
+          "label": "Ironwood forest country",
+          "json_pointer": "/continents/0/regions/1/color",
+          "hex": "#B1C8AE",
+          "rgb": [
+            177,
+            200,
+            174
+          ]
+        },
+        {
+          "continent_key": "Vael",
+          "continent_name": "The Vael",
+          "region_name": "Mistwater wet corridor",
+          "kind": null,
+          "label": "Mistwater wet corridor",
+          "json_pointer": "/continents/0/regions/2/color",
+          "hex": "#B7D4CA",
+          "rgb": [
+            183,
+            212,
+            202
+          ]
+        },
+        {
+          "continent_key": "Vael",
+          "continent_name": "The Vael",
+          "region_name": "Central living plains",
+          "kind": null,
+          "label": "Central living plains",
+          "json_pointer": "/continents/0/regions/3/color",
+          "hex": "#E1D9B3",
+          "rgb": [
+            225,
+            217,
+            179
+          ]
+        },
+        {
+          "continent_key": "Vael",
+          "continent_name": "The Vael",
+          "region_name": "Eastern coastal forest",
+          "kind": null,
+          "label": "Eastern coastal forest",
+          "json_pointer": "/continents/0/regions/4/color",
+          "hex": "#BDD3B7",
+          "rgb": [
+            189,
+            211,
+            183
+          ]
+        },
+        {
+          "continent_key": "Vael",
+          "continent_name": "The Vael",
+          "region_name": "Western basin woodland",
+          "kind": null,
+          "label": "Western basin woodland",
+          "json_pointer": "/continents/0/regions/5/color",
+          "hex": "#C2D0B5",
+          "rgb": [
+            194,
+            208,
+            181
+          ]
+        },
+        {
+          "continent_key": "Vael",
+          "continent_name": "The Vael",
+          "region_name": "Drowned March",
+          "kind": null,
+          "label": "Drowned March",
+          "json_pointer": "/continents/0/regions/6/color",
+          "hex": "#9FC6BD",
+          "rgb": [
+            159,
+            198,
+            189
+          ]
+        },
+        {
+          "continent_key": "Vael",
+          "continent_name": "The Vael",
+          "region_name": "Western wet woods",
+          "kind": null,
+          "label": "Western wet woods",
+          "json_pointer": "/continents/0/regions/7/color",
+          "hex": "#A9CBC0",
+          "rgb": [
+            169,
+            203,
+            192
+          ]
+        },
+        {
+          "continent_key": "Vael",
+          "continent_name": "The Vael",
+          "region_name": "Eastern elven valley",
+          "kind": null,
+          "label": "Eastern elven valley",
+          "json_pointer": "/continents/0/regions/8/color",
+          "hex": "#C3D8BC",
+          "rgb": [
+            195,
+            216,
+            188
+          ]
+        },
+        {
+          "continent_key": "Vael",
+          "continent_name": "The Vael",
+          "region_name": "Harrowed scar",
+          "kind": null,
+          "label": "Harrowed scar",
+          "json_pointer": "/continents/0/regions/9/color",
+          "hex": "#B9A4BF",
+          "rgb": [
+            185,
+            164,
+            191
+          ],
+          "meaning": "Local Harrowed blight/scar in The Vael; distinct from Serevain cavern habitation."
+        },
+        {
+          "continent_key": "Avarra",
+          "continent_name": "Avarra",
+          "region_name": "Upland",
+          "kind": null,
+          "label": "Upland",
+          "json_pointer": "/continents/1/regions/0/color",
+          "hex": "#E7D3A7",
+          "rgb": [
+            231,
+            211,
+            167
+          ]
+        },
+        {
+          "continent_key": "Avarra",
+          "continent_name": "Avarra",
+          "region_name": "Forest",
+          "kind": null,
+          "label": "Forest",
+          "json_pointer": "/continents/1/regions/1/color",
+          "hex": "#B9CFB2",
+          "rgb": [
+            185,
+            207,
+            178
+          ]
+        },
+        {
+          "continent_key": "Avarra",
+          "continent_name": "Avarra",
+          "region_name": "Wetland",
+          "kind": null,
+          "label": "Wetland",
+          "json_pointer": "/continents/1/regions/2/color",
+          "hex": "#A5CBC2",
+          "rgb": [
+            165,
+            203,
+            194
+          ]
+        },
+        {
+          "continent_key": "Avarra",
+          "continent_name": "Avarra",
+          "region_name": "Forest",
+          "kind": null,
+          "label": "Forest",
+          "json_pointer": "/continents/1/regions/3/color",
+          "hex": "#B9CFB2",
+          "rgb": [
+            185,
+            207,
+            178
+          ]
+        },
+        {
+          "continent_key": "Serevain",
+          "continent_name": "Serevain",
+          "region_name": "Forest",
+          "kind": null,
+          "label": "Forest",
+          "json_pointer": "/continents/2/regions/0/color",
+          "hex": "#B9CFB2",
+          "rgb": [
+            185,
+            207,
+            178
+          ]
+        },
+        {
+          "continent_key": "Serevain",
+          "continent_name": "Serevain",
+          "region_name": "Mountain",
+          "kind": null,
+          "label": "Mountain",
+          "json_pointer": "/continents/2/regions/1/color",
+          "hex": "#BDBAB6",
+          "rgb": [
+            189,
+            186,
+            182
+          ]
+        },
+        {
+          "continent_key": "Serevain",
+          "continent_name": "Serevain",
+          "region_name": "Snow",
+          "kind": null,
+          "label": "Snow",
+          "json_pointer": "/continents/2/regions/2/color",
+          "hex": "#E7EDEF",
+          "rgb": [
+            231,
+            237,
+            239
+          ]
+        },
+        {
+          "continent_key": "Serevain",
+          "continent_name": "Serevain",
+          "region_name": "Upland",
+          "kind": null,
+          "label": "Upland",
+          "json_pointer": "/continents/2/regions/3/color",
+          "hex": "#E7D3A7",
+          "rgb": [
+            231,
+            211,
+            167
+          ]
+        },
+        {
+          "continent_key": "Serevain",
+          "continent_name": "Serevain",
+          "region_name": "Cool inhabited cavern margins",
+          "kind": null,
+          "label": "Cool inhabited cavern margins",
+          "json_pointer": "/continents/2/regions/4/color",
+          "hex": "#D4C6DD",
+          "rgb": [
+            212,
+            198,
+            221
+          ],
+          "meaning": "Serevain inhabited subterranean/cavern margins; not blight or an evil surface biome."
+        },
+        {
+          "continent_key": "Serevain",
+          "continent_name": "Serevain",
+          "region_name": "Upland",
+          "kind": null,
+          "label": "Upland",
+          "json_pointer": "/continents/2/regions/5/color",
+          "hex": "#E7D3A7",
+          "rgb": [
+            231,
+            211,
+            167
+          ]
+        },
+        {
+          "continent_key": "Nacre",
+          "continent_name": "The Nacre Crown",
+          "region_name": "Cloud",
+          "kind": null,
+          "label": "Cloud",
+          "json_pointer": "/continents/3/regions/0/color",
+          "hex": "#D1D0E1",
+          "rgb": [
+            209,
+            208,
+            225
+          ]
+        },
+        {
+          "continent_key": "Nacre",
+          "continent_name": "The Nacre Crown",
+          "region_name": "Mountain",
+          "kind": null,
+          "label": "Mountain",
+          "json_pointer": "/continents/3/regions/1/color",
+          "hex": "#BDBAB6",
+          "rgb": [
+            189,
+            186,
+            182
+          ]
+        },
+        {
+          "continent_key": "Nacre",
+          "continent_name": "The Nacre Crown",
+          "region_name": "Forest",
+          "kind": null,
+          "label": "Forest",
+          "json_pointer": "/continents/3/regions/2/color",
+          "hex": "#B9CFB2",
+          "rgb": [
+            185,
+            207,
+            178
+          ]
+        },
+        {
+          "continent_key": "Nacre",
+          "continent_name": "The Nacre Crown",
+          "region_name": "Upland",
+          "kind": null,
+          "label": "Upland",
+          "json_pointer": "/continents/3/regions/3/color",
+          "hex": "#E7D3A7",
+          "rgb": [
+            231,
+            211,
+            167
+          ]
+        },
+        {
+          "continent_key": "Nacre",
+          "continent_name": "The Nacre Crown",
+          "region_name": "Upland",
+          "kind": null,
+          "label": "Upland",
+          "json_pointer": "/continents/3/regions/4/color",
+          "hex": "#E7D3A7",
+          "rgb": [
+            231,
+            211,
+            167
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "geography/layouts/The_Vael_Continent_Layout.json",
+      "regions": [
+        {
+          "continent_key": "vael",
+          "continent_name": "The Vael",
+          "region_name": "Northern alpine belt",
+          "kind": null,
+          "label": "Northern alpine belt",
+          "json_pointer": "/regions/0/color",
+          "hex": "#E1E5E6",
+          "rgb": [
+            225,
+            229,
+            230
+          ]
+        },
+        {
+          "continent_key": "vael",
+          "continent_name": "The Vael",
+          "region_name": "Ironwood forest country",
+          "kind": null,
+          "label": "Ironwood forest country",
+          "json_pointer": "/regions/1/color",
+          "hex": "#B1C8AE",
+          "rgb": [
+            177,
+            200,
+            174
+          ]
+        },
+        {
+          "continent_key": "vael",
+          "continent_name": "The Vael",
+          "region_name": "Mistwater wet corridor",
+          "kind": null,
+          "label": "Mistwater wet corridor",
+          "json_pointer": "/regions/2/color",
+          "hex": "#B7D4CA",
+          "rgb": [
+            183,
+            212,
+            202
+          ]
+        },
+        {
+          "continent_key": "vael",
+          "continent_name": "The Vael",
+          "region_name": "Central living plains",
+          "kind": null,
+          "label": "Central living plains",
+          "json_pointer": "/regions/3/color",
+          "hex": "#E1D9B3",
+          "rgb": [
+            225,
+            217,
+            179
+          ]
+        },
+        {
+          "continent_key": "vael",
+          "continent_name": "The Vael",
+          "region_name": "Eastern coastal forest",
+          "kind": null,
+          "label": "Eastern coastal forest",
+          "json_pointer": "/regions/4/color",
+          "hex": "#BDD3B7",
+          "rgb": [
+            189,
+            211,
+            183
+          ]
+        },
+        {
+          "continent_key": "vael",
+          "continent_name": "The Vael",
+          "region_name": "Western basin woodland",
+          "kind": null,
+          "label": "Western basin woodland",
+          "json_pointer": "/regions/5/color",
+          "hex": "#C2D0B5",
+          "rgb": [
+            194,
+            208,
+            181
+          ]
+        },
+        {
+          "continent_key": "vael",
+          "continent_name": "The Vael",
+          "region_name": "Drowned March",
+          "kind": null,
+          "label": "Drowned March",
+          "json_pointer": "/regions/6/color",
+          "hex": "#9FC6BD",
+          "rgb": [
+            159,
+            198,
+            189
+          ]
+        },
+        {
+          "continent_key": "vael",
+          "continent_name": "The Vael",
+          "region_name": "Western wet woods",
+          "kind": null,
+          "label": "Western wet woods",
+          "json_pointer": "/regions/7/color",
+          "hex": "#A9CBC0",
+          "rgb": [
+            169,
+            203,
+            192
+          ]
+        },
+        {
+          "continent_key": "vael",
+          "continent_name": "The Vael",
+          "region_name": "Eastern elven valley",
+          "kind": null,
+          "label": "Eastern elven valley",
+          "json_pointer": "/regions/8/color",
+          "hex": "#C3D8BC",
+          "rgb": [
+            195,
+            216,
+            188
+          ]
+        },
+        {
+          "continent_key": "vael",
+          "continent_name": "The Vael",
+          "region_name": "Harrowed scar",
+          "kind": null,
+          "label": "Harrowed scar",
+          "json_pointer": "/regions/9/color",
+          "hex": "#B9A4BF",
+          "rgb": [
+            185,
+            164,
+            191
+          ],
+          "meaning": "Local Harrowed blight/scar in The Vael; distinct from Serevain cavern habitation."
+        }
+      ]
+    },
+    {
+      "layout": "geography/layouts/Other_Continents_Layout.json",
+      "regions": [
+        {
+          "continent_key": "avarra",
+          "continent_name": "Avarra",
+          "region_name": null,
+          "kind": "Upland",
+          "label": "Upland",
+          "json_pointer": "/continents/0/regions/0/color",
+          "hex": "#DDCCA7",
+          "rgb": [
+            221,
+            204,
+            167
+          ]
+        },
+        {
+          "continent_key": "avarra",
+          "continent_name": "Avarra",
+          "region_name": null,
+          "kind": "Forest",
+          "label": "Forest",
+          "json_pointer": "/continents/0/regions/1/color",
+          "hex": "#B0C5AC",
+          "rgb": [
+            176,
+            197,
+            172
+          ]
+        },
+        {
+          "continent_key": "avarra",
+          "continent_name": "Avarra",
+          "region_name": null,
+          "kind": "Wetland",
+          "label": "Wetland",
+          "json_pointer": "/continents/0/regions/2/color",
+          "hex": "#A8CFC1",
+          "rgb": [
+            168,
+            207,
+            193
+          ]
+        },
+        {
+          "continent_key": "avarra",
+          "continent_name": "Avarra",
+          "region_name": null,
+          "kind": "Forest",
+          "label": "Forest",
+          "json_pointer": "/continents/0/regions/3/color",
+          "hex": "#B0C5AC",
+          "rgb": [
+            176,
+            197,
+            172
+          ]
+        },
+        {
+          "continent_key": "serevain",
+          "continent_name": "Serevain",
+          "region_name": null,
+          "kind": "Forest",
+          "label": "Forest",
+          "json_pointer": "/continents/1/regions/0/color",
+          "hex": "#B0C5AC",
+          "rgb": [
+            176,
+            197,
+            172
+          ]
+        },
+        {
+          "continent_key": "serevain",
+          "continent_name": "Serevain",
+          "region_name": null,
+          "kind": "Mountain",
+          "label": "Mountain",
+          "json_pointer": "/continents/1/regions/1/color",
+          "hex": "#BDB7B3",
+          "rgb": [
+            189,
+            183,
+            179
+          ]
+        },
+        {
+          "continent_key": "serevain",
+          "continent_name": "Serevain",
+          "region_name": null,
+          "kind": "Snow",
+          "label": "Snow",
+          "json_pointer": "/continents/1/regions/2/color",
+          "hex": "#E7EDEF",
+          "rgb": [
+            231,
+            237,
+            239
+          ]
+        },
+        {
+          "continent_key": "serevain",
+          "continent_name": "Serevain",
+          "region_name": null,
+          "kind": "Upland",
+          "label": "Upland",
+          "json_pointer": "/continents/1/regions/3/color",
+          "hex": "#DDCCA7",
+          "rgb": [
+            221,
+            204,
+            167
+          ]
+        },
+        {
+          "continent_key": "serevain",
+          "continent_name": "Serevain",
+          "region_name": null,
+          "kind": "Cavern margins",
+          "label": "Cavern margins",
+          "json_pointer": "/continents/1/regions/4/color",
+          "hex": "#D4C6DD",
+          "rgb": [
+            212,
+            198,
+            221
+          ],
+          "meaning": "Serevain inhabited subterranean/cavern margins; not blight or an evil surface biome."
+        },
+        {
+          "continent_key": "serevain",
+          "continent_name": "Serevain",
+          "region_name": null,
+          "kind": "Upland",
+          "label": "Upland",
+          "json_pointer": "/continents/1/regions/5/color",
+          "hex": "#DDCCA7",
+          "rgb": [
+            221,
+            204,
+            167
+          ]
+        },
+        {
+          "continent_key": "nacre",
+          "continent_name": "The Nacre Crown",
+          "region_name": null,
+          "kind": "Cloud",
+          "label": "Cloud",
+          "json_pointer": "/continents/2/regions/0/color",
+          "hex": "#D0D3DF",
+          "rgb": [
+            208,
+            211,
+            223
+          ]
+        },
+        {
+          "continent_key": "nacre",
+          "continent_name": "The Nacre Crown",
+          "region_name": null,
+          "kind": "Mountain",
+          "label": "Mountain",
+          "json_pointer": "/continents/2/regions/1/color",
+          "hex": "#BDB7B3",
+          "rgb": [
+            189,
+            183,
+            179
+          ]
+        },
+        {
+          "continent_key": "nacre",
+          "continent_name": "The Nacre Crown",
+          "region_name": null,
+          "kind": "Forest",
+          "label": "Forest",
+          "json_pointer": "/continents/2/regions/2/color",
+          "hex": "#B0C5AC",
+          "rgb": [
+            176,
+            197,
+            172
+          ]
+        },
+        {
+          "continent_key": "nacre",
+          "continent_name": "The Nacre Crown",
+          "region_name": null,
+          "kind": "Upland",
+          "label": "Upland",
+          "json_pointer": "/continents/2/regions/3/color",
+          "hex": "#DDCCA7",
+          "rgb": [
+            221,
+            204,
+            167
+          ]
+        },
+        {
+          "continent_key": "nacre",
+          "continent_name": "The Nacre Crown",
+          "region_name": null,
+          "kind": "Upland",
+          "label": "Upland",
+          "json_pointer": "/continents/2/regions/4/color",
+          "hex": "#DDCCA7",
+          "rgb": [
+            221,
+            204,
+            167
+          ]
+        }
+      ]
+    }
+  ],
+  "renderer_color_evidence": [
+    {
+      "renderer": "../Map-App/geography/renderers/render-wireframes.ps1",
+      "literal_colors": [
+        {
+          "hex": "#213C4B",
+          "rgb": [
+            33,
+            60,
+            75
+          ],
+          "occurrences": [
+            {
+              "line": 44,
+              "expression": "$atlasInk = [System.Drawing.ColorTranslator]::FromHtml('#213c4b')"
+            }
+          ]
+        },
+        {
+          "hex": "#39849D",
+          "rgb": [
+            57,
+            132,
+            157
+          ],
+          "occurrences": [
+            {
+              "line": 49,
+              "expression": "$atlasRiverPen = [System.Drawing.Pen]::new([System.Drawing.ColorTranslator]::FromHtml('#39849d'), 3)"
+            }
+          ]
+        },
+        {
+          "hex": "#516C79",
+          "rgb": [
+            81,
+            108,
+            121
+          ],
+          "occurrences": [
+            {
+              "line": 45,
+              "expression": "$atlasMuted = [System.Drawing.ColorTranslator]::FromHtml('#516c79')"
+            }
+          ]
+        },
+        {
+          "hex": "#647D87",
+          "rgb": [
+            100,
+            125,
+            135
+          ],
+          "occurrences": [
+            {
+              "line": 47,
+              "expression": "$atlasRoadPen = [System.Drawing.Pen]::new([System.Drawing.ColorTranslator]::FromHtml('#647d87'), 2)"
+            }
+          ]
+        },
+        {
+          "hex": "#788590",
+          "rgb": [
+            120,
+            133,
+            144
+          ],
+          "occurrences": [
+            {
+              "line": 51,
+              "expression": "$atlasRidgePen = [System.Drawing.Pen]::new([System.Drawing.ColorTranslator]::FromHtml('#788590'), 2)"
+            }
+          ]
+        },
+        {
+          "hex": "#BDCBD0",
+          "rgb": [
+            189,
+            203,
+            208
+          ],
+          "occurrences": [
+            {
+              "line": 50,
+              "expression": "$atlasFinePen = [System.Drawing.Pen]::new([System.Drawing.ColorTranslator]::FromHtml('#bdcbd0'), 1)"
+            }
+          ]
+        },
+        {
+          "hex": "#CDE6E0",
+          "rgb": [
+            205,
+            230,
+            224
+          ],
+          "occurrences": [
+            {
+              "line": 59,
+              "expression": "$atlasColors = @{Snow='#e8f0f5'; Forest='#d8e8d7'; Wetland='#cde6e0'; Upland='#eee0c8'; Mountain='#dedfe6'; Cloud='#dedff0'; Blight='#e6d8e9'; Water='#d7eaf1'; Land='#f7f5ed'}"
+            }
+          ]
+        },
+        {
+          "hex": "#D7EAF1",
+          "rgb": [
+            215,
+            234,
+            241
+          ],
+          "occurrences": [
+            {
+              "line": 59,
+              "expression": "$atlasColors = @{Snow='#e8f0f5'; Forest='#d8e8d7'; Wetland='#cde6e0'; Upland='#eee0c8'; Mountain='#dedfe6'; Cloud='#dedff0'; Blight='#e6d8e9'; Water='#d7eaf1'; Land='#f7f5ed'}"
+            }
+          ]
+        },
+        {
+          "hex": "#D8E8D7",
+          "rgb": [
+            216,
+            232,
+            215
+          ],
+          "occurrences": [
+            {
+              "line": 59,
+              "expression": "$atlasColors = @{Snow='#e8f0f5'; Forest='#d8e8d7'; Wetland='#cde6e0'; Upland='#eee0c8'; Mountain='#dedfe6'; Cloud='#dedff0'; Blight='#e6d8e9'; Water='#d7eaf1'; Land='#f7f5ed'}"
+            }
+          ]
+        },
+        {
+          "hex": "#DEDFE6",
+          "rgb": [
+            222,
+            223,
+            230
+          ],
+          "occurrences": [
+            {
+              "line": 59,
+              "expression": "$atlasColors = @{Snow='#e8f0f5'; Forest='#d8e8d7'; Wetland='#cde6e0'; Upland='#eee0c8'; Mountain='#dedfe6'; Cloud='#dedff0'; Blight='#e6d8e9'; Water='#d7eaf1'; Land='#f7f5ed'}"
+            }
+          ]
+        },
+        {
+          "hex": "#DEDFF0",
+          "rgb": [
+            222,
+            223,
+            240
+          ],
+          "occurrences": [
+            {
+              "line": 59,
+              "expression": "$atlasColors = @{Snow='#e8f0f5'; Forest='#d8e8d7'; Wetland='#cde6e0'; Upland='#eee0c8'; Mountain='#dedfe6'; Cloud='#dedff0'; Blight='#e6d8e9'; Water='#d7eaf1'; Land='#f7f5ed'}"
+            }
+          ]
+        },
+        {
+          "hex": "#E4ECE7",
+          "rgb": [
+            228,
+            236,
+            231
+          ],
+          "occurrences": [
+            {
+              "line": 235,
+              "expression": "$worldLandBrush=[System.Drawing.SolidBrush]::new([System.Drawing.ColorTranslator]::FromHtml('#e4ece7'))"
+            }
+          ]
+        },
+        {
+          "hex": "#E6D8E9",
+          "rgb": [
+            230,
+            216,
+            233
+          ],
+          "occurrences": [
+            {
+              "line": 59,
+              "expression": "$atlasColors = @{Snow='#e8f0f5'; Forest='#d8e8d7'; Wetland='#cde6e0'; Upland='#eee0c8'; Mountain='#dedfe6'; Cloud='#dedff0'; Blight='#e6d8e9'; Water='#d7eaf1'; Land='#f7f5ed'}"
+            }
+          ]
+        },
+        {
+          "hex": "#E8F0F5",
+          "rgb": [
+            232,
+            240,
+            245
+          ],
+          "occurrences": [
+            {
+              "line": 59,
+              "expression": "$atlasColors = @{Snow='#e8f0f5'; Forest='#d8e8d7'; Wetland='#cde6e0'; Upland='#eee0c8'; Mountain='#dedfe6'; Cloud='#dedff0'; Blight='#e6d8e9'; Water='#d7eaf1'; Land='#f7f5ed'}"
+            }
+          ]
+        },
+        {
+          "hex": "#EEE0C8",
+          "rgb": [
+            238,
+            224,
+            200
+          ],
+          "occurrences": [
+            {
+              "line": 59,
+              "expression": "$atlasColors = @{Snow='#e8f0f5'; Forest='#d8e8d7'; Wetland='#cde6e0'; Upland='#eee0c8'; Mountain='#dedfe6'; Cloud='#dedff0'; Blight='#e6d8e9'; Water='#d7eaf1'; Land='#f7f5ed'}"
+            }
+          ]
+        },
+        {
+          "hex": "#F7F5ED",
+          "rgb": [
+            247,
+            245,
+            237
+          ],
+          "occurrences": [
+            {
+              "line": 59,
+              "expression": "$atlasColors = @{Snow='#e8f0f5'; Forest='#d8e8d7'; Wetland='#cde6e0'; Upland='#eee0c8'; Mountain='#dedfe6'; Cloud='#dedff0'; Blight='#e6d8e9'; Water='#d7eaf1'; Land='#f7f5ed'}"
+            }
+          ]
+        },
+        {
+          "hex": "#F7FAFB",
+          "rgb": [
+            247,
+            250,
+            251
+          ],
+          "occurrences": [
+            {
+              "line": 75,
+              "expression": "$script:atlasGraphics.Clear([System.Drawing.ColorTranslator]::FromHtml('#f7fafb'))"
+            },
+            {
+              "line": 285,
+              "expression": "$nodeFill=[System.Drawing.SolidBrush]::new([System.Drawing.ColorTranslator]::FromHtml('#f7fafb'))"
+            }
+          ]
+        }
+      ],
+      "rgba_colors": [
+        {
+          "hex": "#F7FAFB",
+          "rgb": [
+            247,
+            250,
+            251
+          ],
+          "alpha": 230,
+          "rgba": [
+            247,
+            250,
+            251,
+            230
+          ],
+          "line": 88,
+          "expression": "$backBrush = [System.Drawing.SolidBrush]::new([System.Drawing.Color]::FromArgb(230,247,250,251))"
+        }
+      ]
+    },
+    {
+      "renderer": "../Map-App/geography/renderers/render-current-world-layout.ps1",
+      "literal_colors": [
+        {
+          "hex": "#263E48",
+          "rgb": [
+            38,
+            62,
+            72
+          ],
+          "occurrences": [
+            {
+              "line": 44,
+              "expression": "$ink=[Drawing.SolidBrush]::new([Drawing.ColorTranslator]::FromHtml('#263e48'))"
+            }
+          ]
+        },
+        {
+          "hex": "#365563",
+          "rgb": [
+            54,
+            85,
+            99
+          ],
+          "occurrences": [
+            {
+              "line": 76,
+              "expression": "$pen=[Drawing.Pen]::new([Drawing.ColorTranslator]::FromHtml('#365563'),2)"
+            }
+          ]
+        },
+        {
+          "hex": "#4A91B2",
+          "rgb": [
+            74,
+            145,
+            178
+          ],
+          "occurrences": [
+            {
+              "line": 74,
+              "expression": "foreach($r in $c.rivers){Stroke $r '#4a91b2' 1.6}"
+            }
+          ]
+        },
+        {
+          "hex": "#8B8682",
+          "rgb": [
+            139,
+            134,
+            130
+          ],
+          "occurrences": [
+            {
+              "line": 73,
+              "expression": "foreach($r in $c.ridges){Stroke $r '#8b8682' 3}"
+            }
+          ]
+        },
+        {
+          "hex": "#DCEBEF",
+          "rgb": [
+            220,
+            235,
+            239
+          ],
+          "occurrences": [
+            {
+              "line": 63,
+              "expression": "$g.Clear([Drawing.ColorTranslator]::FromHtml('#dcebef'))"
+            }
+          ]
+        },
+        {
+          "hex": "#EEE8D5",
+          "rgb": [
+            238,
+            232,
+            213
+          ],
+          "occurrences": [
+            {
+              "line": 48,
+              "expression": "$land=[Drawing.SolidBrush]::new([Drawing.ColorTranslator]::FromHtml('#eee8d5'))"
+            }
+          ]
+        }
+      ],
+      "rgba_colors": []
+    },
+    {
+      "renderer": "../Map-App/geography/renderers/render-continent-layout.ps1",
+      "literal_colors": [
+        {
+          "hex": "#233C43",
+          "rgb": [
+            35,
+            60,
+            67
+          ],
+          "occurrences": [
+            {
+              "line": 49,
+              "expression": "$ink=[Drawing.SolidBrush]::new([Drawing.ColorTranslator]::FromHtml('#233c43'))"
+            }
+          ]
+        },
+        {
+          "hex": "#3C5961",
+          "rgb": [
+            60,
+            89,
+            97
+          ],
+          "occurrences": [
+            {
+              "line": 86,
+              "expression": "Line $data.coastline '#3c5961' 2.5"
+            },
+            {
+              "line": 143,
+              "expression": "Line $data.coastline '#3c5961' 2"
+            }
+          ]
+        },
+        {
+          "hex": "#438DBA",
+          "rgb": [
+            67,
+            141,
+            186
+          ],
+          "occurrences": [
+            {
+              "line": 84,
+              "expression": "foreach($river in $data.rivers){Line $river.points '#438dba' 2.5}"
+            },
+            {
+              "line": 137,
+              "expression": "foreach($river in $data.rivers){Line $river.points '#438dba' 2}"
+            }
+          ]
+        },
+        {
+          "hex": "#808080",
+          "rgb": [
+            128,
+            128,
+            128
+          ],
+          "occurrences": [
+            {
+              "line": 81,
+              "expression": "$g.DrawPolygon([Drawing.Pens]::Gray,$tri)",
+              "system_drawing_name": "Gray"
+            }
+          ]
+        },
+        {
+          "hex": "#8C6597",
+          "rgb": [
+            140,
+            101,
+            151
+          ],
+          "occurrences": [
+            {
+              "line": 87,
+              "expression": "$boxPen=[Drawing.Pen]::new([Drawing.ColorTranslator]::FromHtml('#8c6597'),1.7)"
+            }
+          ]
+        },
+        {
+          "hex": "#8C8580",
+          "rgb": [
+            140,
+            133,
+            128
+          ],
+          "occurrences": [
+            {
+              "line": 76,
+              "expression": "Line $ridge '#8c8580' 5"
+            },
+            {
+              "line": 136,
+              "expression": "foreach($ridge in $data.ridges){Line $ridge '#8c8580' 5}"
+            }
+          ]
+        },
+        {
+          "hex": "#A07345",
+          "rgb": [
+            160,
+            115,
+            69
+          ],
+          "occurrences": [
+            {
+              "line": 85,
+              "expression": "foreach($road in $data.roads){Line $road.points '#a07345' 2.2 $true}"
+            },
+            {
+              "line": 138,
+              "expression": "foreach($road in $data.roads){Line $road.points '#a07345' 1.5 $true}"
+            }
+          ]
+        },
+        {
+          "hex": "#D8E8EB",
+          "rgb": [
+            216,
+            232,
+            235
+          ],
+          "occurrences": [
+            {
+              "line": 132,
+              "expression": "$g.Clear([Drawing.ColorTranslator]::FromHtml('#d8e8eb'))"
+            }
+          ]
+        },
+        {
+          "hex": "#E5EEF0",
+          "rgb": [
+            229,
+            238,
+            240
+          ],
+          "occurrences": [
+            {
+              "line": 72,
+              "expression": "Area @(@(0,0),@(100,0),@(100,80),@(0,80)) '#e5eef0'"
+            }
+          ]
+        },
+        {
+          "hex": "#EFE9D8",
+          "rgb": [
+            239,
+            233,
+            216
+          ],
+          "occurrences": [
+            {
+              "line": 73,
+              "expression": "Area $data.coastline '#efe9d8'"
+            },
+            {
+              "line": 134,
+              "expression": "Area $data.coastline '#efe9d8'"
+            }
+          ]
+        },
+        {
+          "hex": "#F5F5F5",
+          "rgb": [
+            245,
+            245,
+            245
+          ],
+          "occurrences": [
+            {
+              "line": 80,
+              "expression": "$g.FillPolygon([Drawing.Brushes]::WhiteSmoke,$tri)",
+              "system_drawing_name": "WhiteSmoke"
+            }
+          ]
+        },
+        {
+          "hex": "#F7F8F5",
+          "rgb": [
+            247,
+            248,
+            245
+          ],
+          "occurrences": [
+            {
+              "line": 48,
+              "expression": "$g.Clear([Drawing.ColorTranslator]::FromHtml('#f7f8f5'))"
+            }
+          ]
+        }
+      ],
+      "rgba_colors": []
+    },
+    {
+      "renderer": "../Map-App/geography/renderers/render-other-continent-guides.ps1",
+      "literal_colors": [
+        {
+          "hex": "#2F4F4F",
+          "rgb": [
+            47,
+            79,
+            79
+          ],
+          "occurrences": [
+            {
+              "line": 77,
+              "expression": "$g.FillEllipse([Drawing.Brushes]::DarkSlateGray,$x-1.8,$y-1.8,3.6,3.6)",
+              "system_drawing_name": "DarkSlateGray"
+            },
+            {
+              "line": 81,
+              "expression": "$g.FillRectangle([Drawing.Brushes]::DarkSlateGray,$x-3,$y-3,6,6)",
+              "system_drawing_name": "DarkSlateGray"
+            }
+          ]
+        },
+        {
+          "hex": "#385762",
+          "rgb": [
+            56,
+            87,
+            98
+          ],
+          "occurrences": [
+            {
+              "line": 83,
+              "expression": "$pen=[Drawing.Pen]::new([Drawing.ColorTranslator]::FromHtml('#385762'),2)"
+            }
+          ]
+        },
+        {
+          "hex": "#448BB1",
+          "rgb": [
+            68,
+            139,
+            177
+          ],
+          "occurrences": [
+            {
+              "line": 73,
+              "expression": "foreach($r in $c.rivers){Stroke $r '#448bb1' 2.5}"
+            }
+          ]
+        },
+        {
+          "hex": "#817E7C",
+          "rgb": [
+            129,
+            126,
+            124
+          ],
+          "occurrences": [
+            {
+              "line": 72,
+              "expression": "foreach($r in $c.ridges){Stroke $r '#817e7c' 5}"
+            }
+          ]
+        },
+        {
+          "hex": "#D9E8EC",
+          "rgb": [
+            217,
+            232,
+            236
+          ],
+          "occurrences": [
+            {
+              "line": 62,
+              "expression": "$g.Clear([Drawing.ColorTranslator]::FromHtml('#d9e8ec'))"
+            }
+          ]
+        },
+        {
+          "hex": "#E8DFCA",
+          "rgb": [
+            232,
+            223,
+            202
+          ],
+          "occurrences": [
+            {
+              "line": 64,
+              "expression": "$land=[Drawing.SolidBrush]::new([Drawing.ColorTranslator]::FromHtml('#e8dfca'))"
+            }
+          ]
+        }
+      ],
+      "rgba_colors": []
+    },
+    {
+      "renderer": "../Map-App/geography/renderers/draw-talon-try-1-wireframe.ps1",
+      "literal_colors": [
+        {
+          "hex": "#223E46",
+          "rgb": [
+            34,
+            62,
+            70
+          ],
+          "occurrences": [
+            {
+              "line": 48,
+              "expression": "$ink=[Drawing.SolidBrush]::new([Drawing.ColorTranslator]::FromHtml('#223e46'))"
+            }
+          ]
+        },
+        {
+          "hex": "#2F4F4F",
+          "rgb": [
+            47,
+            79,
+            79
+          ],
+          "occurrences": [
+            {
+              "line": 64,
+              "expression": "$g.DrawRectangle([Drawing.Pens]::DarkSlateGray,$p.X,$p.Y,($w*$sx),($h*$sy))",
+              "system_drawing_name": "DarkSlateGray"
+            }
+          ]
+        },
+        {
+          "hex": "#7B8084",
+          "rgb": [
+            123,
+            128,
+            132
+          ],
+          "occurrences": [
+            {
+              "line": 91,
+              "expression": "Path @(@(930,465),@(970,487),@(1035,492),@(1100,480),@(1165,455)) '#7b8084' 4"
+            }
+          ]
+        },
+        {
+          "hex": "#9D724B",
+          "rgb": [
+            157,
+            114,
+            75
+          ],
+          "occurrences": [
+            {
+              "line": 69,
+              "expression": "Path @(@(1030,318),@(1050,343),@(1090,363),@(1134,386)) '#9d724b' 5"
+            },
+            {
+              "line": 70,
+              "expression": "Path @(@(930,390),@(1000,390),@(1053,389),@(1108,388),@(1134,386),@(1165,390)) '#9d724b' 5"
+            },
+            {
+              "line": 71,
+              "expression": "Path @(@(1000,390),@(967,416),@(984,438)) '#9d724b' 3"
+            },
+            {
+              "line": 72,
+              "expression": "Path @(@(1053,389),@(1038,416),@(1038,450)) '#9d724b' 3"
+            },
+            {
+              "line": 73,
+              "expression": "Path @(@(1108,388),@(1148,420),@(1157,493)) '#9d724b' 2"
+            }
+          ]
+        },
+        {
+          "hex": "#B6C8D3",
+          "rgb": [
+            182,
+            200,
+            211
+          ],
+          "occurrences": [
+            {
+              "line": 74,
+              "expression": "Box 1102 333 16 32 '#b6c8d3'"
+            }
+          ]
+        },
+        {
+          "hex": "#C6D2DA",
+          "rgb": [
+            198,
+            210,
+            218
+          ],
+          "occurrences": [
+            {
+              "line": 75,
+              "expression": "Box 1085 356 16 10 '#c6d2da'"
+            },
+            {
+              "line": 76,
+              "expression": "Box 1119 356 16 10 '#c6d2da'"
+            },
+            {
+              "line": 77,
+              "expression": "Box 982 438 52 21 '#c6d2da'"
+            },
+            {
+              "line": 78,
+              "expression": "Box 1042 440 52 22 '#c6d2da'"
+            }
+          ]
+        },
+        {
+          "hex": "#D4E1C9",
+          "rgb": [
+            212,
+            225,
+            201
+          ],
+          "occurrences": [
+            {
+              "line": 68,
+              "expression": "Box 978 408 150 26 '#d4e1c9'"
+            }
+          ]
+        },
+        {
+          "hex": "#F1ECDC",
+          "rgb": [
+            241,
+            236,
+            220
+          ],
+          "occurrences": [
+            {
+              "line": 67,
+              "expression": "Box 930 318 235 177 '#f1ecdc'"
+            }
+          ]
+        },
+        {
+          "hex": "#F8FAF8",
+          "rgb": [
+            248,
+            250,
+            248
+          ],
+          "occurrences": [
+            {
+              "line": 47,
+              "expression": "$g.Clear([Drawing.ColorTranslator]::FromHtml('#f8faf8'))"
+            }
+          ]
+        }
+      ],
+      "rgba_colors": []
+    }
+  ]
+}

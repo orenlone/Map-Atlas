@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "atlas_root": ".",
+  "app_root": "../LIVE",
+  "world_lore": "sources/shared/world-plan.md",
+  "world_background": "sources/shared/world-background.md",
+  "location_register": "locations/location_register.json",
+  "layouts_directory": "geography/layouts",
+  "markers_directory": "geography/markers",
+  "palette": "config/wireframe_palettes.json",
+  "lands": [
+    {
+      "key": "the-vael",
+      "name": "The Vael",
+      "hub_ids": [
+        "H1",
+        "H2"
+      ],
+      "small_site_range": [
+        "S001",
+        "S040"
+      ],
+      "regional_reference": "sources/the-vael/regional-geography.md",
+      "layout_file": "geography/layouts/The_Vael_Continent_Layout.json",
+      "layout_record_key": "root",
+      "small_site_range_role": "Stable source-ID range, not an exclusive geographic assignment.",
+      "small_site_ids": [
+        "S001",
+        "S002",
+        "S003",
+        "S004",
+        "S005",
+        "S006",
+        "S007",
+        "S008",
+        "S009",
+        "S010",
+        "S011",
+        "S012",
+        "S013",
+        "S014",
+        "S015",
+        "S016",
+        "S017",
+        "S018",
+        "S019",
+        "S020",
+        "S021",
+        "S022",
+        "S023",
+        "S024",
+        "S025",
+        "S026",
+        "S027",
+        "S028",
+        "S029",
+        "S030",
+        "S031",
+        "S032",
+        "S033",
+        "S034",
+        "S035",
+        "S036",
+        "S037",
+        "S038",
+        "S039",
+        "S040",
+        "S078"
+      ],
+      "canonical_record": {
+        "schema_version": 2,
+        "id": "location.severed-valleys.the-vael",
+        "record_type": "location",
+        "title": "The Vael",
+        "aliases": [
+          "Continent of The Vael",
+          "Vael"
+        ],
+        "status": "canon",
+        "visibility": "gm-only",
+        "summary": "The ancient continental landmass known in high elven lore as The Vael (Sun / Dawn-Light, contrasted with Elen meaning Star). It contains distinct regions including Blackwood Basin and the Alpine mountain country; the Shroud phenomenon affects travel between the world's severed valleys.",
+        "collection_ids": [
+          "severed-valleys"
+        ],
+        "location_ids": [
+          "location.severed-valleys.severed-valleys"
+        ],
+        "area_ids": [],
+        "keywords": [
+          "The Vael",
+          "Vael",
+          "Continent",
+          "Sun-Light",
+          "Dawn-Light",
+          "Severed Valleys"
+        ],
+        "tags": [
+          "continent",
+          "macro-geography"
+        ],
+        "canon_dependencies": [],
+        "related_ids": [
+          "location.severed-valleys.severed-valleys",
+          "location.severed-valleys.blackwood-basin",
+          "location.severed-valleys.eagles-nest",
+          "location.severed-valleys.veys-dungeon",
+          "location.severed-valleys.talon-outpost"
+        ],
+        "source_manuscripts": [],
+        "asset_ids": [],
+        "conflict_ids": [],
+        "source_references": [],
+        "claims": [],
+        "provenance": {
+          "source_type": "operator-supplied",
+          "source_paths": [],
+          "ingestion_batch_ids": [
+            "ingest-20261111-batch-4-vael-chronicles-1"
+          ],
+          "creator": "",
+          "source": "Operator canonical setting ruling on continental nomenclature and macro-geography",
+          "created_or_acquired": "2026-11-10",
+          "ownership_or_license": "operator-supplied",
+          "source_asset_id": null,
+          "transformations": [
+            "Created canonical continental landmass record for The Vael.",
+            "Map-Atlas update following the owner's 2026-12-04 regional clarification and the maintained Area-geography ruling; replaces the misleading sector model with named geographic regions."
+          ],
+          "notes": ""
+        },
+        "publication": {
+          "intended_game": "None",
+          "foundry_targets": []
+        },
+        "notes": "The term 'Severed Valleys' refers to the cosmological phenomenon of the world's fragmentation separated by the Shroud and the product line name. The continent itself is canonically named The Vael. The valleys and forests are massive continental features spanning hundreds of miles.",
+        "geography": {
+          "location_kind": "region",
+          "parent_location_id": "location.severed-valleys.severed-valleys",
+          "child_location_ids": [
+            "location.severed-valleys.blackwood-basin",
+            "location.severed-valleys.alpine",
+            "location.severed-valleys.eagles-nest",
+            "location.severed-valleys.talon-outpost",
+            "location.severed-valleys.veys-dungeon",
+            "location.severed-valleys.needlewash-gorge",
+            "location.severed-valleys.elen-solaar",
+            "location.severed-valleys.vael-solaar",
+            "location.severed-valleys.harrowed-verge"
+          ],
+          "contained_location_ids": [],
+          "connected_location_ids": [],
+          "biomes": [],
+          "access_notes": "Long-distance roads, mountain passes, warded paths and airship routes connect distinct regions. The Shroud can disrupt navigation; no radial diagram establishes their travel distances or world placement.",
+          "spatial_notes": "Macro scale spanning hundreds of miles across distinct regional country. Blackwood Basin contains the Oakhaven, Right Bank and Waterways, and Rural Outskirts/Deep Timber areas. Alpine is the mountainous country in northern Vael, including the mountain-route/Reliquary grouping and the Ghost Woods area, as well as the established Alpine settlements and gorge country. Regions are not biomes or map formats, and individual buildings are not world-scale regions."
+        },
+        "population": {
+          "resident_ids": [],
+          "creature_ids": [],
+          "faction_ids": []
+        },
+        "story_links": {
+          "story_ids": [],
+          "adventure_ids": [],
+          "encounter_ids": [],
+          "event_ids": [],
+          "concept_ids": [
+            "concept.severed-valleys.shroud"
+          ]
+        },
+        "maps": {
+          "primary_map_asset_id": null,
+          "other_map_asset_ids": [],
+          "map_revision_notes": ""
+        },
+        "current_condition": {
+          "summary": "Fractured by the Shroud into isolated sectors reachable only by warded mountain passes, foggy roads, and warded spurs.",
+          "effective_from_event_id": null,
+          "source_references": [],
+          "notes": ""
+        }
+      },
+      "canonical_record_provenance": {
+        "source_commit": "5d7bad6d1818d074fa713d961b1837baad0679ad",
+        "original_record_path": "catalog/locations/the-vael.yaml",
+        "original_sha256": "6a815ef60214bd7bf918ff873e8f8b872cbea9eea265d7c4e7fe79394b048852",
+        "copied_data_sha256": "036a93e7c5c1ff79529103eec1afea28ec74741d0d159a77e94e0d91228ebcd7",
+        "access_policy": "Copied data, not an external Catalog reference."
+      }
+    },
+    {
+      "key": "avarra",
+      "name": "Avarra",
+      "hub_ids": [
+        "H3",
+        "H4"
+      ],
+      "small_site_range": [
+        "S041",
+        "S080"
+      ],
+      "required_amendment": "sources/avarra/southeast-amendment.md",
+      "old_layout_requires_reconciliation": false,
+      "layout_file": "geography/layouts/Other_Continents_Layout.json",
+      "layout_record_key": "avarra",
+      "small_site_range_role": "Stable source-ID range, not an exclusive geographic assignment.",
+      "small_site_ids": [
+        "S041",
+        "S042",
+        "S043",
+        "S044",
+        "S045",
+        "S046",
+        "S047",
+        "S048",
+        "S049",
+        "S050",
+        "S051",
+        "S052",
+        "S053",
+        "S054",
+        "S055",
+        "S056",
+        "S057",
+        "S058",
+        "S059",
+        "S060",
+        "S061",
+        "S062",
+        "S063",
+        "S064",
+        "S065",
+        "S066",
+        "S067",
+        "S068",
+        "S069",
+        "S070",
+        "S071",
+        "S072",
+        "S073",
+        "S074"
+      ],
+      "amendment_status": "implemented"
+    },
+    {
+      "key": "serevain",
+      "name": "Serevain",
+      "hub_ids": [
+        "H5",
+        "H6"
+      ],
+      "small_site_range": [
+        "S081",
+        "S120"
+      ],
+      "layout_file": "geography/layouts/Other_Continents_Layout.json",
+      "layout_record_key": "serevain",
+      "small_site_range_role": "Stable source-ID range, not an exclusive geographic assignment.",
+      "small_site_ids": [
+        "S075",
+        "S076",
+        "S077",
+        "S079",
+        "S080",
+        "S081",
+        "S082",
+        "S083",
+        "S084",
+        "S085",
+        "S086",
+        "S087",
+        "S088",
+        "S089",
+        "S090",
+        "S091",
+        "S092",
+        "S093",
+        "S094",
+        "S095",
+        "S096",
+        "S097",
+        "S098",
+        "S099",
+        "S100",
+        "S101",
+        "S102",
+        "S103",
+        "S104",
+        "S105",
+        "S106",
+        "S107",
+        "S108",
+        "S109",
+        "S110",
+        "S111",
+        "S112",
+        "S113",
+        "S114",
+        "S115",
+        "S116",
+        "S117",
+        "S118",
+        "S119",
+        "S120"
+      ]
+    },
+    {
+      "key": "the-nacre-crown",
+      "name": "The Nacre Crown",
+      "hub_ids": [
+        "H7"
+      ],
+      "small_site_range": [
+        "S121",
+        "S140"
+      ],
+      "surface_direction": "Wild woodland, cloud forest, meadow, heath and rock; do not restore rejected extensive farmland.",
+      "layout_file": "geography/layouts/Other_Continents_Layout.json",
+      "layout_record_key": "nacre",
+      "small_site_range_role": "Stable source-ID range, not an exclusive geographic assignment.",
+      "small_site_ids": [
+        "S121",
+        "S122",
+        "S123",
+        "S124",
+        "S125",
+        "S126",
+        "S127",
+        "S128",
+        "S129",
+        "S130",
+        "S131",
+        "S132",
+        "S133",
+        "S134",
+        "S135",
+        "S136",
+        "S137",
+        "S138",
+        "S139",
+        "S140"
+      ]
+    }
+  ],
+  "history_policy": "Historical prompt/provenance files are retained as source evidence, not active lore or runnable generation jobs.",
+  "artwork_migrated": false,
+  "vey_adventure_imported": false,
+  "reconciled_at": "2026-12-03",
+  "geographic_authority": "Reviewed canonical geographic records and owner rulings govern established facts; current map specifications and register anchors govern schematic geometry. Missing placements remain unknown; older paintings/marker pixels are provenance only.",
+  "markers_role": "Historical image-coordinate provenance only. Current map specifications and register anchors govern new maps.",
+  "palette_role": "Symbolic color inventory, not geographic authority or a restriction on finished forest colors.",
+  "render_outputs": {
+    "avarra": {
+      "job_id": "job-296bcf634cd19ee3d244f86c",
+      "provider": "ChatGPT built-in image generation",
+      "image_path": "../LIVE/resources/library/historical-renders/avarra/chatgpt-avarra-v2.png",
+      "native_dimensions": [
+        1536,
+        1024
+      ],
+      "status": "historical render retained under LIVE; not a geographic source or LIVE job",
+      "vertex_used": false,
+      "provenance_path": "../LIVE/resources/library/historical-renders/avarra/chatgpt-render.json"
+    }
+  },
+  "landmark_register": "locations/landmark_register.json",
+  "intake_metadata": "metadata/intake-v2.json",
+  "canonical_geography_index": "locations/geography-record-index.json",
+  "canonical_geography_guide": "sources/lore-catalog/README.md"
+}

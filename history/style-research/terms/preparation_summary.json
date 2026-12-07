@@ -1,0 +1,15 @@
+{
+  "status": "authorized_initial_screen_1K",
+  "single_terms": 43,
+  "group_tests": 5,
+  "initial_screen_renders": 55,
+  "confirmation_reserved": 8,
+  "transfer_reserved": 3,
+  "maximum_reserved_renders": 66,
+  "image_requests_made": 0,
+  "folder": "C:\\temp-new-content\\prompt-term-test",
+  "output_size": [
+    1264,
+    848
+  ]
+}

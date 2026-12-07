@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "authority": "Owner-authorized public landmark designations, 4 December 2026",
+  "source": "sources/the-vael/landmarks.md",
+  "landmarks": [
+    {
+      "id": "LM001",
+      "name": "Vey's Overlook",
+      "land_key": "the-vael",
+      "short_description": "A wooded alpine overlook on the high shelf above the lower Elen-Solaar valley, with weathered pale stone and modest surface terraces.",
+      "source_section": "Vey's Overlook — LM001",
+      "map_position": [
+        62.1,
+        38.95
+      ],
+      "position_status": "Schematic midpoint of the existing upper service-terrace anchors; not a surveyed footprint.",
+      "biome_name": "Wooded alpine shelf",
+      "biome_description": "Weathered pale stone, sparse conifers, low turf, moss-filled cracks and practical paths between ledges. The high shelf overlooks substantially lower living woodland.",
+      "geometry_refs": [
+        {
+          "path": "geography/layouts/The_Vael_Continent_Layout.json",
+          "pointer": "/eastern_district/regional_anchors",
+          "note": "Existing upper surface terrace anchors and their relationship to the high shelf."
+        }
+      ]
+    },
+    {
+      "id": "LM002",
+      "name": "Elen-Solaar Ruins",
+      "land_key": "the-vael",
+      "short_description": "Ancient elven remains in living woodland in the lower valley beneath Vey's Overlook; distinct from Vael-Solaar.",
+      "source_section": "Elen-Solaar Ruins — LM002",
+      "map_position": null,
+      "position_status": "Established lower-valley relationship; no new surveyed point or ruin perimeter is invented.",
+      "biome_name": "Elven ruin woodland",
+      "biome_description": "Living valley woodland, weathered elven foundations, low broken walls, old steps and roots passing through masonry, with ordinary traversable ground between remnants.",
+      "geometry_refs": [
+        {
+          "path": "geography/layouts/The_Vael_Continent_Layout.json",
+          "pointer": "/map_specification/geometry/features/9",
+          "note": "Consult the eastern elven-valley feature by identity; its broad area is context, not a surveyed ruin boundary."
+        }
+      ],
+      "canonical_record": {
+        "schema_version": 2,
+        "id": "location.severed-valleys.elen-solaar",
+        "record_type": "location",
+        "title": "Elen-Solaar",
+        "aliases": [
+          "The Sunken Halls of the Star-Weavers",
+          "Ruins of Elen-Solaar"
+        ],
+        "status": "canon",
+        "visibility": "gm-only",
+        "summary": "Ancient sunken elven ruins ('The Sunken Halls of the Star-Weavers') lying in the deep, mist-shrouded valley floor below the cliffs of Vey's Fortress.",
+        "collection_ids": [
+          "severed-valleys"
+        ],
+        "location_ids": [
+          "location.severed-valleys.severed-valleys"
+        ],
+        "area_ids": [],
+        "keywords": [
+          "Elen-Solaar",
+          "Sunken Halls of the Star-Weavers",
+          "elven ruins"
+        ],
+        "tags": [
+          "location",
+          "alpine",
+          "elven-ruins"
+        ],
+        "canon_dependencies": [],
+        "related_ids": [
+          "location.severed-valleys.veys-dungeon",
+          "location.severed-valleys.talon-outpost",
+          "location.severed-valleys.vael-solaar"
+        ],
+        "source_manuscripts": [],
+        "asset_ids": [],
+        "conflict_ids": [],
+        "source_references": [],
+        "claims": [],
+        "provenance": {
+          "source_type": "operator-supplied",
+          "source_paths": [],
+          "ingestion_batch_ids": [
+            "ingest-20261102-veys-fortress-and-idea-group"
+          ],
+          "creator": "",
+          "source": "Operator lore rulings on Elen-Solaar and the Alpine elven ruins",
+          "created_or_acquired": "2026-11-10",
+          "ownership_or_license": "operator-supplied",
+          "source_asset_id": null,
+          "transformations": [
+            "Created canonical location record for the ancient elven valley ruins of Elen-Solaar per operator ruling."
+          ],
+          "notes": ""
+        },
+        "publication": {
+          "intended_game": "None",
+          "foundry_targets": []
+        },
+        "notes": "Elen-Solaar ('The Sunken Halls of the Star-Weavers') is an ancient elven ruin complex situated in the deep valley below Vey's Fortress.",
+        "geography": {
+          "location_kind": "location",
+          "parent_location_id": "location.severed-valleys.severed-valleys",
+          "child_location_ids": [],
+          "contained_location_ids": [],
+          "connected_location_ids": [
+            "location.severed-valleys.veys-dungeon",
+            "location.severed-valleys.talon-outpost"
+          ],
+          "biomes": [
+            {
+              "name": "mist-choked mountain valley",
+              "role": "primary",
+              "notes": "Deep chasm floor beneath the high crags of Mount Vey."
+            }
+          ],
+          "access_notes": "Overlooked by the western cliffs and bridge-spans approaching Vey's Fortress.",
+          "spatial_notes": "Located in the deep valley below Vey's Fortress."
+        },
+        "population": {
+          "resident_ids": [],
+          "creature_ids": [],
+          "faction_ids": []
+        },
+        "story_links": {
+          "story_ids": [],
+          "adventure_ids": [],
+          "encounter_ids": [],
+          "event_ids": [],
+          "concept_ids": [
+            "concept.severed-valleys.shroud"
+          ]
+        },
+        "maps": {
+          "primary_map_asset_id": null,
+          "other_map_asset_ids": [],
+          "map_revision_notes": ""
+        },
+        "current_condition": {
+          "summary": "Sunken, mist-shrouded ancient elven ruins in the deep valley below Vey's Fortress.",
+          "effective_from_event_id": null,
+          "source_references": [],
+          "notes": ""
+        }
+      },
+      "canonical_record_provenance": {
+        "source_commit": "5d7bad6d1818d074fa713d961b1837baad0679ad",
+        "original_record_path": "catalog/locations/elen-solaar.yaml",
+        "original_sha256": "1569fd65dc2aa5ebc66eaea294e5202dd067ffac57951b8602140b79b0654fc1",
+        "copied_data_sha256": "1569fd65dc2aa5ebc66eaea294e5202dd067ffac57951b8602140b79b0654fc1",
+        "access_policy": "Copied data, not an external Catalog reference."
+      }
+    },
+    {
+      "id": "LM003",
+      "name": "Needlewash Gorge",
+      "land_key": "the-vael",
+      "short_description": "A recognized alpine river-cut gorge and crossing bottleneck, connected to the ravine system below Eagle's Nest.",
+      "source_section": "Needlewash Gorge — LM003",
+      "map_position": null,
+      "position_status": "Relative geographic relationships established; exact surveyed position and width remain unspecified.",
+      "biome_name": "Alpine gorge ground",
+      "biome_description": "A confined watercourse between weathered rock, grounded banks, narrow ledges, damp moss-filled cracks and sparse conifers on wider shelves.",
+      "geometry_refs": [],
+      "canonical_record": {
+        "schema_version": 2,
+        "id": "location.severed-valleys.needlewash-gorge",
+        "record_type": "location",
+        "title": "Needlewash Gorge",
+        "aliases": [
+          "The Needlewash"
+        ],
+        "status": "canon",
+        "visibility": "gm-only",
+        "summary": "A deep, wind-scoured chasm in the massive Alpine mountain range below Eagle's Nest, spanned by the High Alpine road leading toward Talon Outpost and Vey's Fortress.",
+        "collection_ids": [
+          "severed-valleys"
+        ],
+        "location_ids": [
+          "location.severed-valleys.the-vael",
+          "location.severed-valleys.alpine"
+        ],
+        "area_ids": [],
+        "keywords": [
+          "Needlewash Gorge",
+          "Eagle's Nest",
+          "Alpine"
+        ],
+        "tags": [
+          "area",
+          "alpine"
+        ],
+        "canon_dependencies": [],
+        "related_ids": [
+          "location.severed-valleys.eagles-nest",
+          "location.severed-valleys.talon-outpost"
+        ],
+        "source_manuscripts": [],
+        "asset_ids": [],
+        "conflict_ids": [],
+        "source_references": [],
+        "claims": [],
+        "provenance": {
+          "source_type": "operator-supplied",
+          "source_paths": [],
+          "ingestion_batch_ids": [
+            "ingest-20261102-veys-fortress-and-idea-group"
+          ],
+          "creator": "",
+          "source": "Operator lore rulings on Needlewash Gorge and the Eagle's Nest road network",
+          "created_or_acquired": "2026-11-10",
+          "ownership_or_license": "operator-supplied",
+          "source_asset_id": null,
+          "transformations": [
+            "Created canonical location record for Needlewash Gorge per operator ruling.",
+            "Map-Atlas update records the owner-confirmed Alpine regional parent without changing the gorge's accepted relative placement."
+          ],
+          "notes": ""
+        },
+        "publication": {
+          "intended_game": "None",
+          "foundry_targets": []
+        },
+        "notes": "A major gorge in the Alpine mountain range between Eagle's Nest and Talon Outpost.",
+        "geography": {
+          "location_kind": "area",
+          "parent_location_id": "location.severed-valleys.alpine",
+          "child_location_ids": [],
+          "contained_location_ids": [],
+          "connected_location_ids": [
+            "location.severed-valleys.eagles-nest",
+            "location.severed-valleys.talon-outpost"
+          ],
+          "biomes": [
+            {
+              "name": "alpine chasm",
+              "role": "primary",
+              "notes": "Deep mountain gorge below Eagle's Nest."
+            }
+          ],
+          "access_notes": "Crossed by the High Alpine road descending from Eagle's Nest to Talon Outpost.",
+          "spatial_notes": "Situated in the Alpine range between Eagle's Nest and Talon Outpost."
+        },
+        "population": {
+          "resident_ids": [],
+          "creature_ids": [],
+          "faction_ids": []
+        },
+        "story_links": {
+          "story_ids": [],
+          "adventure_ids": [],
+          "encounter_ids": [],
+          "event_ids": [],
+          "concept_ids": []
+        },
+        "maps": {
+          "primary_map_asset_id": null,
+          "other_map_asset_ids": [],
+          "map_revision_notes": ""
+        },
+        "current_condition": {
+          "summary": "Deep mountain gorge traversed by the high road between Eagle's Nest and Talon Outpost.",
+          "effective_from_event_id": null,
+          "source_references": [],
+          "notes": ""
+        }
+      },
+      "canonical_record_provenance": {
+        "source_commit": "5d7bad6d1818d074fa713d961b1837baad0679ad",
+        "original_record_path": "catalog/locations/needlewash-gorge.yaml",
+        "original_sha256": "37870a7f64c2801dd73e57f5757f5a29973b79fe7fc85b2d452b8acf0591b001",
+        "copied_data_sha256": "7b729f4bb1c4a6a8afe142fda09a8602622b17dd70ae645f024f55054e061f88",
+        "access_policy": "Copied data, not an external Catalog reference."
+      }
+    }
+  ]
+}

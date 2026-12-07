@@ -1,0 +1,60 @@
+{
+  "source_locks": [
+    {
+      "path": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-generation-wireframe.png",
+      "sha256": "3cdf024c5b798b4a3fabf2c62abf39e0591def7084341c9c7098b6b0c13314bd",
+      "bytes": 56172
+    },
+    {
+      "path": "C:\\temp-new-content\\continent-maps\\Chosen\\serevain-full-resolution-v1-clean.png",
+      "sha256": "aa1b9d406d178df86561ba4d6c7353b02f447e5d47c9f19c0e3ad006cfc5bbb3",
+      "bytes": 20849593
+    },
+    {
+      "path": "C:\\temp-new-content\\continent-maps\\Rejected\\Other_Continents_Layout.json",
+      "sha256": "d6c99b8c74dfd8a20064322a9d54c95f68a09129063fccb774ced63a48ce05a6",
+      "bytes": 18362
+    },
+    {
+      "path": "C:\\temp-new-content\\map-keys\\Continent_Key_Markers.json",
+      "sha256": "51d5238704c33d8c2d1827787aed3b72cb383420e084dc04d576a62e92a5e485",
+      "bytes": 11811
+    },
+    {
+      "path": "C:\\Work\\DungeonDraft\\Maps\\WS\\scripts\\vertex_generate.py",
+      "sha256": "eeb4e2bd781f345f63bdea05cc7caead008b029455da4ce7996c8ee1ec738f35",
+      "bytes": 7518
+    },
+    {
+      "path": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-4k-v1.prompt.txt",
+      "sha256": "eb81bab9cae899da9b0e9bbb7cab502f2f6efa1e4293fa0f1ffb980c32720a4a",
+      "bytes": 5256
+    },
+    {
+      "path": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-closer-v2-scaled.prompt.txt",
+      "sha256": "4a7b9bd744b35a1452c4a9c7c3f5dc16b23d7334da6eae3f8d0cba23c3299043",
+      "bytes": 2217
+    },
+    {
+      "path": "C:\\temp-new-content\\continent-maps\\Rejected\\serevain-full-resolution-v1.inputs.json",
+      "sha256": "5bd90bad705a77d9cbdcaaa0014f792d3d1c7efc30e115d84470e2adfe4a7c1c",
+      "bytes": 1042
+    },
+    {
+      "path": "C:\\temp-new-content\\continent-maps\\Rejected\\generate-other-continent.py",
+      "sha256": "ea47bfe68579c3cf5588bc5a03340b51fdec07d7c361cc4b6d0e8695af760b9c",
+      "bytes": 10398
+    },
+    {
+      "path": "C:\\temp-new-content\\continent-maps\\Rejected\\finish-map-pass.py",
+      "sha256": "df62e60267f7af41ea636735e57ec7e25e1fa80bd95400605a8c21b404360e55",
+      "bytes": 11899
+    }
+  ],
+  "wireframe_copy": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\inputs\\serevain-generation-wireframe.png",
+  "wireframe_copy_sha256": "3cdf024c5b798b4a3fabf2c62abf39e0591def7084341c9c7098b6b0c13314bd",
+  "comparison_target_size": [
+    5056,
+    3392
+  ]
+}

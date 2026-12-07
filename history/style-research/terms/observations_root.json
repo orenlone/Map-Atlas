@@ -1,0 +1,28 @@
+{
+  "C00A": {
+    "note": "Parchment-toned, stippled relief and dark forest texture; colored guide rectangles remain visible. Large purple surface cavities appear despite the cavern instruction.",
+    "linework_0_4": 1,
+    "modeled_shading_0_4": 2,
+    "photo_texture_0_4": 1,
+    "geography_pass_fail": "uncertain",
+    "site_scale_pass_fail": "uncertain"
+  },
+  "C00B": {
+    "note": "Blue textured ocean, sharper relief and larger snow/rock forms; guide rectangles and purple surface cavities remain. Clearly different treatment from the identical-prompt first control.",
+    "linework_0_4": 1,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 1,
+    "geography_pass_fail": "uncertain",
+    "site_scale_pass_fail": "uncertain"
+  },
+  "S16": {
+    "note": "Stronger emerald, orange and purple color separation than both controls, with sculpted painting; coast becomes rounder and surface cavern country remains.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 1,
+    "palette_description": "Strong green/orange/purple separation; substantially more saturated than controls.",
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "uncertain",
+    "review_limit": "Single sample. Palette change is important even where the three numeric axes overlap controls."
+  }
+}

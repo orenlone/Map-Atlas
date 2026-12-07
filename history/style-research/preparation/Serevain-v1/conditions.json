@@ -1,0 +1,1085 @@
+{
+  "status": "prepared_only_no_images_generated",
+  "initial_render_count": 55,
+  "stage_counts": {
+    "1-controls-and-singles": 45,
+    "2-combinations": 6,
+    "3-improvement-pairs": 4,
+    "4-confirmation": 8,
+    "5-transfer-validation": 3
+  },
+  "conditions": [
+    {
+      "id": "C00A",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\C00A.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\C00A.prompt.txt",
+      "prompt_sha256": "fd29b41775da83c535941edfa6a8d9fece56a96c6860bb9ca4c71c251a1c3a57"
+    },
+    {
+      "id": "C00B",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": "C00A",
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\C00B.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\C00B.prompt.txt",
+      "prompt_sha256": "fd29b41775da83c535941edfa6a8d9fece56a96c6860bb9ca4c71c251a1c3a57"
+    },
+    {
+      "id": "S01",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S01"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nillustrated.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S01.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S01.prompt.txt",
+      "prompt_sha256": "dfcac76b9d7ce26464e0988272b3fc78e1c5aeedcf6076ded39eb12af31d591e"
+    },
+    {
+      "id": "S02",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S02"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\npainted.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S02.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S02.prompt.txt",
+      "prompt_sha256": "815db5abd62ecd23b63a976bc4a526ec542ec1fbe6f3b9b198638ed2163739cd"
+    },
+    {
+      "id": "S03",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S03"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nsubtle fine ink.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S03.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S03.prompt.txt",
+      "prompt_sha256": "43cd88181b9eb3e7ffbb857fa9d7a8876342db65a739629a5588b9df866c1ed4"
+    },
+    {
+      "id": "S04",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S04"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nhigh-angle.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S04.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S04.prompt.txt",
+      "prompt_sha256": "3ec08f4edf1f6f31905c5780739d0e27fc1eebc63c7a98fbf19c266fad2c0eca"
+    },
+    {
+      "id": "S05",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S05"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nsweeping.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S05.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S05.prompt.txt",
+      "prompt_sha256": "ec7cc4dc40a1c2bcd27869ecc49b61d74adc643eebefd2fe385c14be021c1852"
+    },
+    {
+      "id": "S06",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S06"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\npictorial perspective.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S06.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S06.prompt.txt",
+      "prompt_sha256": "2f26cea089f952a57b17a65cb9434682af49ac4092ea5581fb44aa601f03895c"
+    },
+    {
+      "id": "S07",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S07"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\ndimensional.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S07.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S07.prompt.txt",
+      "prompt_sha256": "3b86dde57d239c14f2e74ed7db0bc2ad5481b84342ad4dca5c13e93a34dc8e63"
+    },
+    {
+      "id": "S08",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S08"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nthree-dimensional relief.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S08.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S08.prompt.txt",
+      "prompt_sha256": "c793d9df86284b4d0ceb102eb519f2ad9326d16c23ef1e57834a4b9ab80e7f4f"
+    },
+    {
+      "id": "S09",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S09"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nrichly modeled.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S09.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S09.prompt.txt",
+      "prompt_sha256": "4a0528ce1a7a74873f6fbd7be3493634f40fbfcb6a77de631d055627f9af9e63"
+    },
+    {
+      "id": "S10",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S10"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nlimestone.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S10.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S10.prompt.txt",
+      "prompt_sha256": "a739ff926ad6b6103a8a5db7ee629051c3dd26b0032b8d56ee6dbf8ea9ce75dd"
+    },
+    {
+      "id": "S11",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S11"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\ncream rock.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S11.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S11.prompt.txt",
+      "prompt_sha256": "23805e97b6321b4259f957a107657ffad0cbd0a8e4d6f6a5600798a68c956a6b"
+    },
+    {
+      "id": "S12",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S12"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nwarm.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S12.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S12.prompt.txt",
+      "prompt_sha256": "18c96e7cb21e7c4a01a03bd00097ce4090353cd8da98c246d0fed4a64b463f9b"
+    },
+    {
+      "id": "S13",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S13"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nshaded rock.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S13.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S13.prompt.txt",
+      "prompt_sha256": "1eee19b45dc90489a643f1cbc91309f35451dd53e03db62bf1423c2f97766769"
+    },
+    {
+      "id": "S14",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S14"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\ndeep shadows.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S14.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S14.prompt.txt",
+      "prompt_sha256": "1d772237c7ec202f5b9f6a11fe6409b811cfd024cf72b21a43923bef8fc47fe6"
+    },
+    {
+      "id": "S15",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S15"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\ncool shadows.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S15.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S15.prompt.txt",
+      "prompt_sha256": "9de975af39e74d9168f4d1d6cecc0deed08d6167d3bf91943ea2b0dcd6b80d5a"
+    },
+    {
+      "id": "S16",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S16"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nrichly colored.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S16.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S16.prompt.txt",
+      "prompt_sha256": "cdbaacc4a68cd6d71151c7f441af9d5a5592b7dad507a1976ebd980baa94d84d"
+    },
+    {
+      "id": "S17",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S17"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nrestrained colors.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S17.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S17.prompt.txt",
+      "prompt_sha256": "d40ecbaf51d14fa6cd3f57cb0ed6488a0e3bc9b68204530a393577d3946f89c2"
+    },
+    {
+      "id": "S18",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S18"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nfine natural forest texture.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S18.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S18.prompt.txt",
+      "prompt_sha256": "c27184e9ef6c31df3593fe76dad46267502ef5509194983fdc13160ad27706c4"
+    },
+    {
+      "id": "S19",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S19"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nvaried vegetation.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S19.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S19.prompt.txt",
+      "prompt_sha256": "c0720653e48e30b19291c7d79360d0a7f26fa76033ea34fb7addacd2fc573480"
+    },
+    {
+      "id": "S20",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S20"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nsubtle atmospheric depth.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S20.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S20.prompt.txt",
+      "prompt_sha256": "e541a9e08ff8a1b3e047c9d4f05d1031d9f8d35935247879ac57d2bfc6c66cf6"
+    },
+    {
+      "id": "S21",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S21"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nnatural transitions.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S21.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S21.prompt.txt",
+      "prompt_sha256": "1b97a8e61dcc20495d29104f92809d1d6500cc1afe1e19934184d9160ff70d88"
+    },
+    {
+      "id": "S22",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S22"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nfinely painted water.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S22.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S22.prompt.txt",
+      "prompt_sha256": "1a13a9057cc48f284246847e323b6843fffb72073ad68c846c5be811500dd9fd"
+    },
+    {
+      "id": "S23",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S23"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nsoftly painted.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S23.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S23.prompt.txt",
+      "prompt_sha256": "854b58e952405eedda5cc336562944820e528e3215da9ea47e69844d1f79bde5"
+    },
+    {
+      "id": "S24",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S24"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nblue-green ocean.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S24.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S24.prompt.txt",
+      "prompt_sha256": "a70badd032d3212152664e45293af4b8e1cedc99754a7c2981475e658bc856a4"
+    },
+    {
+      "id": "S25",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S25"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nmodest coastal glow.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S25.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S25.prompt.txt",
+      "prompt_sha256": "5adc4373cf8fc3e14c41eda8fbeed461ef8059e6bb003ad0e76408b44c6afeac"
+    },
+    {
+      "id": "S26",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S26"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nnot a flat diagram.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S26.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S26.prompt.txt",
+      "prompt_sha256": "18f3cf25b14228eaf1ace8d60d6f23d36477cbeef455d63e924175ed6389b88f"
+    },
+    {
+      "id": "S27",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S27"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nnot a coarse cartoon.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S27.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S27.prompt.txt",
+      "prompt_sha256": "c18d8e65a8f0592e5205fb2be14b25cd0b42152762a15d48d92a8caf9a0077e4"
+    },
+    {
+      "id": "S28",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S28"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nrefined.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S28.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S28.prompt.txt",
+      "prompt_sha256": "83a4b8010ceab62b41916240a6aa7aaab83c2c18e67c54a8e2cd8ffe367d3457"
+    },
+    {
+      "id": "S29",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S29"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nfinished.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S29.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S29.prompt.txt",
+      "prompt_sha256": "911eb68e0c20e1c82c5ea7114713cf187c772a1b1a4d6c2eb60341de59fc7c35"
+    },
+    {
+      "id": "S30",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S30"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\ncraftsmanship.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S30.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S30.prompt.txt",
+      "prompt_sha256": "3dd7e2d44dbd1a47b734893aed204a06935f19ea7e261e009690d50b75808472"
+    },
+    {
+      "id": "S31",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S31"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\ncarefully.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S31.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S31.prompt.txt",
+      "prompt_sha256": "3114527fec1bcf2179785fddc11cd3a2e7a7b9ce12dc21b1718e3872ed25ceeb"
+    },
+    {
+      "id": "S32",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S32"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nfine detail.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S32.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S32.prompt.txt",
+      "prompt_sha256": "8a3784c865d0b76a545a9281a0325f71936b766cc5870134423f889862b27d41"
+    },
+    {
+      "id": "S33",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S33"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nfantasy.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S33.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S33.prompt.txt",
+      "prompt_sha256": "be733862a13e986ba4b0e13faa84018ba70f46b8dd34673cd2bb7a644e277162"
+    },
+    {
+      "id": "S34",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S34"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nclear.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S34.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S34.prompt.txt",
+      "prompt_sha256": "e754ed8c8c22eca0ed4a911935912e5669b8de21a23810381f7211e01ed45e83"
+    },
+    {
+      "id": "S35",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S35"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nbeautiful.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S35.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S35.prompt.txt",
+      "prompt_sha256": "8bc22b2a5df1886a5f4a73879948d0024829aefd6ccf59ded515897f6cef0572"
+    },
+    {
+      "id": "S36",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S36"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\npainterly.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S36.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S36.prompt.txt",
+      "prompt_sha256": "d9da8a86f2f020642359d396c9ca0a56b219a068e0fa8432504f46281230b63f"
+    },
+    {
+      "id": "S37",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S37"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\npainterly depth.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S37.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S37.prompt.txt",
+      "prompt_sha256": "fdeb1e076e47cf4be4a1495ee2b139fcde9a0e8232fd3380a405fbcc9ba9cdee"
+    },
+    {
+      "id": "S38",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S38"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nvisually clean.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S38.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S38.prompt.txt",
+      "prompt_sha256": "c4c1d0934f1a2a715c524078cc7eef1e80757d4286a0030d48a53979ce6add6d"
+    },
+    {
+      "id": "S39",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S39"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nDo not copy the wireframe's flat shapes.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S39.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S39.prompt.txt",
+      "prompt_sha256": "9c431c3a1e4d80b0f2be2576b869e70608601bd16d4eaa8a5e81764ac4e5a422"
+    },
+    {
+      "id": "S40",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S40"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nDo not copy the wireframe's straight polygon corners.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S40.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S40.prompt.txt",
+      "prompt_sha256": "cc30060c15ffc986425e8dc0593a68cbf87f1a33567f5c4a6cc6dfb647dfbba2"
+    },
+    {
+      "id": "S41",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S41"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nDo not copy the wireframe's diagram appearance.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S41.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S41.prompt.txt",
+      "prompt_sha256": "ee1e0bc8de57511f26ee2ea33791437008a760d55af58c23c7ce279a1e0f9dc5"
+    },
+    {
+      "id": "S42",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S42"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\ncalm water.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S42.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S42.prompt.txt",
+      "prompt_sha256": "e7cccb683a6632248d58457b73c94bb271fee1e95f9fb38cd399ea6ac49bbc1b"
+    },
+    {
+      "id": "S43",
+      "stage": "1-controls-and-singles",
+      "kind": "generation",
+      "term_ids": [
+        "S43"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nnatural shallows.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S43.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\S43.prompt.txt",
+      "prompt_sha256": "5dd8c2416fb43af66d2b0eb6ecfd8a235d3b58aca7f1272853976cbfc6bebb88"
+    },
+    {
+      "id": "G01",
+      "stage": "2-combinations",
+      "kind": "generation",
+      "term_ids": [
+        "S01",
+        "S02",
+        "S03"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nillustrated.\npainted.\nsubtle fine ink.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\G01.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\G01.prompt.txt",
+      "prompt_sha256": "fe2ad5bd9e9e779287837b7de665be4da33fef98d4d5fadd83684ac1d5d6ecef"
+    },
+    {
+      "id": "G02",
+      "stage": "2-combinations",
+      "kind": "generation",
+      "term_ids": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nhigh-angle.\nsweeping.\npictorial perspective.\ndimensional.\nthree-dimensional relief.\nrichly modeled.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\G02.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\G02.prompt.txt",
+      "prompt_sha256": "54c07a1af43fec8c3a7ce2c1e33de1e04774e36886ff137299582dec445ff256"
+    },
+    {
+      "id": "G03",
+      "stage": "2-combinations",
+      "kind": "generation",
+      "term_ids": [
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nlimestone.\ncream rock.\nwarm.\nshaded rock.\ndeep shadows.\ncool shadows.\nrichly colored.\nrestrained colors.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\G03.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\G03.prompt.txt",
+      "prompt_sha256": "45f52384da82aa682077c4db2c7a49f8dfa7426dfd06ce8bc0e7d0f12a052c34"
+    },
+    {
+      "id": "G04",
+      "stage": "2-combinations",
+      "kind": "generation",
+      "term_ids": [
+        "S02",
+        "S18",
+        "S19",
+        "S21"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\npainted.\nfine natural forest texture.\nvaried vegetation.\nnatural transitions.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\G04.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\G04.prompt.txt",
+      "prompt_sha256": "7ac64cb29e82dbb9d16a7a9225943ea0db2d3727ea7f5bd9b91a26c02c54616c"
+    },
+    {
+      "id": "G05",
+      "stage": "2-combinations",
+      "kind": "generation",
+      "term_ids": [
+        "S20",
+        "S22",
+        "S23",
+        "S24",
+        "S25"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nsubtle atmospheric depth.\nfinely painted water.\nsoftly painted.\nblue-green ocean.\nmodest coastal glow.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\G05.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\G05.prompt.txt",
+      "prompt_sha256": "303c042785df4ec3bdee3aec6ee1a1c11c9a5c2bcc11f12a935efa47a38371be"
+    },
+    {
+      "id": "ALL",
+      "stage": "2-combinations",
+      "kind": "generation",
+      "term_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30",
+        "S31",
+        "S32",
+        "S33",
+        "S34",
+        "S35",
+        "S36",
+        "S37",
+        "S38",
+        "S39",
+        "S40",
+        "S41",
+        "S42",
+        "S43"
+      ],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": null,
+      "prompt": "Create a continent map from the attached Serevain geographic wireframe.\nPreserve its coastline, north-up orientation, relative proportions, framing, ridge axes, lake, waterways, region positions and marked location positions. Keep the complete landmass within the image with the wireframe's ocean margins.\nGray ridge lines indicate elevated terrain; blue lines indicate waterways; region blocks indicate geographic areas, not rectangular surface objects. The violet area denotes underground cavern country with living surface terrain. Dots and squares mark site positions, not labels.\nThe northwestern high ground contains the mountain lake and connected ridges. Western slopes contain forest. The eastern interior contains the existing dry/volcanic country and cultivated terrace regions. Maintain these regions and the drainage relationships in the wireframe. Do not introduce additional rivers, landmasses, settlements or agricultural areas.\nKeep marked sites at their established positions and at continental scale: an entire settlement mark occupies at most 5-15 pixels at the requested output size. Preserve route connections without enlarging structures.\nReturn a landscape 3:2 image at native 4K, 5056 x 3392, with no text, labels, numbers, frame, compass, North Star, north arrow, scale bar or inset.\n\nillustrated.\npainted.\nsubtle fine ink.\nhigh-angle.\nsweeping.\npictorial perspective.\ndimensional.\nthree-dimensional relief.\nrichly modeled.\nlimestone.\ncream rock.\nwarm.\nshaded rock.\ndeep shadows.\ncool shadows.\nrichly colored.\nrestrained colors.\nfine natural forest texture.\nvaried vegetation.\nsubtle atmospheric depth.\nnatural transitions.\nfinely painted water.\nsoftly painted.\nblue-green ocean.\nmodest coastal glow.\nnot a flat diagram.\nnot a coarse cartoon.\nrefined.\nfinished.\ncraftsmanship.\ncarefully.\nfine detail.\nfantasy.\nclear.\nbeautiful.\npainterly.\npainterly depth.\nvisually clean.\nDo not copy the wireframe's flat shapes.\nDo not copy the wireframe's straight polygon corners.\nDo not copy the wireframe's diagram appearance.\ncalm water.\nnatural shallows.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\ALL.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\ALL.prompt.txt",
+      "prompt_sha256": "3db1bca0f8f0f0602c2ff074060a24e74a2cc6ca672f20af955395fc3b994021"
+    },
+    {
+      "id": "I00A",
+      "stage": "3-improvement-pairs",
+      "kind": "edit",
+      "term_ids": [],
+      "parent_condition": "C00A",
+      "improve_it": false,
+      "repeat_of": null,
+      "prompt": "Keep the supplied map exactly the same.\nPreserve its coastline, orientation, composition, elevations, waterways, region positions, site positions and site sizes. Keep the same landscape 3:2 canvas. Return native 4K, 5056 x 3392, with no text, labels, frame, compass, North Star, north arrow, scale bar or inset.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\I00A.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\I00A.prompt.txt",
+      "prompt_sha256": "9c9dab011d98a43f92df9f975a6f0ea0313cff53a75692b14cae2d30cb5c803c"
+    },
+    {
+      "id": "I00B",
+      "stage": "3-improvement-pairs",
+      "kind": "edit",
+      "term_ids": [],
+      "parent_condition": "C00A",
+      "improve_it": true,
+      "repeat_of": null,
+      "prompt": "Keep the supplied map exactly the same.\nPreserve its coastline, orientation, composition, elevations, waterways, region positions, site positions and site sizes. Keep the same landscape 3:2 canvas. Return native 4K, 5056 x 3392, with no text, labels, frame, compass, North Star, north arrow, scale bar or inset.\n\nImprove it.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\I00B.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\I00B.prompt.txt",
+      "prompt_sha256": "5b789842e3a2e1378b5ba73564fd75b7fe23c9cf59a6eab409ce3f3f0a2e52b3"
+    },
+    {
+      "id": "I01A",
+      "stage": "3-improvement-pairs",
+      "kind": "edit",
+      "term_ids": [],
+      "parent_condition": "ALL",
+      "improve_it": false,
+      "repeat_of": null,
+      "prompt": "Keep the supplied map exactly the same.\nPreserve its coastline, orientation, composition, elevations, waterways, region positions, site positions and site sizes. Keep the same landscape 3:2 canvas. Return native 4K, 5056 x 3392, with no text, labels, frame, compass, North Star, north arrow, scale bar or inset.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\I01A.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\I01A.prompt.txt",
+      "prompt_sha256": "9c9dab011d98a43f92df9f975a6f0ea0313cff53a75692b14cae2d30cb5c803c"
+    },
+    {
+      "id": "I01B",
+      "stage": "3-improvement-pairs",
+      "kind": "edit",
+      "term_ids": [],
+      "parent_condition": "ALL",
+      "improve_it": true,
+      "repeat_of": null,
+      "prompt": "Keep the supplied map exactly the same.\nPreserve its coastline, orientation, composition, elevations, waterways, region positions, site positions and site sizes. Keep the same landscape 3:2 canvas. Return native 4K, 5056 x 3392, with no text, labels, frame, compass, North Star, north arrow, scale bar or inset.\n\nImprove it.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\I01B.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\I01B.prompt.txt",
+      "prompt_sha256": "5b789842e3a2e1378b5ba73564fd75b7fe23c9cf59a6eab409ce3f3f0a2e52b3"
+    },
+    {
+      "id": "R01",
+      "stage": "4-confirmation",
+      "kind": "generation",
+      "term_ids": [],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": "SELECT_AFTER_SCORING",
+      "prompt": null,
+      "status": "awaiting_result_selection",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R01.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R01.prompt.txt"
+    },
+    {
+      "id": "R02",
+      "stage": "4-confirmation",
+      "kind": "generation",
+      "term_ids": [],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": "SELECT_AFTER_SCORING",
+      "prompt": null,
+      "status": "awaiting_result_selection",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R02.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R02.prompt.txt"
+    },
+    {
+      "id": "R03",
+      "stage": "4-confirmation",
+      "kind": "generation",
+      "term_ids": [],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": "SELECT_AFTER_SCORING",
+      "prompt": null,
+      "status": "awaiting_result_selection",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R03.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R03.prompt.txt"
+    },
+    {
+      "id": "R04",
+      "stage": "4-confirmation",
+      "kind": "generation",
+      "term_ids": [],
+      "parent_condition": null,
+      "improve_it": null,
+      "repeat_of": "SELECT_AFTER_SCORING",
+      "prompt": null,
+      "status": "awaiting_result_selection",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R04.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R04.prompt.txt"
+    },
+    {
+      "id": "R05",
+      "stage": "4-confirmation",
+      "kind": "edit",
+      "term_ids": [],
+      "parent_condition": "C00A",
+      "improve_it": false,
+      "repeat_of": "I00A",
+      "prompt": "Keep the supplied map exactly the same.\nPreserve its coastline, orientation, composition, elevations, waterways, region positions, site positions and site sizes. Keep the same landscape 3:2 canvas. Return native 4K, 5056 x 3392, with no text, labels, frame, compass, North Star, north arrow, scale bar or inset.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R05.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R05.prompt.txt",
+      "prompt_sha256": "9c9dab011d98a43f92df9f975a6f0ea0313cff53a75692b14cae2d30cb5c803c"
+    },
+    {
+      "id": "R06",
+      "stage": "4-confirmation",
+      "kind": "edit",
+      "term_ids": [],
+      "parent_condition": "C00A",
+      "improve_it": true,
+      "repeat_of": "I00B",
+      "prompt": "Keep the supplied map exactly the same.\nPreserve its coastline, orientation, composition, elevations, waterways, region positions, site positions and site sizes. Keep the same landscape 3:2 canvas. Return native 4K, 5056 x 3392, with no text, labels, frame, compass, North Star, north arrow, scale bar or inset.\n\nImprove it.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R06.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R06.prompt.txt",
+      "prompt_sha256": "5b789842e3a2e1378b5ba73564fd75b7fe23c9cf59a6eab409ce3f3f0a2e52b3"
+    },
+    {
+      "id": "R07",
+      "stage": "4-confirmation",
+      "kind": "edit",
+      "term_ids": [],
+      "parent_condition": "ALL",
+      "improve_it": false,
+      "repeat_of": "I01A",
+      "prompt": "Keep the supplied map exactly the same.\nPreserve its coastline, orientation, composition, elevations, waterways, region positions, site positions and site sizes. Keep the same landscape 3:2 canvas. Return native 4K, 5056 x 3392, with no text, labels, frame, compass, North Star, north arrow, scale bar or inset.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R07.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R07.prompt.txt",
+      "prompt_sha256": "9c9dab011d98a43f92df9f975a6f0ea0313cff53a75692b14cae2d30cb5c803c"
+    },
+    {
+      "id": "R08",
+      "stage": "4-confirmation",
+      "kind": "edit",
+      "term_ids": [],
+      "parent_condition": "ALL",
+      "improve_it": true,
+      "repeat_of": "I01B",
+      "prompt": "Keep the supplied map exactly the same.\nPreserve its coastline, orientation, composition, elevations, waterways, region positions, site positions and site sizes. Keep the same landscape 3:2 canvas. Return native 4K, 5056 x 3392, with no text, labels, frame, compass, North Star, north arrow, scale bar or inset.\n\nImprove it.\n",
+      "status": "planned",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R08.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\R08.prompt.txt",
+      "prompt_sha256": "5b789842e3a2e1378b5ba73564fd75b7fe23c9cf59a6eab409ce3f3f0a2e52b3"
+    },
+    {
+      "id": "V01",
+      "stage": "5-transfer-validation",
+      "kind": "generation",
+      "continent": "Nacre Crown",
+      "term_ids": [],
+      "prompt": null,
+      "status": "awaiting_confirmed_style_and_validated_geography",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\V01.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\V01.prompt.txt"
+    },
+    {
+      "id": "V02",
+      "stage": "5-transfer-validation",
+      "kind": "generation",
+      "continent": "Avarra",
+      "term_ids": [],
+      "prompt": null,
+      "status": "awaiting_confirmed_style_and_validated_geography",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\V02.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\V02.prompt.txt"
+    },
+    {
+      "id": "V03",
+      "stage": "5-transfer-validation",
+      "kind": "generation",
+      "continent": "The Vael",
+      "term_ids": [],
+      "prompt": null,
+      "status": "awaiting_confirmed_style_and_validated_geography",
+      "output_png": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\V03.png",
+      "prompt_file": "C:\\temp-new-content\\continent-maps\\Style-Tests\\Serevain-v1\\trials\\V03.prompt.txt"
+    }
+  ]
+}

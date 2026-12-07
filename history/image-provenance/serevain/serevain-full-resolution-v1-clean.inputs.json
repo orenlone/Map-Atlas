@@ -1,0 +1,12 @@
+[
+  {
+    "file": "C:\\temp-new-content\\continent-maps\\serevain-full-resolution-v1.png",
+    "role": "The actual refined map. Only remove new oversized architectural glyphs and the overgrown cave symbol; retain all fine terrain/water/forest detail.",
+    "size": [
+      5056,
+      3392
+    ],
+    "sha256": "8dbee59633c8193d6a1aae9081d23e599e8fc35a554d73870e494e5a4a599e25",
+    "input_encoding": "original file bytes; no resizing or recompression"
+  }
+]

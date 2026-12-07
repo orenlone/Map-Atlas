@@ -1,0 +1,157 @@
+{
+  "files": [
+    {
+      "known_limits": [
+        "Avarra southeast outline follows separately migrated amendment; central river islands retained",
+        "Small Avarra location premises can still require site-by-site terrain reconciliation",
+        "DFA home and cultural distribution remain proposals",
+        "Eagle ancient name remains unresolved"
+      ],
+      "sha256": "31e70b838282c1cdd1113662ad04e77c1fed460173b0d193ccc50233f859953e",
+      "kind": "world-only-derivative",
+      "destination": "sources/shared/world-plan.md",
+      "sources": [
+        {
+          "sha256": "9e7c9c51043c681343615ac28e121814341fa18d1085a97bf91b64e0e616aa89",
+          "byte_size": 93601,
+          "path": "C:\\temp-new-content\\Severed_Valleys_World_Plan_Draft.md"
+        }
+      ],
+      "byte_size": 87856,
+      "excluded_content": [
+        "H1 mayor/Syndicate secret and associated investigation hook",
+        "Required Eagle/Talon adventure referral/reveal hooks",
+        "S001 named referral and mayor-evidence plot",
+        "Fortress-opening itinerary",
+        "Dedicated fortress-building paragraph",
+        "Old painting embeds, delivery records and catalog-reading list"
+      ],
+      "treatment": "World-only derivative; all identifiers retained; excluded adventure hooks replaced by world-service context; old painting links and catalog-reading/delivery history omitted; preferred scale terminology used."
+    },
+    {
+      "known_limits": [
+        "31 place labels are legacy world register, not a new canonical NPC roster",
+        "Precise source dimensions and some architecture remain unreconciled",
+        "Ancient site name is not adopted as present Vael-Solaar"
+      ],
+      "sha256": "390ea5954653d1eaa0dee3e59878bfb83219716acd435417bd0dc7e83036887d",
+      "kind": "world-only-derivative",
+      "destination": "sources/the-vael/eagles-nest/setting.md",
+      "sources": [
+        {
+          "sha256": "53855ab298dd1763798b3064a21def22bc5d7fa6e6d4d4b1b099f50fbc0f9c7b",
+          "byte_size": 37174,
+          "path": "C:\\Work\\DungeonDraft\\Maps\\eagles-nest-small-scale\\v1\\eagles-nest-small-scale.synopsis"
+        },
+        {
+          "sha256": "43b287f4ae870d01d230744d6f2f85ac3c2abb1799bdb0cf2c6bf0cf6016718b",
+          "byte_size": 17537,
+          "path": "C:\\Work\\DungeonDraft\\Maps\\eagles-nest-small-scale\\v1\\construction\\wireframe.md"
+        },
+        {
+          "sha256": "9e7c9c51043c681343615ac28e121814341fa18d1085a97bf91b64e0e616aa89",
+          "byte_size": 93601,
+          "path": "C:\\temp-new-content\\Severed_Valleys_World_Plan_Draft.md"
+        }
+      ],
+      "byte_size": 7538,
+      "excluded_content": [
+        "Named NPC assignments and dossiers",
+        "Adventure secrets, actor hooks and specific criminal jobs",
+        "Single bridge as sole access and directgorge identity",
+        "Human-replacement/frontier framing"
+      ],
+      "treatment": "World-only synthesized setting retaining six districts, source relative elevations and31POIs; latest mountainside/ravine and cultural directions override old framing."
+    },
+    {
+      "known_limits": [
+        "VOzonecodes retained in originalnamespace",
+        "TalonCloudhook S005/T02 is distinct from TalonOutpost S001"
+      ],
+      "sha256": "a32c1059d5efd756f0d7fff97e14ba0cf3aaecac24fac784ef89f714ca7eaaee",
+      "kind": "world-only-derivative",
+      "destination": "sources/the-vael/talon-outpost/setting.md",
+      "sources": [
+        {
+          "sha256": "960afe106762970a0d66ad65e4480a5db10ce70a2af963f0ed89d05ac7367d51",
+          "byte_size": 4624,
+          "path": "C:\\Work\\DungeonDraft\\Maps\\Vael Outpost\\story-setting\\setting.md"
+        },
+        {
+          "sha256": "b06048fc28d87a9760341181ed7fbeb9e52249fff80a22c387a02a529604c37a",
+          "byte_size": 8742,
+          "path": "C:\\Work\\DungeonDraft\\Maps\\Vael Outpost\\Vael-Outpost.synopsis"
+        },
+        {
+          "sha256": "9e7c9c51043c681343615ac28e121814341fa18d1085a97bf91b64e0e616aa89",
+          "byte_size": 93601,
+          "path": "C:\\temp-new-content\\Severed_Valleys_World_Plan_Draft.md"
+        }
+      ],
+      "byte_size": 2587,
+      "excluded_content": [
+        "Vey heist/security referral and infiltration choices",
+        "Captive-rescue and mayor-reveal plot",
+        "Named NPC/statblock assignments",
+        "Old painting-specific pixel boxes",
+        "Frontier framing"
+      ],
+      "treatment": "World-only derivative retaining fourcompoundzones, services, smallhubfunction and connectionIDs under currentTalonOutpostname."
+    },
+    {
+      "known_limits": [
+        "Starshard/stariron/StarDoor accounts remain legacy proposals/rumor, not resolvedhistory",
+        "Worldfaction proposals do not override canonicalread-onlyrecords",
+        "Fixeddepths/distances and exactsiteidentity remain unresolved"
+      ],
+      "sha256": "33adf32db33cd227b27262c2aba4c5b213247aa4dff518294ed38445d942d74d",
+      "kind": "world-only-derivative",
+      "destination": "sources/shared/world-background.md",
+      "sources": [
+        {
+          "sha256": "e594783287875224d7ac90c2a254fe4cc165e087f28398b4fa65cbf01cdad808",
+          "byte_size": 4991,
+          "path": "C:\\Work\\DungeonDraft\\Maps\\Lore\\01_REGIONAL_SETTING_BIBLE.md"
+        },
+        {
+          "sha256": "7b6ef4140cf69a16ad0cbffc0febeccb16b47b9602ab3c57b6ab2cfa8df9ddda",
+          "byte_size": 3753,
+          "path": "C:\\Work\\DungeonDraft\\Maps\\Lore\\02_WORLD_FACTIONS.md"
+        },
+        {
+          "sha256": "b2253b6f925ac937d362c8e3b194141566548b0e16804cb752e273c8f89a7976",
+          "byte_size": 8588,
+          "path": "C:\\Work\\DungeonDraft\\Maps\\Lore\\Alpine_Lore.md"
+        },
+        {
+          "sha256": "9e7c9c51043c681343615ac28e121814341fa18d1085a97bf91b64e0e616aa89",
+          "byte_size": 93601,
+          "path": "C:\\temp-new-content\\Severed_Valleys_World_Plan_Draft.md"
+        }
+      ],
+      "byte_size": 5965,
+      "excluded_content": [
+        "Private citadel/practitioner narrative",
+        "Elemental, monster and puzzle incidents",
+        "Adventure-specific Factors/Syndicate operations and actors",
+        "Human replacement and obsoleteStarGouge naming ascurrentworldfact",
+        "Acting predator depiction asresolvedevent"
+      ],
+      "treatment": "World-only thematic derivative preserving cosmologyaccounts, Agromancy/Shroudcontext, broadfaction proposals andalpine vocabulary with explicit statuslimits."
+    }
+  ],
+  "originals_modified": false,
+  "schema_version": 1,
+  "catalog_accessed": false,
+  "workspace_root": ".",
+  "vertex_requests": 0,
+  "created_at_utc": "2026-12-01T04:51:37.5598066Z",
+  "register_integrity": {
+    "small_places": 140,
+    "airship_routes": 18,
+    "talon_zones": 4,
+    "eagles_nest_pois": 31,
+    "airship_terminals": 16,
+    "hubs": 7
+  }
+}

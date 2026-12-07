@@ -1,0 +1,93 @@
+schema_version: 2
+id: location.severed-valleys.eagles-nest
+record_type: location
+title: "Eagle's Nest"
+aliases:
+- "The Eagle's Nest"
+- "City of Eagle's Nest"
+status: canon
+visibility: gm-only
+summary: "A high-fantasy trading hub rebuilt on ancient elven terraces along a continuous Alpine mountainside, with multiple approaches and a major north-south through-road. It overlooks a ravine leading to Needlewash Gorge, governs nearby frontier outposts including Talon Outpost, and features Eagle's Nest Inn."
+collection_ids:
+- severed-valleys
+location_ids:
+- location.severed-valleys.the-vael
+- location.severed-valleys.alpine
+area_ids: []
+keywords:
+- "Eagle's Nest"
+- "Alpine"
+- "Needlewash Gorge"
+- "Talon Outpost"
+tags:
+- settlement
+- alpine
+canon_dependencies: []
+related_ids:
+- location.severed-valleys.talon-outpost
+- location.severed-valleys.needlewash-gorge
+- location.severed-valleys.veys-dungeon
+- faction.severed-valleys.veys-dungeon-syndicate
+- npc.severed-valleys.scholar-lyra-vance
+- npc.severed-valleys.corbin-the-rat
+- map.severed-valleys.1g-v1
+source_manuscripts: []
+asset_ids: []
+conflict_ids: []
+source_references: []
+claims: []
+provenance:
+  source_type: operator-supplied
+  source_paths: []
+  ingestion_batch_ids:
+  - ingest-20261102-veys-fortress-and-idea-group
+  creator: ''
+  source: Operator lore rulings on Alpine sector geography, Eagle's Nest, and Talon Outpost
+  created_or_acquired: '2026-11-10'
+  ownership_or_license: operator-supplied
+  source_asset_id: null
+  transformations:
+  - Created canonical location record for Eagle's Nest per operator ruling.
+  - Map-Atlas projection omits unrelated adventure secrets and records the owner-confirmed Alpine regional parent; the existing H1 identity and accepted map position are preserved.
+  notes: ''
+publication:
+  intended_game: None
+  foundry_targets: []
+notes: "Geographic projection for Map-Atlas; the source Catalog remains authoritative and unchanged. Eagle's Nest sits on a continuous mountainside overlooking a ravine that eventually leads to Needlewash Gorge. Its rebuilt terraces carry an alpine elven civic identity shared with dwarven, goliath and diverse non-human communities alongside occasional human residents and travelers. Its central inn is Eagle's Nest Inn, distinct from The Wayfarer's Rest at Talon Outpost south along the road. Adventure secrets are intentionally excluded."
+geography:
+  location_kind: settlement
+  parent_location_id: location.severed-valleys.alpine
+  child_location_ids:
+  - location.severed-valleys.talon-outpost
+  contained_location_ids: []
+  connected_location_ids:
+  - location.severed-valleys.needlewash-gorge
+  - location.severed-valleys.talon-outpost
+  biomes:
+  - name: high alpine crags
+    role: primary
+    notes: Continuous mountainside in the massive Alpine mountain range overlooking a ravine leading toward Needlewash Gorge.
+  access_notes: "Multiple approaches and a major north-south through-road connect Eagle's Nest south to Talon Outpost (north of the T-junction), across Needlewash Gorge, and onward to Vey's Fortress."
+  spatial_notes: "Far removed from Blackwood Basin and the Drowned March across hundreds of miles of the realm."
+population:
+  resident_ids:
+  - npc.severed-valleys.scholar-lyra-vance
+  creature_ids: []
+  faction_ids:
+  - faction.severed-valleys.veys-dungeon-syndicate
+story_links:
+  story_ids: []
+  adventure_ids: []
+  encounter_ids: []
+  event_ids: []
+  concept_ids:
+  - concept.severed-valleys.shroud
+maps:
+  primary_map_asset_id: null
+  other_map_asset_ids: []
+  map_revision_notes: ''
+current_condition:
+  summary: "Active trading hub and seat of local regional government on a continuous Alpine mountainside. Its government governs surrounding Alpine high passes and border approaches, facilitating trade, regional defense and public safety; it does not control distant independent valleys."
+  effective_from_event_id: null
+  source_references: []
+  notes: ''

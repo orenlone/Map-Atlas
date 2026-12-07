@@ -1,0 +1,68 @@
+[
+  {
+    "key": "avarra",
+    "source": "avarra-4k-v1-clean.png",
+    "input": "avarra-closer-v1-input.jpg",
+    "source_size": [
+      5056,
+      3392
+    ],
+    "crop_box": [
+      774,
+      348,
+      4787,
+      3040
+    ],
+    "preview_crop": [
+      245,
+      110,
+      1270,
+      851.567216981132
+    ],
+    "authority_status": "Historical image-coordinate reference only; not current geographic coordinates."
+  },
+  {
+    "key": "serevain",
+    "source": "serevain-4k-v1.png",
+    "input": "serevain-closer-v1-input.jpg",
+    "source_size": [
+      5056,
+      3392
+    ],
+    "crop_box": [
+      885,
+      379,
+      4867,
+      3050
+    ],
+    "preview_crop": [
+      280,
+      120,
+      1260,
+      844.9242334905659
+    ],
+    "authority_status": "Historical image-coordinate reference only; not current geographic coordinates."
+  },
+  {
+    "key": "nacre",
+    "source": "nacre-crown-4k-v1.png",
+    "input": "nacre-closer-v1-input.jpg",
+    "source_size": [
+      5056,
+      3392
+    ],
+    "crop_box": [
+      948,
+      348,
+      4945,
+      3030
+    ],
+    "preview_crop": [
+      300,
+      110,
+      1265,
+      848.403891509434
+    ],
+    "authority_status": "Historical image-coordinate reference only; not current geographic coordinates."
+  }
+]

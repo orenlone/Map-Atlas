@@ -1,0 +1,23 @@
+{
+  "reference_image": "C:\\temp-new-content\\continent-maps\\Chosen\\serevain-full-resolution-v1-clean.png",
+  "reference_sha256": "aa1b9d406d178df86561ba4d6c7353b02f447e5d47c9f19c0e3ad006cfc5bbb3",
+  "rating_method": "Assistant-assigned ordinal visual ratings on the same 0–4 descriptive scales used for C00A/C00B; these are not instrument measurements or equal-interval quantities.",
+  "viewing_basis": "Full-frame visual comparison using the existing target preview (1600 × 1073) and the 1264 × 848 trial images; no geometric alignment or pixel-wise comparison.",
+  "linework_0_4": 2,
+  "modeled_shading_0_4": 3,
+  "photo_texture_0_4": 1,
+  "fixed_target_description": "Illustrated ink-and-paint terrain with selective dark contours, sculpted shaded ridges and cliffs, textured individual tree crowns, varied warm pink/cream/ochre rock against cool purple shadows, and a blue ocean.",
+  "qualitative_checks": [
+    "Selective drawn contours rather than dominant fine hatching",
+    "Sculpted painted rock relief rather than a satellite image or exposed schematic guide",
+    "Recognizable individual painted tree crowns",
+    "Warm/cool hue variation and integrated painted ocean"
+  ],
+  "decision_framework": [
+    "Compare each observed style dimension with the two baseline controls; call outside-range results provisional outliers, not established word effects.",
+    "Independently compare each sample with this target profile and qualitative description. The three ordinal scores alone do not uniquely identify the desired style; do not create a false-precision composite score.",
+    "Use preregistered repeats to test shortlisted hypotheses. A geometry-failing style outlier may still warrant a diagnostic repeat, but cannot be adopted for production.",
+    "Production candidates require both a suitable repeated style and acceptable geography/site scale, followed by the reserved cross-map validation."
+  ],
+  "scope": "Style reference only. Does not authorize layout changes or use the target painting as geographic authority."
+}

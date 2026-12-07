@@ -1,0 +1,3215 @@
+{
+  "canvas": [
+    100,
+    80
+  ],
+  "coastline": [
+    [
+      24,
+      6
+    ],
+    [
+      33,
+      4
+    ],
+    [
+      40,
+      12
+    ],
+    [
+      52,
+      9
+    ],
+    [
+      62,
+      14
+    ],
+    [
+      73,
+      12
+    ],
+    [
+      82,
+      19
+    ],
+    [
+      91,
+      23
+    ],
+    [
+      95,
+      34
+    ],
+    [
+      91,
+      45
+    ],
+    [
+      97,
+      54
+    ],
+    [
+      88,
+      62
+    ],
+    [
+      82,
+      71
+    ],
+    [
+      68,
+      75
+    ],
+    [
+      58,
+      72
+    ],
+    [
+      49,
+      78
+    ],
+    [
+      38,
+      75
+    ],
+    [
+      32,
+      69
+    ],
+    [
+      22,
+      70
+    ],
+    [
+      13,
+      62
+    ],
+    [
+      7,
+      53
+    ],
+    [
+      11,
+      43
+    ],
+    [
+      5,
+      35
+    ],
+    [
+      8,
+      25
+    ],
+    [
+      12,
+      20
+    ],
+    [
+      20,
+      15
+    ],
+    [
+      24,
+      6
+    ]
+  ],
+  "regions": [
+    {
+      "name": "Alpine",
+      "color": "#e1e5e6",
+      "points": [
+        [
+          32,
+          23
+        ],
+        [
+          44,
+          22
+        ],
+        [
+          55,
+          24
+        ],
+        [
+          67,
+          23
+        ],
+        [
+          78,
+          28
+        ],
+        [
+          82,
+          23
+        ],
+        [
+          73,
+          16
+        ],
+        [
+          62,
+          17
+        ],
+        [
+          53,
+          13
+        ],
+        [
+          41,
+          15
+        ],
+        [
+          33,
+          7
+        ],
+        [
+          25,
+          8
+        ],
+        [
+          19,
+          18
+        ],
+        [
+          23,
+          27
+        ]
+      ],
+      "description": "Northern mountainous country of The Vael: high crags, slate routes, mountain settlements, gorge country, the Reliquary grouping and Ghost Woods. Sites within this large region are not assumed to be immediate neighbors.",
+      "aliases": [
+        "Northern alpine belt",
+        "Northern Alpine Heights"
+      ],
+      "canonical_record": {
+        "schema_version": 2,
+        "id": "location.severed-valleys.alpine",
+        "record_type": "location",
+        "title": "Alpine",
+        "aliases": [
+          "Northern alpine belt",
+          "Northern Alpine Heights"
+        ],
+        "status": "canon",
+        "visibility": "gm-only",
+        "summary": "The northern mountainous region of The Vael, including its mountain-route/Reliquary country, Ghost Woods and established Alpine settlements and gorge country.",
+        "collection_ids": [
+          "severed-valleys"
+        ],
+        "location_ids": [
+          "location.severed-valleys.the-vael"
+        ],
+        "area_ids": [],
+        "keywords": [
+          "Alpine",
+          "North Vael",
+          "mountains",
+          "Reliquary Road",
+          "Ghost Woods"
+        ],
+        "tags": [
+          "region",
+          "alpine"
+        ],
+        "canon_dependencies": [
+          "location.severed-valleys.the-vael"
+        ],
+        "related_ids": [],
+        "source_manuscripts": [],
+        "asset_ids": [],
+        "conflict_ids": [],
+        "source_references": [
+          {
+            "source_path": "sources/the-vael/regional-geography.md",
+            "ingestion_batch_id": null,
+            "locator": "Named regions within The Vael and Alpine geographic content",
+            "evidence_kind": "operator-ruling",
+            "notes": "Owner-confirmed regional context on 4 December 2026, completed locally in Map-Atlas from copied geographic data. This record is not claimed to have been copied from a missing Catalog file."
+          }
+        ],
+        "claims": [],
+        "provenance": {
+          "source_type": "operator-confirmed-geography",
+          "source_paths": [
+            "sources/the-vael/regional-geography.md"
+          ],
+          "ingestion_batch_ids": [],
+          "creator": "Developer AI following owner clarification",
+          "source": "Owner's explicit regional placement and the copied geographic descriptions",
+          "created_or_acquired": "2026-12-04",
+          "ownership_or_license": "operator-supplied",
+          "source_asset_id": null,
+          "transformations": [
+            "Completed the existing Alpine regional entry with named geographic data; retained its accepted outline and position."
+          ],
+          "notes": "Local Atlas completion under the shared location schema; no external Catalog record was created or modified."
+        },
+        "publication": {
+          "intended_game": "None",
+          "foundry_targets": []
+        },
+        "notes": "A geographic region, not a map style or a diagram division. Regional membership does not make distant sites immediate neighbors.",
+        "geography": {
+          "location_kind": "region",
+          "parent_location_id": "location.severed-valleys.the-vael",
+          "child_location_ids": [
+            "location.severed-valleys.reliquary-road",
+            "location.severed-valleys.eagles-nest",
+            "location.severed-valleys.needlewash-gorge"
+          ],
+          "contained_location_ids": [
+            "location.severed-valleys.reliquary-road",
+            "location.severed-valleys.ghost-woods",
+            "location.severed-valleys.eagles-nest",
+            "location.severed-valleys.talon-outpost",
+            "location.severed-valleys.needlewash-gorge"
+          ],
+          "connected_location_ids": [],
+          "biomes": [
+            {
+              "name": "slate mountain",
+              "role": "primary",
+              "notes": "Steep cliffs, high plateaus and mountain-route ground; actual boundaries remain those already supplied."
+            },
+            {
+              "name": "high alpine crags",
+              "role": "secondary",
+              "notes": "The exposed mountainside country around the Alpine settlements."
+            },
+            {
+              "name": "sub-alpine timberline shelf",
+              "role": "secondary",
+              "notes": "Local shelves such as Talon Outpost's road setting."
+            },
+            {
+              "name": "petrified white-pine grove",
+              "role": "secondary",
+              "notes": "The Ghost Woods environment; not a description of every Alpine or Blackwood tree."
+            }
+          ],
+          "access_notes": "Mountain roads, switchbacks and distinct gorge crossings serve the region. Eagle's Nest has multiple approaches and a north-south road to Talon Outpost. The Reliquary route and Ghost Woods retain their own approach relationships; membership in Alpine does not shorten distant travel.",
+          "spatial_notes": "Northern Vael's mountainous region, distinct from Blackwood Basin. The mountain-ascent/Reliquary grouping and Ghost Woods belong to this regional context. Graphic presentation is not a world layout, a new set of regions or proof of distances. Silver Stag and Needlewash remain separate chasms."
+        },
+        "population": {
+          "resident_ids": [],
+          "creature_ids": [],
+          "faction_ids": []
+        },
+        "story_links": {
+          "story_ids": [],
+          "adventure_ids": [],
+          "encounter_ids": [],
+          "event_ids": [],
+          "concept_ids": []
+        },
+        "maps": {
+          "primary_map_asset_id": null,
+          "other_map_asset_ids": [],
+          "map_revision_notes": "Retains the existing Northern alpine belt outline; no new surveyed geometry."
+        },
+        "current_condition": {
+          "summary": "Northern mountain country with inhabited approaches, high routes, distinct gorge crossings and the local Ghost Woods environment.",
+          "effective_from_event_id": null,
+          "source_references": [],
+          "notes": ""
+        }
+      }
+    },
+    {
+      "name": "Ironwood forest country",
+      "color": "#b1c8ae",
+      "points": [
+        [
+          21,
+          50
+        ],
+        [
+          28,
+          51
+        ],
+        [
+          34,
+          50
+        ],
+        [
+          39,
+          47
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          32,
+          38
+        ],
+        [
+          24,
+          39
+        ],
+        [
+          15,
+          38
+        ],
+        [
+          15,
+          44
+        ]
+      ],
+      "description": "Ironwood forest country; use its supplied boundaries and ordinary physical terrain."
+    },
+    {
+      "name": "Mistwater wet corridor",
+      "color": "#b7d4ca",
+      "points": [
+        [
+          38,
+          39
+        ],
+        [
+          48,
+          40
+        ],
+        [
+          60,
+          41
+        ],
+        [
+          61,
+          38
+        ],
+        [
+          53,
+          35
+        ],
+        [
+          40,
+          34
+        ],
+        [
+          28,
+          35
+        ],
+        [
+          28,
+          38
+        ]
+      ],
+      "description": "Mistwater wet corridor; use its supplied boundaries and ordinary physical terrain."
+    },
+    {
+      "name": "Central living plains",
+      "color": "#e1d9b3",
+      "points": [
+        [
+          38,
+          65
+        ],
+        [
+          49,
+          70
+        ],
+        [
+          57,
+          63
+        ],
+        [
+          58,
+          51
+        ],
+        [
+          54,
+          39
+        ],
+        [
+          37,
+          42
+        ],
+        [
+          34,
+          55
+        ]
+      ],
+      "description": "Central living plains; use its supplied boundaries and ordinary physical terrain."
+    },
+    {
+      "name": "Eastern coastal forest",
+      "color": "#bdd3b7",
+      "points": [
+        [
+          77,
+          45
+        ],
+        [
+          88,
+          43
+        ],
+        [
+          92,
+          34
+        ],
+        [
+          89,
+          25
+        ],
+        [
+          74,
+          25
+        ],
+        [
+          69,
+          40
+        ]
+      ],
+      "description": "Eastern coastal forest; use its supplied boundaries and ordinary physical terrain."
+    },
+    {
+      "name": "Western basin woodland",
+      "color": "#c2d0b5",
+      "points": [
+        [
+          23,
+          63
+        ],
+        [
+          34,
+          61
+        ],
+        [
+          36,
+          56
+        ],
+        [
+          32,
+          50
+        ],
+        [
+          24,
+          50
+        ],
+        [
+          16,
+          48
+        ],
+        [
+          15,
+          58
+        ]
+      ],
+      "description": "Western basin woodland; use its supplied boundaries and ordinary physical terrain."
+    },
+    {
+      "name": "Drowned March",
+      "color": "#9fc6bd",
+      "points": [
+        [
+          33,
+          66
+        ],
+        [
+          36,
+          63
+        ],
+        [
+          34,
+          59
+        ],
+        [
+          29,
+          59
+        ],
+        [
+          28,
+          64
+        ]
+      ],
+      "description": "Drowned March; use its supplied boundaries and ordinary physical terrain.",
+      "canonical_record": {
+        "schema_version": 2,
+        "id": "location.severed-valleys.drowned-march",
+        "record_type": "location",
+        "title": "The Drowned March",
+        "aliases": [
+          "Drowned March"
+        ],
+        "status": "canon",
+        "visibility": "gm-only",
+        "summary": "A broad, distant basin-side wetland corridor on The Vael traversed by sinking raised causeways and marsh communities, completely distinct from The Drowned Coast and The Ashen Wastes and far removed from the Harrowed Verge and Alpine sector.",
+        "collection_ids": [
+          "severed-valleys"
+        ],
+        "location_ids": [
+          "location.severed-valleys.severed-valleys",
+          "location.severed-valleys.the-vael"
+        ],
+        "area_ids": [],
+        "keywords": [
+          "The Drowned March",
+          "Drowned March",
+          "wetland corridor",
+          "raised causeway",
+          "marsh"
+        ],
+        "tags": [
+          "region",
+          "wetland",
+          "the-vael"
+        ],
+        "canon_dependencies": [],
+        "related_ids": [
+          "location.severed-valleys.the-vael",
+          "location.severed-valleys.blackwood-basin"
+        ],
+        "source_manuscripts": [],
+        "asset_ids": [],
+        "conflict_ids": [],
+        "source_references": [],
+        "claims": [],
+        "provenance": {
+          "source_type": "operator-supplied",
+          "source_paths": [],
+          "ingestion_batch_ids": [],
+          "creator": "",
+          "source": "Operator reconciliation ruling confirming The Drowned March as a distinct basin-side wetland region",
+          "created_or_acquired": "2026-12-02",
+          "ownership_or_license": "operator-supplied",
+          "source_asset_id": null,
+          "transformations": [
+            "Created canonical location record for The Drowned March per operator ruling."
+          ],
+          "notes": ""
+        },
+        "publication": {
+          "intended_game": "None",
+          "foundry_targets": []
+        },
+        "notes": "The Drowned March is a distinct basin-side wetland corridor on The Vael. It is NOT the same place as The Drowned Coast (location.severed-valleys.drowned-coast) or The Ashen Wastes (location.severed-valleys.ashen-wastes), and it is far removed from the Harrowed Verge, Vael-Solaar, Eagle's Nest, and Vey's Fortress.",
+        "geography": {
+          "location_kind": "region",
+          "parent_location_id": "location.severed-valleys.severed-valleys",
+          "child_location_ids": [],
+          "contained_location_ids": [],
+          "connected_location_ids": [],
+          "biomes": [
+            {
+              "name": "basin-side wetland corridor",
+              "role": "primary",
+              "notes": "Expansive marshland crossed by raised timber-and-stone causeways."
+            }
+          ],
+          "access_notes": "Reached via raised causeways across the basin-side marshlands and seasonal airship transfers at Reedhook.",
+          "spatial_notes": "Distant basin-side wetland corridor on The Vael; far removed from the Harrowed Verge, Eagle's Nest, and Vey's Fortress, and completely distinct from The Drowned Coast and The Ashen Wastes."
+        },
+        "population": {
+          "resident_ids": [],
+          "creature_ids": [],
+          "faction_ids": []
+        },
+        "story_links": {
+          "story_ids": [],
+          "adventure_ids": [],
+          "encounter_ids": [],
+          "event_ids": [],
+          "concept_ids": []
+        },
+        "maps": {
+          "primary_map_asset_id": null,
+          "other_map_asset_ids": [],
+          "map_revision_notes": ""
+        },
+        "current_condition": {
+          "summary": "Raised causeways are sinking while older route stones emerge in the marsh water, creating competing claims between causeway keepers and living marsh communities.",
+          "effective_from_event_id": null,
+          "source_references": [],
+          "notes": ""
+        }
+      },
+      "canonical_record_provenance": {
+        "source_commit": "5d7bad6d1818d074fa713d961b1837baad0679ad",
+        "original_record_path": "catalog/locations/drowned-march.yaml",
+        "original_sha256": "b4d00a6d93470d80b2932a47c9d0c718652a9ecefbc75e05609b2ae448fe879f",
+        "copied_data_sha256": "b4d00a6d93470d80b2932a47c9d0c718652a9ecefbc75e05609b2ae448fe879f",
+        "access_policy": "Copied data, not an external Catalog reference."
+      }
+    },
+    {
+      "name": "Western wet woods",
+      "color": "#a9cbc0",
+      "points": [
+        [
+          50,
+          48
+        ],
+        [
+          62,
+          48
+        ],
+        [
+          65,
+          43
+        ],
+        [
+          62,
+          39
+        ],
+        [
+          45,
+          40
+        ],
+        [
+          43,
+          45
+        ]
+      ],
+      "description": "Western wet woods; use its supplied boundaries and ordinary physical terrain."
+    },
+    {
+      "name": "Eastern elven valley",
+      "color": "#c3d8bc",
+      "points": [
+        [
+          76,
+          54
+        ],
+        [
+          82,
+          49
+        ],
+        [
+          79,
+          40
+        ],
+        [
+          66,
+          40
+        ],
+        [
+          68,
+          51
+        ]
+      ],
+      "description": "Eastern elven valley; use its supplied boundaries and ordinary physical terrain."
+    },
+    {
+      "name": "Harrowed scar",
+      "color": "#b9a4bf",
+      "points": [
+        [
+          66.6,
+          48
+        ],
+        [
+          68,
+          47
+        ],
+        [
+          66.6,
+          42.2
+        ],
+        [
+          65.15,
+          41.9
+        ],
+        [
+          65.2,
+          44
+        ]
+      ],
+      "description": "Localized eastern necrotic disturbance in this small supplied patch only: pallid ground, sickened scrub and damaged roots. Do not spread it to the rest of The Vael."
+    }
+  ],
+  "ridges": [
+    [
+      [
+        19,
+        20
+      ],
+      [
+        27,
+        14
+      ],
+      [
+        38,
+        17
+      ],
+      [
+        48,
+        16
+      ],
+      [
+        59,
+        18
+      ],
+      [
+        70,
+        19
+      ],
+      [
+        80,
+        24
+      ]
+    ],
+    [
+      [
+        25,
+        10
+      ],
+      [
+        29,
+        16
+      ],
+      [
+        36,
+        20
+      ]
+    ],
+    [
+      [
+        52,
+        20
+      ],
+      [
+        58,
+        23
+      ],
+      [
+        62,
+        30
+      ],
+      [
+        62,
+        38
+      ],
+      [
+        64,
+        46
+      ],
+      [
+        60,
+        54
+      ]
+    ],
+    [
+      [
+        19,
+        25
+      ],
+      [
+        16,
+        31
+      ],
+      [
+        14,
+        39
+      ]
+    ]
+  ],
+  "rivers": [
+    {
+      "name": "Western headwater",
+      "points": [
+        [
+          20,
+          24
+        ],
+        [
+          18,
+          32
+        ],
+        [
+          18,
+          40
+        ],
+        [
+          19,
+          47
+        ],
+        [
+          24,
+          51
+        ],
+        [
+          28,
+          53
+        ]
+      ]
+    },
+    {
+      "name": "Eastern forest tributary",
+      "points": [
+        [
+          34,
+          25
+        ],
+        [
+          35,
+          33
+        ],
+        [
+          34,
+          40
+        ],
+        [
+          34,
+          44
+        ],
+        [
+          34,
+          47
+        ],
+        [
+          33,
+          49
+        ],
+        [
+          28,
+          53
+        ]
+      ]
+    },
+    {
+      "name": "Oakhaven downstream river",
+      "points": [
+        [
+          28,
+          53
+        ],
+        [
+          29,
+          56
+        ],
+        [
+          31,
+          59
+        ],
+        [
+          32,
+          62
+        ],
+        [
+          28,
+          65
+        ],
+        [
+          21,
+          66
+        ],
+        [
+          16.04977,
+          64.644009
+        ],
+        [
+          16.016552,
+          64.681379
+        ]
+      ]
+    },
+    {
+      "name": "Central river",
+      "points": [
+        [
+          58,
+          28
+        ],
+        [
+          54,
+          37
+        ],
+        [
+          46,
+          45
+        ],
+        [
+          47,
+          57
+        ],
+        [
+          51,
+          66
+        ],
+        [
+          58,
+          72
+        ]
+      ]
+    },
+    {
+      "name": "Eastern drainage",
+      "points": [
+        [
+          65,
+          27
+        ],
+        [
+          66,
+          34
+        ],
+        [
+          66,
+          40
+        ],
+        [
+          70,
+          46
+        ],
+        [
+          68,
+          55
+        ],
+        [
+          70,
+          66
+        ],
+        [
+          68,
+          75
+        ]
+      ]
+    },
+    {
+      "name": "Coastal stream",
+      "points": [
+        [
+          78,
+          29
+        ],
+        [
+          84,
+          31
+        ],
+        [
+          95,
+          34
+        ]
+      ]
+    }
+  ],
+  "roads": [
+    {
+      "name": "Basin and Reliquary road",
+      "points": [
+        [
+          27,
+          52
+        ],
+        [
+          27,
+          48
+        ],
+        [
+          27,
+          43
+        ],
+        [
+          27,
+          39
+        ],
+        [
+          27,
+          37
+        ],
+        [
+          27,
+          34
+        ],
+        [
+          27,
+          30
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          29,
+          24
+        ]
+      ]
+    },
+    {
+      "name": "West-to-east regional road",
+      "points": [
+        [
+          27,
+          37
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          46,
+          36
+        ],
+        [
+          55,
+          37
+        ],
+        [
+          63.01,
+          37.9
+        ],
+        [
+          76,
+          35
+        ],
+        [
+          87,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "Thorne spur",
+      "points": [
+        [
+          27,
+          46
+        ],
+        [
+          23,
+          46
+        ]
+      ]
+    },
+    {
+      "name": "Eastern forest access",
+      "points": [
+        [
+          27,
+          48
+        ],
+        [
+          31,
+          47
+        ],
+        [
+          34,
+          47
+        ],
+        [
+          33,
+          43
+        ]
+      ]
+    },
+    {
+      "name": "Eastern north-south road",
+      "points": [
+        [
+          62.17,
+          34.54
+        ],
+        [
+          62.73,
+          36.36
+        ],
+        [
+          63.01,
+          37.9
+        ]
+      ]
+    },
+    {
+      "name": "Cargo approach",
+      "points": [
+        [
+          61.4,
+          37.9
+        ],
+        [
+          61.33,
+          38.39
+        ],
+        [
+          61.68,
+          38.88
+        ]
+      ]
+    },
+    {
+      "name": "Public approach",
+      "points": [
+        [
+          62.1,
+          37.9
+        ],
+        [
+          62.1,
+          38.53
+        ],
+        [
+          62.1,
+          38.88
+        ]
+      ]
+    },
+    {
+      "name": "East cave track",
+      "points": [
+        [
+          62.66,
+          37.9
+        ],
+        [
+          62.94,
+          38.6
+        ],
+        [
+          63.15,
+          39.37
+        ]
+      ]
+    },
+    {
+      "name": "Eastern shelf descent",
+      "points": [
+        [
+          63.15,
+          39.37
+        ],
+        [
+          63.5,
+          39.72
+        ],
+        [
+          64.2,
+          40.07
+        ],
+        [
+          64.97,
+          40.35
+        ],
+        [
+          65.18,
+          40.7
+        ],
+        [
+          65.18,
+          41.26
+        ]
+      ]
+    }
+  ],
+  "sites": [
+    [
+      "W1",
+      "Oakhaven",
+      27,
+      52
+    ],
+    [
+      "W2",
+      "Thorne's Folly",
+      23,
+      46
+    ],
+    [
+      "W3",
+      "Old Ada-Rell Estate",
+      33,
+      43
+    ],
+    [
+      "W4",
+      "Spore-scarred Logging Camp",
+      34,
+      47
+    ],
+    [
+      "W5",
+      "Timber flumes",
+      33,
+      49
+    ],
+    [
+      "W6",
+      "Fallow farm",
+      23,
+      54
+    ],
+    [
+      "W7",
+      "Reed cattle grounds",
+      24,
+      57
+    ],
+    [
+      "W8",
+      "Miller's Watermill",
+      29,
+      56
+    ],
+    [
+      "W9",
+      "Mud-market tents",
+      30,
+      54
+    ],
+    [
+      "N1",
+      "Reliquary Grounds",
+      27,
+      27
+    ],
+    [
+      "N2",
+      "Dead Man's Curve",
+      27,
+      34
+    ],
+    [
+      "N3",
+      "West-road connection",
+      27,
+      37
+    ],
+    [
+      "N4",
+      "Ghost Woods",
+      23,
+      27
+    ],
+    [
+      "N5",
+      "Shrouded Road Mire",
+      27,
+      39
+    ],
+    [
+      "S1",
+      "Drowned March",
+      32,
+      62
+    ],
+    [
+      "E1",
+      "Eagle's Nest",
+      62.17,
+      34.54
+    ],
+    [
+      "E2",
+      "Talon Outpost",
+      62.73,
+      36.36
+    ],
+    [
+      "E3",
+      "T-junction",
+      63.01,
+      37.9
+    ],
+    [
+      "E5",
+      "Tiny meadow / east entrance",
+      65.18,
+      40.8
+    ],
+    [
+      "E6",
+      "Ilyrath",
+      83,
+      30
+    ]
+  ],
+  "eastern_district": {
+    "origin": [
+      60,
+      33
+    ],
+    "scale": 0.07,
+    "bounds": [
+      60,
+      33,
+      67,
+      43.5
+    ],
+    "regional_anchors": {
+      "Eagles Nest": [
+        31,
+        22
+      ],
+      "Talon": [
+        39,
+        48
+      ],
+      "T": [
+        43,
+        70
+      ],
+      "East cave": [
+        45,
+        91
+      ],
+      "Meadow": [
+        74,
+        110
+      ],
+      "East gate": [
+        74,
+        118
+      ],
+      "Western service terrace": [
+        26.5,
+        85
+      ],
+      "Eastern service terrace": [
+        33.5,
+        85
+      ]
+    }
+  },
+  "authority": "Current playable schematic geography; owner-confirmed relative regional relationships, reconciled 2026-12-03. Coordinates are planning units, not measured miles.",
+  "land_key": "the-vael",
+  "coordinate_units": "schematic",
+  "geographic_status": "current playable atlas geometry",
+  "map_specification": {
+    "schema_version": 1,
+    "map": {
+      "name": "The Vael",
+      "purpose": "regional",
+      "scale_tier": "landmass",
+      "frame": {
+        "width": 1200,
+        "height": 800,
+        "units": "schematic"
+      },
+      "extent": {
+        "mode": "full_landmass"
+      },
+      "background_profile_id": "water"
+    },
+    "geometry": {
+      "features": [
+        {
+          "id": "landmass",
+          "kind": "land",
+          "profile_id": "plain",
+          "description": "Current full continent outline; keep water beyond every coast.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                392,
+                128
+              ],
+              [
+                464,
+                112
+              ],
+              [
+                520,
+                176
+              ],
+              [
+                616,
+                152
+              ],
+              [
+                696,
+                192
+              ],
+              [
+                784,
+                176
+              ],
+              [
+                856,
+                232
+              ],
+              [
+                928,
+                264
+              ],
+              [
+                960,
+                352
+              ],
+              [
+                928,
+                440
+              ],
+              [
+                976,
+                512
+              ],
+              [
+                904,
+                576
+              ],
+              [
+                856,
+                648
+              ],
+              [
+                744,
+                680
+              ],
+              [
+                664,
+                656
+              ],
+              [
+                592,
+                704
+              ],
+              [
+                504,
+                680
+              ],
+              [
+                456,
+                632
+              ],
+              [
+                376,
+                640
+              ],
+              [
+                304,
+                576
+              ],
+              [
+                256,
+                504
+              ],
+              [
+                288,
+                424
+              ],
+              [
+                240,
+                360
+              ],
+              [
+                264,
+                280
+              ],
+              [
+                296,
+                240
+              ],
+              [
+                360,
+                200
+              ],
+              [
+                392,
+                128
+              ]
+            ]
+          }
+        },
+        {
+          "id": "region_0",
+          "kind": "terrain",
+          "profile_id": "snow",
+          "description": "Northern alpine belt; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                456,
+                264
+              ],
+              [
+                552,
+                256
+              ],
+              [
+                640,
+                272
+              ],
+              [
+                736,
+                264
+              ],
+              [
+                824,
+                304
+              ],
+              [
+                856,
+                264
+              ],
+              [
+                784,
+                208
+              ],
+              [
+                696,
+                216
+              ],
+              [
+                624,
+                184
+              ],
+              [
+                528,
+                200
+              ],
+              [
+                464,
+                136
+              ],
+              [
+                400,
+                144
+              ],
+              [
+                352,
+                224
+              ],
+              [
+                384,
+                296
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_1",
+          "kind": "biome",
+          "profile_id": "forest",
+          "description": "Ironwood forest country; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                368,
+                480
+              ],
+              [
+                424,
+                488
+              ],
+              [
+                472,
+                480
+              ],
+              [
+                512,
+                456
+              ],
+              [
+                520,
+                400
+              ],
+              [
+                456,
+                384
+              ],
+              [
+                392,
+                392
+              ],
+              [
+                320,
+                384
+              ],
+              [
+                320,
+                432
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_2",
+          "kind": "biome",
+          "profile_id": "wetland",
+          "description": "Mistwater wet corridor; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                504,
+                392
+              ],
+              [
+                584,
+                400
+              ],
+              [
+                680,
+                408
+              ],
+              [
+                688,
+                384
+              ],
+              [
+                624,
+                360
+              ],
+              [
+                520,
+                352
+              ],
+              [
+                424,
+                360
+              ],
+              [
+                424,
+                384
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_3",
+          "kind": "terrain",
+          "profile_id": "plain",
+          "description": "Central living plains; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                504,
+                600
+              ],
+              [
+                592,
+                640
+              ],
+              [
+                656,
+                584
+              ],
+              [
+                664,
+                488
+              ],
+              [
+                632,
+                392
+              ],
+              [
+                496,
+                416
+              ],
+              [
+                472,
+                520
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_4",
+          "kind": "biome",
+          "profile_id": "forest",
+          "description": "Eastern coastal forest; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                816,
+                440
+              ],
+              [
+                904,
+                424
+              ],
+              [
+                936,
+                352
+              ],
+              [
+                912,
+                280
+              ],
+              [
+                792,
+                280
+              ],
+              [
+                752,
+                400
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_5",
+          "kind": "biome",
+          "profile_id": "forest",
+          "description": "Western basin woodland; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                384,
+                584
+              ],
+              [
+                472,
+                568
+              ],
+              [
+                488,
+                528
+              ],
+              [
+                456,
+                480
+              ],
+              [
+                392,
+                480
+              ],
+              [
+                328,
+                464
+              ],
+              [
+                320,
+                544
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_6",
+          "kind": "biome",
+          "profile_id": "wetland",
+          "description": "Drowned March; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                464,
+                608
+              ],
+              [
+                488,
+                584
+              ],
+              [
+                472,
+                552
+              ],
+              [
+                432,
+                552
+              ],
+              [
+                424,
+                592
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_7",
+          "kind": "biome",
+          "profile_id": "wetland",
+          "description": "Western wet woods; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                600,
+                464
+              ],
+              [
+                696,
+                464
+              ],
+              [
+                720,
+                424
+              ],
+              [
+                696,
+                392
+              ],
+              [
+                560,
+                400
+              ],
+              [
+                544,
+                440
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_8",
+          "kind": "biome",
+          "profile_id": "forest",
+          "description": "Eastern elven valley; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                808,
+                512
+              ],
+              [
+                856,
+                472
+              ],
+              [
+                832,
+                400
+              ],
+              [
+                728,
+                400
+              ],
+              [
+                744,
+                488
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_9",
+          "kind": "terrain",
+          "profile_id": "plain",
+          "description": "Localized eastern necrotic disturbance in this small supplied patch only: pallid ground, sickened scrub and damaged roots. Do not spread it to the rest of The Vael. Retain its supplied land boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                732.8,
+                464
+              ],
+              [
+                744,
+                456
+              ],
+              [
+                732.8,
+                417.6
+              ],
+              [
+                721.2,
+                415.2
+              ],
+              [
+                721.6,
+                432
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "ridge_0",
+          "kind": "ridge",
+          "description": "ridge",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                352,
+                240
+              ],
+              [
+                416,
+                192
+              ],
+              [
+                504,
+                216
+              ],
+              [
+                584,
+                208
+              ],
+              [
+                672,
+                224
+              ],
+              [
+                760,
+                232
+              ],
+              [
+                840,
+                272
+              ]
+            ]
+          }
+        },
+        {
+          "id": "ridge_1",
+          "kind": "ridge",
+          "description": "ridge",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                400,
+                160
+              ],
+              [
+                432,
+                208
+              ],
+              [
+                488,
+                240
+              ]
+            ]
+          }
+        },
+        {
+          "id": "ridge_2",
+          "kind": "ridge",
+          "description": "ridge",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                616,
+                240
+              ],
+              [
+                664,
+                264
+              ],
+              [
+                696,
+                320
+              ],
+              [
+                696,
+                384
+              ],
+              [
+                712,
+                448
+              ],
+              [
+                680,
+                512
+              ]
+            ]
+          }
+        },
+        {
+          "id": "ridge_3",
+          "kind": "ridge",
+          "description": "ridge",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                352,
+                280
+              ],
+              [
+                328,
+                328
+              ],
+              [
+                312,
+                392
+              ]
+            ]
+          }
+        },
+        {
+          "id": "river_0",
+          "kind": "river",
+          "description": "Western headwater",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                360,
+                272
+              ],
+              [
+                344,
+                336
+              ],
+              [
+                344,
+                400
+              ],
+              [
+                352,
+                456
+              ],
+              [
+                392,
+                488
+              ],
+              [
+                424,
+                504
+              ]
+            ]
+          }
+        },
+        {
+          "id": "river_1",
+          "kind": "river",
+          "description": "Eastern forest tributary",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                472,
+                280
+              ],
+              [
+                480,
+                344
+              ],
+              [
+                472,
+                400
+              ],
+              [
+                472,
+                432
+              ],
+              [
+                472,
+                456
+              ],
+              [
+                464,
+                472
+              ],
+              [
+                424,
+                504
+              ]
+            ]
+          }
+        },
+        {
+          "id": "river_2",
+          "kind": "river",
+          "description": "Oakhaven downstream river",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                424,
+                504
+              ],
+              [
+                432,
+                528
+              ],
+              [
+                448,
+                552
+              ],
+              [
+                456,
+                576
+              ],
+              [
+                424,
+                600
+              ],
+              [
+                368,
+                608
+              ],
+              [
+                328.39816,
+                597.152072
+              ],
+              [
+                328.132416,
+                597.451032
+              ]
+            ]
+          }
+        },
+        {
+          "id": "river_3",
+          "kind": "river",
+          "description": "Central river",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                664,
+                304
+              ],
+              [
+                632,
+                376
+              ],
+              [
+                568,
+                440
+              ],
+              [
+                576,
+                536
+              ],
+              [
+                608,
+                608
+              ],
+              [
+                664,
+                656
+              ]
+            ]
+          }
+        },
+        {
+          "id": "river_4",
+          "kind": "river",
+          "description": "Eastern drainage",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                720,
+                296
+              ],
+              [
+                728,
+                352
+              ],
+              [
+                728,
+                400
+              ],
+              [
+                760,
+                448
+              ],
+              [
+                744,
+                520
+              ],
+              [
+                760,
+                608
+              ],
+              [
+                744,
+                680
+              ]
+            ]
+          }
+        },
+        {
+          "id": "river_5",
+          "kind": "river",
+          "description": "Coastal stream",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                824,
+                312
+              ],
+              [
+                872,
+                328
+              ],
+              [
+                960,
+                352
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_0",
+          "kind": "road",
+          "description": "Basin and Reliquary road",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                416,
+                496
+              ],
+              [
+                416,
+                464
+              ],
+              [
+                416,
+                424
+              ],
+              [
+                416,
+                392
+              ],
+              [
+                416,
+                376
+              ],
+              [
+                416,
+                352
+              ],
+              [
+                416,
+                320
+              ],
+              [
+                416,
+                296
+              ],
+              [
+                432,
+                272
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_1",
+          "kind": "road",
+          "description": "West-to-east regional road",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                416,
+                376
+              ],
+              [
+                496,
+                376
+              ],
+              [
+                568,
+                368
+              ],
+              [
+                640,
+                376
+              ],
+              [
+                704.08,
+                383.2
+              ],
+              [
+                808,
+                360
+              ],
+              [
+                896,
+                336
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_2",
+          "kind": "road",
+          "description": "Thorne spur",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                416,
+                448
+              ],
+              [
+                384,
+                448
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_3",
+          "kind": "road",
+          "description": "Eastern forest access",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                416,
+                464
+              ],
+              [
+                448,
+                456
+              ],
+              [
+                472,
+                456
+              ],
+              [
+                464,
+                424
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_4",
+          "kind": "road",
+          "description": "Eastern north-south road",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                697.36,
+                356.32
+              ],
+              [
+                701.84,
+                370.88
+              ],
+              [
+                704.08,
+                383.2
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_5",
+          "kind": "road",
+          "description": "Cargo approach",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                691.2,
+                383.2
+              ],
+              [
+                690.64,
+                387.12
+              ],
+              [
+                693.44,
+                391.04
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_6",
+          "kind": "road",
+          "description": "Public approach",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                696.8,
+                383.2
+              ],
+              [
+                696.8,
+                388.24
+              ],
+              [
+                696.8,
+                391.04
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_7",
+          "kind": "road",
+          "description": "East cave track",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                701.28,
+                383.2
+              ],
+              [
+                703.52,
+                388.8
+              ],
+              [
+                705.2,
+                394.96
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_8",
+          "kind": "road",
+          "description": "Eastern shelf descent",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                705.2,
+                394.96
+              ],
+              [
+                708,
+                397.76
+              ],
+              [
+                713.6,
+                400.56
+              ],
+              [
+                719.76,
+                402.8
+              ],
+              [
+                721.44,
+                405.6
+              ],
+              [
+                721.44,
+                410.08
+              ]
+            ]
+          }
+        },
+        {
+          "id": "register_h1",
+          "kind": "site",
+          "name": "Eagle's Nest",
+          "description": "The Vael; the existing six districts on elven terraces. Preserve the mapped town's scale. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "regional",
+          "geometry": {
+            "type": "point",
+            "position": [
+              697.36,
+              356.32
+            ]
+          }
+        },
+        {
+          "id": "register_h2",
+          "kind": "site",
+          "name": "Ilyrath",
+          "description": "The Vael; eight inhabited crown-houses, a shared hall, and a ground-level visitor hearth. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "regional",
+          "geometry": {
+            "type": "point",
+            "position": [
+              864,
+              320
+            ]
+          }
+        },
+        {
+          "id": "register_s001",
+          "kind": "site",
+          "name": "Talon Outpost",
+          "description": "The existing inn, guardhouse, forge, and stalls support Eagle's Nest's mountain road. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              701.84,
+              370.88
+            ]
+          }
+        },
+        {
+          "id": "register_s002",
+          "kind": "site",
+          "name": "Elven Highland Meadow",
+          "description": "Seasonal alpine elven gatherers tend flowering beds in the tiny lower-right clearing immediately above the Harrowed entrance. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              721.44,
+              406.4
+            ]
+          }
+        },
+        {
+          "id": "register_s003",
+          "kind": "site",
+          "name": "West Ravine Gate",
+          "description": "A gate chamber, counterweight room, and guard shrine form a small dungeon on an old elven service route. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              691.2,
+              383.2
+            ]
+          }
+        },
+        {
+          "id": "register_s004",
+          "kind": "site",
+          "name": "Sanctuary of the Broken Vigil",
+          "description": "A chapel, guest room, and mooring ledge support an independent fellowship of healers beside the Harrowed route. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              716.8,
+              412
+            ]
+          }
+        },
+        {
+          "id": "register_s005",
+          "kind": "site",
+          "name": "Talon Cloudhook",
+          "description": "One hoist frame and a keeper's hut receive freight too awkward for icy roads. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              700,
+              369.6
+            ]
+          }
+        },
+        {
+          "id": "register_s006",
+          "kind": "site",
+          "name": "The Empty Eagle Roost",
+          "description": "Two nest platforms above a shepherd's shelter once hosted trained mountain eagles. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              693.6,
+              356
+            ]
+          }
+        },
+        {
+          "id": "register_s007",
+          "kind": "site",
+          "name": "The Snowglass Chapel",
+          "description": "A single dragonborn household maintains a glazed wayside chapel inherited through a marriage into the mountain community. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              692,
+              351.2
+            ]
+          }
+        },
+        {
+          "id": "register_s008",
+          "kind": "site",
+          "name": "The Third Hearth",
+          "description": "Three stone fireplaces and a lean-to mark a goliath winter refuge shared by neighboring travelers. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              704,
+              352
+            ]
+          }
+        },
+        {
+          "id": "register_s009",
+          "kind": "site",
+          "name": "The Crooked Survey Cairn",
+          "description": "Dwarven terrace surveyors left a measured cairn beside an old road bend to keep drainage off the route. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              698.4,
+              364
+            ]
+          }
+        },
+        {
+          "id": "register_s010",
+          "kind": "site",
+          "name": "The Resting Span",
+          "description": "A short elven footbridge folds its light handrails into the stone at dusk, once allowing migrating animals to pass unhindered. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              707.2,
+              390.4
+            ]
+          }
+        },
+        {
+          "id": "register_s011",
+          "kind": "site",
+          "name": "The Moss Cup",
+          "description": "An apothecary's hut occupies a damp, sheltered cleft where rare cold moss grows. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              715.2,
+              404
+            ]
+          }
+        },
+        {
+          "id": "register_s012",
+          "kind": "site",
+          "name": "The Unfinished Feast",
+          "description": "One picnic terrace overlooking Elen-Solaar still sets an illusory table at the solstice. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              744,
+              416
+            ]
+          }
+        },
+        {
+          "id": "register_s013",
+          "kind": "site",
+          "name": "The Blue Root Stair",
+          "description": "A short stair and a root-covered chamber give access to an edge of Elen-Solaar. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              742.4,
+              420
+            ]
+          }
+        },
+        {
+          "id": "register_s014",
+          "kind": "site",
+          "name": "The Bell Without a Tower",
+          "description": "A fallen bronze bell stands beside a shepherd's stone enclosure, reused as a communal weather signal. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              696,
+              345.6
+            ]
+          }
+        },
+        {
+          "id": "register_s015",
+          "kind": "site",
+          "name": "The White Orchard Wall",
+          "description": "A short stretch of marble wall shelters six ancient fruit trees near the Harrowed approach. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              720,
+              411.2
+            ]
+          }
+        },
+        {
+          "id": "register_s016",
+          "kind": "site",
+          "name": "The Ash Lantern Shelter",
+          "description": "A single vaulted room outside the blighted ground offers dry beds to travelers of several neighboring communities. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              718.4,
+              414.4
+            ]
+          }
+        },
+        {
+          "id": "register_s017",
+          "kind": "site",
+          "name": "The Procession Step",
+          "description": "Three engraved steps mark a stopping place on the approach to Vael-Solaar. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              731.2,
+              403.2
+            ]
+          }
+        },
+        {
+          "id": "register_s018",
+          "kind": "site",
+          "name": "The Borrowed Shadow",
+          "description": "A ruined roofless watchroom stands where sunlight crosses two ward lines near Vael-Solaar. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              732.8,
+              404.8
+            ]
+          }
+        },
+        {
+          "id": "register_s019",
+          "kind": "site",
+          "name": "The Violet Ford",
+          "description": "Stepping stones cross a narrow stream below the Harrowed defenses. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              724,
+              425.6
+            ]
+          }
+        },
+        {
+          "id": "register_s020",
+          "kind": "site",
+          "name": "The Mender's Cart",
+          "description": "One covered wagon serves several mountain hamlets with repairs, letters, and household news. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              713.6,
+              372
+            ]
+          }
+        },
+        {
+          "id": "register_s021",
+          "kind": "site",
+          "name": "The Root Invitation",
+          "description": "A visitor hearth and two guest platforms stand at Ilyrath's woodland boundary. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              862.4,
+              321.6
+            ]
+          }
+        },
+        {
+          "id": "register_s022",
+          "kind": "site",
+          "name": "Lantern Chain",
+          "description": "Two sheltered platforms and a mooring cable occupy a reliable bend on the northern Shrouded Switchbacks. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              416,
+              307.2
+            ]
+          }
+        },
+        {
+          "id": "register_s023",
+          "kind": "site",
+          "name": "Iron Canopy Outpost",
+          "description": "Three platforms and their rope walks preserve an existing northern map location. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              403.2,
+              312
+            ]
+          }
+        },
+        {
+          "id": "register_s024",
+          "kind": "site",
+          "name": "Old Ada-Rell Estate",
+          "description": "One habitable lodge, a ruined hall, and an orchard remain at the existing basin site. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              464,
+              424
+            ]
+          }
+        },
+        {
+          "id": "register_s025",
+          "kind": "site",
+          "name": "Spore-scarred Logging Camp",
+          "description": "Two sheds, a cookfire, and a river flume occupy the existing camp. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              472,
+              456
+            ]
+          }
+        },
+        {
+          "id": "register_s026",
+          "kind": "site",
+          "name": "The Last Procession Seat",
+          "description": "A stone bench and a ruined lamp stand beside a crossing in the northern Ghost Woods. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              384,
+              296
+            ]
+          }
+        },
+        {
+          "id": "register_s027",
+          "kind": "site",
+          "name": "The Thaw Room",
+          "description": "A single stone room at the foot of an icy slope shelters caravans and animals during sudden storms. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              414.4,
+              280
+            ]
+          }
+        },
+        {
+          "id": "register_s028",
+          "kind": "site",
+          "name": "The Antler Loom",
+          "description": "A wood elven family keeps a weaving shelter beside a migratory crossing, making ceremonial cloth that records the herd's passage. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              372,
+              307.2
+            ]
+          }
+        },
+        {
+          "id": "register_s029",
+          "kind": "site",
+          "name": "The Silent Beehouse",
+          "description": "Six hollow log hives occupy an abandoned orchard clearing. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              400,
+              488
+            ]
+          }
+        },
+        {
+          "id": "register_s030",
+          "kind": "site",
+          "name": "The Two Ferries",
+          "description": "A rope ferry and a beached ferry face each other across a woodland stream. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              448,
+              456
+            ]
+          }
+        },
+        {
+          "id": "register_s031",
+          "kind": "site",
+          "name": "The Listening Mushroom",
+          "description": "A natural shelter under a huge harmless fungus serves as a firbolg storyteller's meeting place. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              840,
+              336
+            ]
+          }
+        },
+        {
+          "id": "register_s032",
+          "kind": "site",
+          "name": "The Winter Name Stone",
+          "description": "One standing stone above a goliath refuge lists people expected before the snows. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              432,
+              280
+            ]
+          }
+        },
+        {
+          "id": "register_s033",
+          "kind": "site",
+          "name": "Reedhook",
+          "description": "A raised platform, two huts, and a landing mast supply keepers of the distant Drowned March causeway. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              456,
+              576
+            ]
+          }
+        },
+        {
+          "id": "register_s034",
+          "kind": "site",
+          "name": "The Sunken Milestone",
+          "description": "A single old route marker protrudes from the March at low water. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              448,
+              584
+            ]
+          }
+        },
+        {
+          "id": "register_s035",
+          "kind": "site",
+          "name": "The Salted Guesthouse",
+          "description": "One shuttered inn on an old marsh road still has prepared beds but no resident host. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              424,
+              552
+            ]
+          }
+        },
+        {
+          "id": "register_s036",
+          "kind": "site",
+          "name": "The Orchard With No Door",
+          "description": "Nine cultivated trees surround a cottage whose doorway is hidden beneath growing bark. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              848,
+              337.6
+            ]
+          }
+        },
+        {
+          "id": "register_s037",
+          "kind": "site",
+          "name": "The Broken Lesson Ring",
+          "description": "Fallen stools circle a living teaching tree on Ilyrath's old road. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              856,
+              332.8
+            ]
+          }
+        },
+        {
+          "id": "register_s038",
+          "kind": "site",
+          "name": "The Moonlit Dye Pool",
+          "description": "A pool and two cloth racks provide a moon-elven workshop's seasonal dye site. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              872,
+              316
+            ]
+          }
+        },
+        {
+          "id": "register_s039",
+          "kind": "site",
+          "name": "The Fern Jury",
+          "description": "A roofed circle of seats is an old meeting ground between wood elves and firbolg gardeners. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              852,
+              312
+            ]
+          }
+        },
+        {
+          "id": "register_s040",
+          "kind": "site",
+          "name": "The Rain Collector",
+          "description": "A rock gnome weather keeper's hut stands under a canopy of glass cups beside a forest ridge. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              880,
+              310.4
+            ]
+          }
+        },
+        {
+          "id": "register_s078",
+          "kind": "site",
+          "name": "The Cloudbreak Tent",
+          "description": "One weatherproof tent stands at The Vael's eastern mainland departure point for the Nacre Crown, holding passengers until a pilot approves the crossing. Keep this mark tiny at continent scale.",
+          "physical_support": "Current schematic placement; show the described local terrain and approach, not an oversized city.",
+          "importance": "common",
+          "geometry": {
+            "type": "point",
+            "position": [
+              904,
+              380
+            ]
+          }
+        }
+      ],
+      "connections": [],
+      "constraints": [],
+      "crossings": [
+        {
+          "a": "river_1",
+          "b": "road_1",
+          "at": [
+            475.428571,
+            376
+          ],
+          "mode": "bridge"
+        },
+        {
+          "a": "river_1",
+          "b": "road_3",
+          "at": [
+            472,
+            456
+          ],
+          "mode": "bridge"
+        },
+        {
+          "a": "river_3",
+          "b": "road_1",
+          "at": [
+            632.376471,
+            375.152941
+          ],
+          "mode": "bridge"
+        },
+        {
+          "a": "river_4",
+          "b": "road_1",
+          "at": [
+            728,
+            377.859892
+          ],
+          "mode": "bridge"
+        },
+        {
+          "a": "road_0",
+          "b": "road_1",
+          "at": [
+            416,
+            376
+          ],
+          "mode": "junction"
+        },
+        {
+          "a": "road_0",
+          "b": "road_2",
+          "at": [
+            416,
+            448
+          ],
+          "mode": "junction"
+        },
+        {
+          "a": "road_0",
+          "b": "road_3",
+          "at": [
+            416,
+            464
+          ],
+          "mode": "junction"
+        },
+        {
+          "a": "road_1",
+          "b": "road_4",
+          "at": [
+            704.08,
+            383.2
+          ],
+          "mode": "junction"
+        }
+      ]
+    },
+    "presentation": {
+      "style_id": "ultima_fantasy",
+      "view": "pictorial",
+      "landmark_prominence": "geographic"
+    }
+  },
+  "map_specification_status": "Current agent-prepared generic Map App input; changing presentation does not change geography."
+}

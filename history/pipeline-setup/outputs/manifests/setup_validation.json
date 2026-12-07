@@ -1,0 +1,289 @@
+{
+  "verified_at_utc": "2026-12-01T04:19:04.650317+00:00",
+  "workspace_root": "../Map-App",
+  "verified_assets": 19,
+  "verified_json_files": 10,
+  "verified_images": [
+    {
+      "path": "../Map-App/style_anchor/the-vael-sample.png",
+      "dimensions": [
+        1000,
+        1076
+      ],
+      "mode": "RGB"
+    },
+    {
+      "path": "../Map-App/geography/wireframes/World_Map_Generation_Wireframe.png",
+      "dimensions": [
+        1800,
+        1200
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "../Map-App/geography/wireframes/World_Map_Reference_Chart.png",
+      "dimensions": [
+        1800,
+        1200
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "../Map-App/geography/wireframes/avarra-generation-wireframe.png",
+      "dimensions": [
+        1800,
+        1200
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "../Map-App/geography/wireframes/serevain-generation-wireframe.png",
+      "dimensions": [
+        1800,
+        1200
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "../Map-App/geography/wireframes/nacre-generation-wireframe.png",
+      "dimensions": [
+        1800,
+        1200
+      ],
+      "mode": "RGBA"
+    },
+    {
+      "path": "../Map-App/geography/wireframes/vael-generation-wireframe.png",
+      "dimensions": [
+        1800,
+        1200
+      ],
+      "mode": "RGBA"
+    }
+  ],
+  "original_sources_checked": true,
+  "vertex_image_requests_during_verification": 0,
+  "network_requests_during_verification": 0,
+  "renderer_smoke_tests": [
+    {
+      "renderer": "render-wireframes.ps1",
+      "passed": true,
+      "output_directory": "../Map-App/outputs/manifests/renderer-validation-20261201T041904650317Z/render-wireframes",
+      "images": [
+        {
+          "file": "01-world.png",
+          "dimensions": [
+            1600,
+            1100
+          ],
+          "sha256": "30881c39c8db499aebee5deaaba58b7fabfe85408f1499d19eaa2d46dde20229"
+        },
+        {
+          "file": "02-vael-locations.png",
+          "dimensions": [
+            1600,
+            1100
+          ],
+          "sha256": "20be02d891f00246fdc23bbccd4aff0c5fab89cb164be210cc0c30cdab4e3d08"
+        },
+        {
+          "file": "03-vael-terrain.png",
+          "dimensions": [
+            1600,
+            1100
+          ],
+          "sha256": "f7a68c83ebf3a052c75faf361caeb368964ffae37b885079459d194df0cff14d"
+        },
+        {
+          "file": "04-avarra-locations.png",
+          "dimensions": [
+            1600,
+            1100
+          ],
+          "sha256": "0ec2cbf8806d54b0263c8fd92065ed1de3313cb9107cc2a25beb5405ca430b88"
+        },
+        {
+          "file": "05-avarra-terrain.png",
+          "dimensions": [
+            1600,
+            1100
+          ],
+          "sha256": "ff06d8735fbbe49d6fd239d396e072547f2485b1e91beb518520f5808068366f"
+        },
+        {
+          "file": "06-serevain-locations.png",
+          "dimensions": [
+            1600,
+            1100
+          ],
+          "sha256": "d3f7a495ba3954044789f30c8ad764e97952f65051eb92a21d7062567cad2d5d"
+        },
+        {
+          "file": "07-serevain-terrain.png",
+          "dimensions": [
+            1600,
+            1100
+          ],
+          "sha256": "a4c77962f37d774164a76294b037126e07d6b7b5c8143e85f93a1c7cfcacfc64"
+        },
+        {
+          "file": "08-nacre-locations.png",
+          "dimensions": [
+            1600,
+            1100
+          ],
+          "sha256": "0a9628cf8cb68cf13d7e5da0337c20ef3de5c5ca12b1439f4f4a4c836fda6b1b"
+        },
+        {
+          "file": "09-nacre-terrain.png",
+          "dimensions": [
+            1600,
+            1100
+          ],
+          "sha256": "f015be4c759997271e7ae169bffbf464d73d03cb95062591efa2b7fcc7b119c4"
+        },
+        {
+          "file": "10-airship-routes.png",
+          "dimensions": [
+            1600,
+            1100
+          ],
+          "sha256": "96441404cf0a553b45dcbb98140418e6f0ee115566963bc872a8fa224b8d54d8"
+        },
+        {
+          "file": "contact-sheet.jpg",
+          "dimensions": [
+            1600,
+            1200
+          ],
+          "sha256": "b7fbfb20cf928ba8d2c0e8549b4f033e795d8e3feb2bbe24654ae4eedb9d4863"
+        }
+      ],
+      "baseline_comparisons": []
+    },
+    {
+      "renderer": "render-current-world-layout.ps1",
+      "passed": true,
+      "output_directory": "../Map-App/outputs/manifests/renderer-validation-20261201T041904650317Z/render-current-world-layout",
+      "images": [
+        {
+          "file": "World_Map_Generation_Wireframe.png",
+          "dimensions": [
+            1800,
+            1200
+          ],
+          "sha256": "0370170345cd350f49330512b2ea22120ce6f2ceaa6625a6c0d9ca530af841b7"
+        },
+        {
+          "file": "World_Map_Reference_Chart.png",
+          "dimensions": [
+            1800,
+            1200
+          ],
+          "sha256": "954a7b9238e7ed5c3af90bb352c197d2fe898ef83210d506886f3a486f9551d1"
+        }
+      ],
+      "baseline_comparisons": [
+        {
+          "file": "World_Map_Generation_Wireframe.png",
+          "pixels_match_copied_baseline": true
+        },
+        {
+          "file": "World_Map_Reference_Chart.png",
+          "pixels_match_copied_baseline": false
+        }
+      ]
+    },
+    {
+      "renderer": "render-continent-layout.ps1",
+      "passed": true,
+      "output_directory": "../Map-App/outputs/manifests/renderer-validation-20261201T041904650317Z/render-continent-layout",
+      "images": [
+        {
+          "file": "The_Vael_Continent_Layout.png",
+          "dimensions": [
+            2000,
+            1400
+          ],
+          "sha256": "717f22d6b711d44a0afc99d7e4d8211627ecd71c87c05546c5c133083f34bed3"
+        },
+        {
+          "file": "vael-generation-wireframe.png",
+          "dimensions": [
+            1800,
+            1200
+          ],
+          "sha256": "cf10afbbd40a2ddcbb724be43ea9bd05658de673ef20eeae371bcea4e9b4ee99"
+        }
+      ],
+      "baseline_comparisons": [
+        {
+          "file": "vael-generation-wireframe.png",
+          "pixels_match_copied_baseline": true
+        }
+      ]
+    },
+    {
+      "renderer": "render-other-continent-guides.ps1",
+      "passed": true,
+      "output_directory": "../Map-App/outputs/manifests/renderer-validation-20261201T041904650317Z/render-other-continent-guides",
+      "images": [
+        {
+          "file": "avarra-generation-wireframe.png",
+          "dimensions": [
+            1800,
+            1200
+          ],
+          "sha256": "6179c1c9b9500304ec122e94fc0f64e5cd83147ad7769949c939e7c1c41ba6b5"
+        },
+        {
+          "file": "nacre-generation-wireframe.png",
+          "dimensions": [
+            1800,
+            1200
+          ],
+          "sha256": "2825665cc43bc93b17dab2df17837099b6539679625dbad3bf57ca053759a215"
+        },
+        {
+          "file": "serevain-generation-wireframe.png",
+          "dimensions": [
+            1800,
+            1200
+          ],
+          "sha256": "3cdf024c5b798b4a3fabf2c62abf39e0591def7084341c9c7098b6b0c13314bd"
+        }
+      ],
+      "baseline_comparisons": [
+        {
+          "file": "avarra-generation-wireframe.png",
+          "pixels_match_copied_baseline": true
+        },
+        {
+          "file": "serevain-generation-wireframe.png",
+          "pixels_match_copied_baseline": true
+        },
+        {
+          "file": "nacre-generation-wireframe.png",
+          "pixels_match_copied_baseline": true
+        }
+      ]
+    },
+    {
+      "renderer": "draw-talon-try-1-wireframe.ps1",
+      "passed": true,
+      "output_directory": "../Map-App/outputs/manifests/renderer-validation-20261201T041904650317Z/draw-talon-try-1-wireframe",
+      "images": [
+        {
+          "file": "talon-try-1-wireframe.png",
+          "dimensions": [
+            1100,
+            860
+          ],
+          "sha256": "f5ab659cbee7a06f6c954b2e90858eaffb3bd31ec20b96e9e2b016a8d7e29525"
+        }
+      ],
+      "baseline_comparisons": []
+    }
+  ],
+  "passed": true
+}

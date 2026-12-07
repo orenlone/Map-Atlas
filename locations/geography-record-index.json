@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "revision": "2026-12-04.4",
+  "provenance": {
+    "source_repository": "Severed_Valleys_Lore_Catalog",
+    "source_commit": "5d7bad6d1818d074fa713d961b1837baad0679ad",
+    "original_source_path_for_audit_only": "C:/Work/Agro_Repos_General/Severed_Valleys_Lore_Catalog"
+  },
+  "access_policy": "All working data is copied into Map-Atlas. Do not resolve original source paths or require the external Catalog.",
+  "records": [
+    {
+      "id": "location.severed-valleys.abandoned-toll-house",
+      "title": "Abandoned Toll House",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.reliquary-road",
+      "record_path": "sources/lore-catalog/records/abandoned-toll-house.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/abandoned-toll-house.yaml",
+      "source_path": "catalog/locations/abandoned-toll-house.yaml",
+      "file": "abandoned-toll-house.yaml",
+      "source_sha256": "156a1a60efa86893aaf05c903315b273db4024894f31ba9cdb2a7469c4f5c3bd",
+      "packet_sha256": "156a1a60efa86893aaf05c903315b273db4024894f31ba9cdb2a7469c4f5c3bd",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.abandoned-toll-house",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.abyssal-peak",
+      "title": "The Abyssal Peak",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.reliquary-road",
+      "record_path": "sources/lore-catalog/records/abyssal-peak.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/abyssal-peak.yaml",
+      "source_path": "catalog/locations/abyssal-peak.yaml",
+      "file": "abyssal-peak.yaml",
+      "source_sha256": "cc82d3fc847b1266d032d7036bdaeb46ef8cd7dba13c780680161d3a240cd59b",
+      "packet_sha256": "cc82d3fc847b1266d032d7036bdaeb46ef8cd7dba13c780680161d3a240cd59b",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.abyssal-peak",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.ashen-wastes",
+      "title": "The Ashen Wastes",
+      "aliases": [
+        "Area 8",
+        "Sunken Glass Wastes"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "area",
+      "parent_location_id": "location.severed-valleys.unassigned",
+      "record_path": "sources/lore-catalog/records/ashen-wastes.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/ashen-wastes.yaml",
+      "source_path": "catalog/locations/ashen-wastes.yaml",
+      "file": "ashen-wastes.yaml",
+      "source_sha256": "1757d7a81869498557810fd73e6fa551b7749f8d6e6c4853fdc0932d8fc096db",
+      "packet_sha256": "1757d7a81869498557810fd73e6fa551b7749f8d6e6c4853fdc0932d8fc096db",
+      "intake": [
+        {
+          "table": "regions",
+          "id": "location.severed-valleys.ashen-wastes",
+          "note": "Specific world placement remains unassigned. Ash-covered ruined city ground is not automatically a desert biome."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.blackwood-basin",
+      "title": "Blackwood Basin",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "region",
+      "parent_location_id": "location.severed-valleys.the-vael",
+      "record_path": "sources/lore-catalog/records/blackwood-basin.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/blackwood-basin.yaml",
+      "source_path": "catalog/locations/blackwood-basin.yaml",
+      "file": "blackwood-basin.yaml",
+      "source_sha256": "271755b84eff362a332aec362ecd6d05b30d589ee444c354727654e25050903c",
+      "packet_sha256": "4e60f27af3276f1e959e684334caaeae7679b5b0953126781d49cc213aed8a1a",
+      "intake": [
+        {
+          "table": "regions",
+          "id": "location.severed-valleys.blackwood-basin",
+          "note": "The owner explicitly places Blackwood Basin within The Vael. The local record is updated accordingly; the source Catalog is unchanged."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.blackwood-forest",
+      "title": "Blackwood Forest",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "location",
+      "parent_location_id": "location.severed-valleys.blackwood-basin",
+      "record_path": "sources/lore-catalog/records/blackwood-forest.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/blackwood-forest.yaml",
+      "source_path": "catalog/locations/blackwood-forest.yaml",
+      "file": "blackwood-forest.yaml",
+      "source_sha256": "56b2b6c05e8fd670af4feccbb138106d9cc0da1944b709bdb67a45aee6f7d726",
+      "packet_sha256": "56b2b6c05e8fd670af4feccbb138106d9cc0da1944b709bdb67a45aee6f7d726",
+      "intake": [
+        {
+          "table": "regions",
+          "id": "location.severed-valleys.blackwood-forest",
+          "note": "The source places this vast forest under the Basin; no new forest boundary or scale is invented."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.chasm-of-the-silver-stag",
+      "title": "Chasm of the Silver Stag",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.reliquary-road",
+      "record_path": "sources/lore-catalog/records/chasm-of-the-silver-stag.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/chasm-of-the-silver-stag.yaml",
+      "source_path": "catalog/locations/chasm-of-the-silver-stag.yaml",
+      "file": "chasm-of-the-silver-stag.yaml",
+      "source_sha256": "b202ac9a8d56aa2c4ea50daffff55733ce032e969ceec390c2ad2d329c8a7518",
+      "packet_sha256": "b202ac9a8d56aa2c4ea50daffff55733ce032e969ceec390c2ad2d329c8a7518",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.chasm-of-the-silver-stag",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.dead-mans-curve",
+      "title": "Dead Man's Curve",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.reliquary-road",
+      "record_path": "sources/lore-catalog/records/dead-mans-curve.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/dead-mans-curve.yaml",
+      "source_path": "catalog/locations/dead-mans-curve.yaml",
+      "file": "dead-mans-curve.yaml",
+      "source_sha256": "42cb4202f690120d5e085be883f97ec457614e918578c4fca90cb94cacf50e02",
+      "packet_sha256": "42cb4202f690120d5e085be883f97ec457614e918578c4fca90cb94cacf50e02",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.dead-mans-curve",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.drowned-coast",
+      "title": "The Drowned Coast",
+      "aliases": [
+        "Area 4",
+        "Cliffharbor and the Drowned Maritime Reach"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "area",
+      "parent_location_id": "location.severed-valleys.unassigned",
+      "record_path": "sources/lore-catalog/records/drowned-coast.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/drowned-coast.yaml",
+      "source_path": "catalog/locations/drowned-coast.yaml",
+      "file": "drowned-coast.yaml",
+      "source_sha256": "4b3bedccf0e8fa51fb401fba278002149eed6f0dd7ccec616439b7ce6be4048c",
+      "packet_sha256": "4b3bedccf0e8fa51fb401fba278002149eed6f0dd7ccec616439b7ce6be4048c",
+      "intake": [
+        {
+          "table": "regions",
+          "id": "location.severed-valleys.drowned-coast",
+          "note": "Specific world placement remains unassigned in the Catalog. This is a selectable local scope, not a new island or a placement on The Vael."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.drowned-march",
+      "title": "The Drowned March",
+      "aliases": [
+        "Drowned March"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "region",
+      "parent_location_id": "location.severed-valleys.severed-valleys",
+      "record_path": "geography/layouts/The_Vael_Continent_Layout.json",
+      "record_pointer": "/regions/6/canonical_record",
+      "evidence_path": "sources/lore-catalog/records/drowned-march.yaml",
+      "source_path": "catalog/locations/drowned-march.yaml",
+      "file": "drowned-march.yaml",
+      "source_sha256": "b4d00a6d93470d80b2932a47c9d0c718652a9ecefbc75e05609b2ae448fe879f",
+      "packet_sha256": "b4d00a6d93470d80b2932a47c9d0c718652a9ecefbc75e05609b2ae448fe879f",
+      "intake": [
+        {
+          "table": "regions",
+          "id": "sv:the-vael:region_6",
+          "note": "Same named existing region. Preserve the accepted broad spatial polygon and its UI identity."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.eagles-nest",
+      "title": "Eagle's Nest",
+      "aliases": [
+        "The Eagle's Nest",
+        "City of Eagle's Nest"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "settlement",
+      "parent_location_id": "location.severed-valleys.alpine",
+      "record_path": "locations/location_register.json",
+      "record_pointer": "/hubs/0/canonical_record",
+      "evidence_path": "sources/lore-catalog/records/eagles-nest.yaml",
+      "source_path": "catalog/locations/eagles-nest.yaml",
+      "file": "eagles-nest.yaml",
+      "source_sha256": "2b868a8acc2880750f8c59a6740e866037568790b51ce0b308aa89df97b04e7b",
+      "packet_sha256": "d849f8e41f6ae563101ad8a4f3add4d5520de3489985aa9c2875f8c9670b6170",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "sv:H1",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.elen-solaar",
+      "title": "Elen-Solaar",
+      "aliases": [
+        "The Sunken Halls of the Star-Weavers",
+        "Ruins of Elen-Solaar"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "location",
+      "parent_location_id": "location.severed-valleys.severed-valleys",
+      "record_path": "locations/landmark_register.json",
+      "record_pointer": "/landmarks/1/canonical_record",
+      "evidence_path": "sources/lore-catalog/records/elen-solaar.yaml",
+      "source_path": "catalog/locations/elen-solaar.yaml",
+      "file": "elen-solaar.yaml",
+      "source_sha256": "1569fd65dc2aa5ebc66eaea294e5202dd067ffac57951b8602140b79b0654fc1",
+      "packet_sha256": "1569fd65dc2aa5ebc66eaea294e5202dd067ffac57951b8602140b79b0654fc1",
+      "intake": [
+        {
+          "table": "landmarks",
+          "id": "sv:landmark.LM002",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.fallow-family-farmstead",
+      "title": "Fallow Family Farmstead",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.blackwood-basin",
+      "record_path": "sources/lore-catalog/records/fallow-family-farmstead.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/fallow-family-farmstead.yaml",
+      "source_path": "catalog/locations/fallow-family-farmstead.yaml",
+      "file": "fallow-family-farmstead.yaml",
+      "source_sha256": "97503e6a00e42ff8b10d441859ddd3d351f435562868c18816b8f6e268b0c397",
+      "packet_sha256": "97503e6a00e42ff8b10d441859ddd3d351f435562868c18816b8f6e268b0c397",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.fallow-family-farmstead",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.false-cathedral",
+      "title": "The False Cathedral",
+      "aliases": [
+        "The Sanguine Reliquary",
+        "The Blood Temple",
+        "Blood Temple"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "dungeon",
+      "parent_location_id": "location.severed-valleys.reliquary-road",
+      "record_path": "sources/lore-catalog/records/false-cathedral.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/false-cathedral.yaml",
+      "source_path": "catalog/locations/false-cathedral.yaml",
+      "file": "false-cathedral.yaml",
+      "source_sha256": "82067e524685d2920d774504f7e6d7086e45718d4e216e06a450aa71aa1be1f2",
+      "packet_sha256": "82067e524685d2920d774504f7e6d7086e45718d4e216e06a450aa71aa1be1f2",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.false-cathedral",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.ghost-woods",
+      "title": "The Ghost Woods",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "location",
+      "parent_location_id": "location.severed-valleys.reliquary-road",
+      "record_path": "sources/lore-catalog/records/ghost-woods.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/ghost-woods.yaml",
+      "source_path": "catalog/locations/ghost-woods.yaml",
+      "file": "ghost-woods.yaml",
+      "source_sha256": "32a40036c673cdc412d78c126b5e24e3ed592365513ca4fd22fc0b94905af9ed",
+      "packet_sha256": "32a40036c673cdc412d78c126b5e24e3ed592365513ca4fd22fc0b94905af9ed",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.ghost-woods",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.harrowed-verge",
+      "title": "The Harrowed Verge",
+      "aliases": [
+        "Harrowed Verge"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "region",
+      "parent_location_id": "location.severed-valleys.severed-valleys",
+      "record_path": "sources/lore-catalog/records/harrowed-verge.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/harrowed-verge.yaml",
+      "source_path": "catalog/locations/harrowed-verge.yaml",
+      "file": "harrowed-verge.yaml",
+      "source_sha256": "39c06fced99f2ccd62d7ef770dcce63edb373128720f43f86fcdd7f83472dd2d",
+      "packet_sha256": "39c06fced99f2ccd62d7ef770dcce63edb373128720f43f86fcdd7f83472dd2d",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.harrowed-verge",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.ironwood-canopy-outpost",
+      "title": "Ironwood Canopy Outpost",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.reliquary-road",
+      "record_path": "locations/location_register.json",
+      "record_pointer": "/small_places/22/canonical_record",
+      "evidence_path": "sources/lore-catalog/records/ironwood-canopy-outpost.yaml",
+      "source_path": "catalog/locations/ironwood-canopy-outpost.yaml",
+      "file": "ironwood-canopy-outpost.yaml",
+      "source_sha256": "8f3e18f1d6ec78bd213760c597ea110d72e84da951ff00a1be5b0c9e9194a8f8",
+      "packet_sha256": "8f3e18f1d6ec78bd213760c597ea110d72e84da951ff00a1be5b0c9e9194a8f8",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "sv:S023",
+          "note": "Existing Iron Canopy Outpost is the same northern treetop-platform site in the Atlas regional review; retain its S023 identity and display alias. Canonical title is Ironwood Canopy Outpost."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.limber-flumes",
+      "title": "Limber Flumes",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.blackwood-basin",
+      "record_path": "sources/lore-catalog/records/limber-flumes.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/limber-flumes.yaml",
+      "source_path": "catalog/locations/limber-flumes.yaml",
+      "file": "limber-flumes.yaml",
+      "source_sha256": "c6e62c336de16da66638fe38a015be1b21e6e900467874caf43ac16079013fb5",
+      "packet_sha256": "c6e62c336de16da66638fe38a015be1b21e6e900467874caf43ac16079013fb5",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.limber-flumes",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.millers-watermill",
+      "title": "Miller's Watermill",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.blackwood-basin",
+      "record_path": "sources/lore-catalog/records/millers-watermill.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/millers-watermill.yaml",
+      "source_path": "catalog/locations/millers-watermill.yaml",
+      "file": "millers-watermill.yaml",
+      "source_sha256": "7a5858c96f0e8d5e9ea7f31df5d6c070aeae27a4209cd6b5d1b4949b1bcfa276",
+      "packet_sha256": "7a5858c96f0e8d5e9ea7f31df5d6c070aeae27a4209cd6b5d1b4949b1bcfa276",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.millers-watermill",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.mud-markets",
+      "title": "The Mud-Markets",
+      "aliases": [
+        "Mud-market Trading Tents",
+        "Oakhaven Mud-Market",
+        "Mud-Market"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "settlement",
+      "parent_location_id": "location.severed-valleys.blackwood-basin",
+      "record_path": "sources/lore-catalog/records/mud-markets.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/mud-markets.yaml",
+      "source_path": "catalog/locations/mud-markets.yaml",
+      "file": "mud-markets.yaml",
+      "source_sha256": "3d30f8743741cbe7b6874494fa2b6fceeb70eef10d5005ed5b60f1950f75842f",
+      "packet_sha256": "3d30f8743741cbe7b6874494fa2b6fceeb70eef10d5005ed5b60f1950f75842f",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.mud-markets",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.needlewash-gorge",
+      "title": "Needlewash Gorge",
+      "aliases": [
+        "The Needlewash"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "area",
+      "parent_location_id": "location.severed-valleys.alpine",
+      "record_path": "locations/landmark_register.json",
+      "record_pointer": "/landmarks/2/canonical_record",
+      "evidence_path": "sources/lore-catalog/records/needlewash-gorge.yaml",
+      "source_path": "catalog/locations/needlewash-gorge.yaml",
+      "file": "needlewash-gorge.yaml",
+      "source_sha256": "37870a7f64c2801dd73e57f5757f5a29973b79fe7fc85b2d452b8acf0591b001",
+      "packet_sha256": "7b729f4bb1c4a6a8afe142fda09a8602622b17dd70ae645f024f55054e061f88",
+      "intake": [
+        {
+          "table": "landmarks",
+          "id": "sv:landmark.LM003",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.oakhaven",
+      "title": "Oakhaven",
+      "aliases": [
+        "Oakhaven Village"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "settlement",
+      "parent_location_id": "location.severed-valleys.blackwood-basin",
+      "record_path": "sources/lore-catalog/records/oakhaven.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/oakhaven.yaml",
+      "source_path": "catalog/locations/oakhaven.yaml",
+      "file": "oakhaven.yaml",
+      "source_sha256": "9371eb548d67ae41334d0723ee6efdfa4ff253a1b4069879a11d1e76234e859e",
+      "packet_sha256": "9371eb548d67ae41334d0723ee6efdfa4ff253a1b4069879a11d1e76234e859e",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.oakhaven",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.old-ada-rell-estate",
+      "title": "Old Ada-Rell Estate",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.blackwood-basin",
+      "record_path": "locations/location_register.json",
+      "record_pointer": "/small_places/23/canonical_record",
+      "evidence_path": "sources/lore-catalog/records/old-ada-rell-estate.yaml",
+      "source_path": "catalog/locations/old-ada-rell-estate.yaml",
+      "file": "old-ada-rell-estate.yaml",
+      "source_sha256": "c885cfdc9c1a41a8b5c5a6398be44e6e09149e7bf6123faee8775b3cd8bc2102",
+      "packet_sha256": "c885cfdc9c1a41a8b5c5a6398be44e6e09149e7bf6123faee8775b3cd8bc2102",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "sv:S024",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.parish-of-the-dawn",
+      "title": "Parish of the Dawn",
+      "aliases": [],
+      "status": "draft",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.oakhaven",
+      "record_path": "sources/lore-catalog/records/parish-of-the-dawn.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/parish-of-the-dawn.yaml",
+      "source_path": "catalog/locations/parish-of-the-dawn.yaml",
+      "file": "parish-of-the-dawn.yaml",
+      "source_sha256": "6ca84f0140f80c79b711ef286e9c1a54b362a76b43d88ebea4b563942fcc335a",
+      "packet_sha256": "6ca84f0140f80c79b711ef286e9c1a54b362a76b43d88ebea4b563942fcc335a",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.parish-of-the-dawn",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.reed-family-cattle-grounds",
+      "title": "Reed Family Cattle Grounds",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.blackwood-basin",
+      "record_path": "sources/lore-catalog/records/reed-family-cattle-grounds.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/reed-family-cattle-grounds.yaml",
+      "source_path": "catalog/locations/reed-family-cattle-grounds.yaml",
+      "file": "reed-family-cattle-grounds.yaml",
+      "source_sha256": "d41445990bbe9b3894ae25446b864309ea8daa3d4626d00f6bb56beb6355ab05",
+      "packet_sha256": "d41445990bbe9b3894ae25446b864309ea8daa3d4626d00f6bb56beb6355ab05",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.reed-family-cattle-grounds",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.reliquary-grounds",
+      "title": "The Reliquary Grounds",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.reliquary-road",
+      "record_path": "sources/lore-catalog/records/reliquary-grounds.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/reliquary-grounds.yaml",
+      "source_path": "catalog/locations/reliquary-grounds.yaml",
+      "file": "reliquary-grounds.yaml",
+      "source_sha256": "fdd7632b7d00a8ebbdb420218f33cd0b273206b154921c88ec8ac54f87a7b02e",
+      "packet_sha256": "fdd7632b7d00a8ebbdb420218f33cd0b273206b154921c88ec8ac54f87a7b02e",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.reliquary-grounds",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.reliquary-road",
+      "title": "Reliquary Road",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "region",
+      "parent_location_id": "location.severed-valleys.alpine",
+      "record_path": "sources/lore-catalog/records/reliquary-road.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/reliquary-road.yaml",
+      "source_path": "catalog/locations/reliquary-road.yaml",
+      "file": "reliquary-road.yaml",
+      "source_sha256": "beeb0599018cc121d162420c938aa06521aa3cfdc2295133f651ca15a326cfd1",
+      "packet_sha256": "7a1e705ed8960c68342e6006d1eb31f449ddc8c4c2c9e9ba06b735663fec53fe",
+      "intake": [
+        {
+          "table": "regions",
+          "id": "location.severed-valleys.reliquary-road",
+          "note": "Northern Alpine regional context follows the owner's clarification; route sequence is described in the copied local regional geography. No surveyed road geometry is supplied here."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.sealed-outbuilding",
+      "title": "Sealed Outbuilding",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.reliquary-road",
+      "record_path": "sources/lore-catalog/records/sealed-outbuilding.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/sealed-outbuilding.yaml",
+      "source_path": "catalog/locations/sealed-outbuilding.yaml",
+      "file": "sealed-outbuilding.yaml",
+      "source_sha256": "60f8f2aee32b36fff9929ecc7fd1fe81e7fac511dc95f5897829891141b750be",
+      "packet_sha256": "60f8f2aee32b36fff9929ecc7fd1fe81e7fac511dc95f5897829891141b750be",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.sealed-outbuilding",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.severed-valleys",
+      "title": "The Severed Valleys",
+      "aliases": [
+        "Severed Valleys"
+      ],
+      "status": "draft",
+      "visibility": "gm-only",
+      "location_kind": "world",
+      "parent_location_id": null,
+      "record_path": "sources/lore-catalog/records/severed-valleys.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/severed-valleys.yaml",
+      "source_path": "catalog/locations/severed-valleys.yaml",
+      "file": "severed-valleys.yaml",
+      "source_sha256": "5f484e43927b5b4a35970c83fea87c06eae9204c1893ea338722f556d115a069",
+      "packet_sha256": "5f484e43927b5b4a35970c83fea87c06eae9204c1893ea338722f556d115a069",
+      "intake": []
+    },
+    {
+      "id": "location.severed-valleys.shrouded-road-mire",
+      "title": "Shrouded Road Mire",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "location",
+      "parent_location_id": "location.severed-valleys.blackwood-basin",
+      "record_path": "sources/lore-catalog/records/shrouded-road-mire.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/shrouded-road-mire.yaml",
+      "source_path": "catalog/locations/shrouded-road-mire.yaml",
+      "file": "shrouded-road-mire.yaml",
+      "source_sha256": "53974b66e242c7badbc00fe113aa962bd281076d9950173445a6ab32b0d34484",
+      "packet_sha256": "53974b66e242c7badbc00fe113aa962bd281076d9950173445a6ab32b0d34484",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.shrouded-road-mire",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.shrouded-switchbacks",
+      "title": "The Shrouded Switchbacks",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.reliquary-road",
+      "record_path": "sources/lore-catalog/records/shrouded-switchbacks.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/shrouded-switchbacks.yaml",
+      "source_path": "catalog/locations/shrouded-switchbacks.yaml",
+      "file": "shrouded-switchbacks.yaml",
+      "source_sha256": "fdf18d1366a160f73dcb3565efb9401a08f7e45e4220f4f065dafc4db9d1cc64",
+      "packet_sha256": "fdf18d1366a160f73dcb3565efb9401a08f7e45e4220f4f065dafc4db9d1cc64",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.shrouded-switchbacks",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.spore-scarred-logging-camp",
+      "title": "Spore-Scarred Logging Camp",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "settlement",
+      "parent_location_id": "location.severed-valleys.blackwood-basin",
+      "record_path": "locations/location_register.json",
+      "record_pointer": "/small_places/24/canonical_record",
+      "evidence_path": "sources/lore-catalog/records/spore-scarred-logging-camp.yaml",
+      "source_path": "catalog/locations/spore-scarred-logging-camp.yaml",
+      "file": "spore-scarred-logging-camp.yaml",
+      "source_sha256": "28ac874d86e1cd2b17ec3bfd1945c330d89ebd611330a1e09cb69e2c18f8ce28",
+      "packet_sha256": "28ac874d86e1cd2b17ec3bfd1945c330d89ebd611330a1e09cb69e2c18f8ce28",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "sv:S025",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.talon-outpost",
+      "title": "Talon Outpost",
+      "aliases": [
+        "Eagle's Nest Outpost",
+        "Vael Outpost",
+        "The Outpost"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "settlement",
+      "parent_location_id": "location.severed-valleys.eagles-nest",
+      "record_path": "locations/location_register.json",
+      "record_pointer": "/small_places/0/canonical_record",
+      "evidence_path": "sources/lore-catalog/records/talon-outpost.yaml",
+      "source_path": "catalog/locations/talon-outpost.yaml",
+      "file": "talon-outpost.yaml",
+      "source_sha256": "1d0aa000e7518fdc2142c0989edb99d88eb1a7c029afc832d5c39c3790c3d2e7",
+      "packet_sha256": "cfdf7e877586f96b0c54cf6c886559b90d35858786ac66969829322ad727b4a8",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "sv:S001",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.the-ironwood-watch",
+      "title": "The Ironwood Watch",
+      "aliases": [],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.blackwood-basin",
+      "record_path": "sources/lore-catalog/records/the-ironwood-watch.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/the-ironwood-watch.yaml",
+      "source_path": "catalog/locations/the-ironwood-watch.yaml",
+      "file": "the-ironwood-watch.yaml",
+      "source_sha256": "20cef0aeb0911babd6cd600ed38b4dd1991883bb31f2c12e6a6d77a41a18550a",
+      "packet_sha256": "20cef0aeb0911babd6cd600ed38b4dd1991883bb31f2c12e6a6d77a41a18550a",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.the-ironwood-watch",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.the-leaky-flagon",
+      "title": "The Blackwood Tap",
+      "aliases": [
+        "The Leaky Flagon"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.oakhaven",
+      "record_path": "sources/lore-catalog/records/the-leaky-flagon.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/the-leaky-flagon.yaml",
+      "source_path": "catalog/locations/the-leaky-flagon.yaml",
+      "file": "the-leaky-flagon.yaml",
+      "source_sha256": "c9b3b13b05f1092e96c1b2484f1443fd95b4d3caf09cfc3875631b7c8579916e",
+      "packet_sha256": "c9b3b13b05f1092e96c1b2484f1443fd95b4d3caf09cfc3875631b7c8579916e",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.the-leaky-flagon",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.the-vael",
+      "title": "The Vael",
+      "aliases": [
+        "Continent of The Vael",
+        "Vael"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "region",
+      "parent_location_id": "location.severed-valleys.severed-valleys",
+      "record_path": "config/atlas-config.json",
+      "record_pointer": "/lands/0/canonical_record",
+      "evidence_path": "sources/lore-catalog/records/the-vael.yaml",
+      "source_path": "catalog/locations/the-vael.yaml",
+      "file": "the-vael.yaml",
+      "source_sha256": "6a815ef60214bd7bf918ff873e8f8b872cbea9eea265d7c4e7fe79394b048852",
+      "packet_sha256": "036a93e7c5c1ff79529103eec1afea28ec74741d0d159a77e94e0d91228ebcd7",
+      "intake": [
+        {
+          "table": "regions",
+          "id": "sv:the-vael",
+          "note": "Existing world-plan landmass scope. Canonical location_kind remains region; map format never changes it."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.thornes-folly",
+      "title": "Thorne's Folly",
+      "aliases": [
+        "Elias Thorne's Farm"
+      ],
+      "status": "draft",
+      "visibility": "gm-only",
+      "location_kind": "point-of-interest",
+      "parent_location_id": "location.severed-valleys.blackwood-basin",
+      "record_path": "sources/lore-catalog/records/thornes-folly.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/thornes-folly.yaml",
+      "source_path": "catalog/locations/thornes-folly.yaml",
+      "file": "thornes-folly.yaml",
+      "source_sha256": "dfb123b1bef8fe18e2ea5229b21206d75a6cfdc5977f77299a9fe162331f2523",
+      "packet_sha256": "dfb123b1bef8fe18e2ea5229b21206d75a6cfdc5977f77299a9fe162331f2523",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.thornes-folly",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.unassigned",
+      "title": "Unassigned Setting Content",
+      "aliases": [
+        "Holding Area",
+        "Unassigned Lore"
+      ],
+      "status": "draft",
+      "visibility": "gm-only",
+      "location_kind": "region",
+      "parent_location_id": "location.severed-valleys.severed-valleys",
+      "record_path": "sources/lore-catalog/records/unassigned.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/unassigned.yaml",
+      "source_path": "catalog/locations/unassigned.yaml",
+      "file": "unassigned.yaml",
+      "source_sha256": "e5cb78c83e69c88672220e786d7da0f87f5b9098ab08e96293fa2f8ef9a881c1",
+      "packet_sha256": "e5cb78c83e69c88672220e786d7da0f87f5b9098ab08e96293fa2f8ef9a881c1",
+      "intake": []
+    },
+    {
+      "id": "location.severed-valleys.vael-solaar",
+      "title": "Vael-Solaar",
+      "aliases": [
+        "Ruins of Vael-Solaar"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "location",
+      "parent_location_id": "location.severed-valleys.severed-valleys",
+      "record_path": "sources/lore-catalog/records/vael-solaar.yaml",
+      "record_pointer": null,
+      "evidence_path": "sources/lore-catalog/records/vael-solaar.yaml",
+      "source_path": "catalog/locations/vael-solaar.yaml",
+      "file": "vael-solaar.yaml",
+      "source_sha256": "d7fc9182e464bc18772ebc82ee0112f86154c714f9c5b5c0f4f223054d663be9",
+      "packet_sha256": "d7fc9182e464bc18772ebc82ee0112f86154c714f9c5b5c0f4f223054d663be9",
+      "intake": [
+        {
+          "table": "locations",
+          "id": "location.severed-valleys.vael-solaar",
+          "note": "Explicit curator mapping."
+        }
+      ]
+    },
+    {
+      "id": "location.severed-valleys.alpine",
+      "title": "Alpine",
+      "aliases": [
+        "Northern alpine belt",
+        "Northern Alpine Heights"
+      ],
+      "status": "canon",
+      "visibility": "gm-only",
+      "location_kind": "region",
+      "parent_location_id": "location.severed-valleys.the-vael",
+      "record_path": "geography/layouts/The_Vael_Continent_Layout.json",
+      "record_pointer": "/regions/0/canonical_record",
+      "evidence_path": "sources/the-vael/regional-geography.md",
+      "source_type": "owner-confirmed local Atlas completion",
+      "intake": [
+        {
+          "table": "regions",
+          "id": "sv:the-vael:region_0",
+          "note": "Existing regional entry completed with actual geographic data."
+        }
+      ]
+    }
+  ],
+  "settlements": [
+    "location.severed-valleys.eagles-nest",
+    "location.severed-valleys.mud-markets",
+    "location.severed-valleys.oakhaven",
+    "location.severed-valleys.spore-scarred-logging-camp",
+    "location.severed-valleys.talon-outpost"
+  ],
+  "excluded": [
+    {
+      "file": "veys-dungeon.yaml",
+      "reason": "Private fortress adventure plots, NPC dossiers and room/map operations are excluded by Atlas ownership instructions. Public Vey's Overlook remains the existing LM001 designation."
+    },
+    {
+      "file": "sanguine-reliquary-cathedral.yaml",
+      "reason": "Private dungeon-room record; exterior temple geography is represented by false-cathedral."
+    },
+    {
+      "file": "sanguine-reliquary-portal-sanctum.yaml",
+      "reason": "Private dungeon-room/secret portal details are outside the world geography extraction."
+    },
+    {
+      "file": "sanguine-reliquary-torture-chamber.yaml",
+      "reason": "Private dungeon-room encounter details are outside the world geography extraction."
+    }
+  ],
+  "external_references": [
+    "location.severed-valleys.veys-dungeon",
+    "faction.severed-valleys.veys-dungeon-syndicate",
+    "npc.severed-valleys.scholar-lyra-vance",
+    "npc.severed-valleys.corbin-the-rat",
+    "map.severed-valleys.1g-v1",
+    "location.severed-valleys.sanguine-reliquary-cathedral",
+    "location.severed-valleys.sanguine-reliquary-portal-sanctum",
+    "location.severed-valleys.sanguine-reliquary-torture-chamber",
+    "map.severed-valleys.1d-v1",
+    "story.severed-valleys.elves-of-vael-solaar"
+  ],
+  "notes": [
+    "Existing Atlas entries contain copied data directly; evidence snapshots do not substitute for updating those entries.",
+    "GM-only visibility and draft/canon status are preserved.",
+    "Local parents include the owner-confirmed The Vael/Blackwood/Alpine hierarchy; original source hashes preserve provenance.",
+    "External NPC/faction/map/room references are identifiers only, not live links or dependencies.",
+    "Coordinates and footprints are unknown unless the existing Atlas already supplies them."
+  ]
+}

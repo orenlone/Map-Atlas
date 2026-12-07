@@ -1,0 +1,429 @@
+{
+  "S01": {
+    "note": "Compared with both controls, this sample has softer painted relief, darker mountain shadows and rounded canopy texture; the purple surface block remains.",
+    "linework_0_4": 1,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 0,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "material_changes": "Soft watercolor-like land and sea; rectangular biome residue and aboveground violet cavern area persist; settlement clusters exceed the 1–4-pixel limit."
+  },
+  "S02": {
+    "note": "Compared with both controls, this sample has more naturalistic mottled forest and rock surfaces and more crater detail, while retaining the purple block.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 2,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "material_changes": "Grainy vegetation/rock relief and a plain blue sea; exposed purple rectangular region and added waterways remain; the eastern square site mark exceeds four pixels."
+  },
+  "S03": {
+    "note": "Compared with both controls, this sample has much stronger fine contours and hatching, flatter pale washes and outlined tree crowns.",
+    "linework_0_4": 4,
+    "modeled_shading_0_4": 1,
+    "photo_texture_0_4": 0,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "material_changes": "Fine pen-and-wash appearance with repeated terrace lines; purple surface cavern patch persists and visible settlement clusters exceed the 1–4-pixel limit."
+  },
+  "S04": {
+    "note": "Compared with both controls, this sample has satellite-like terrain texture and sharp relief shadows, with a larger lake and literal straight guide lines.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 4,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "material_changes": "Photographic-looking forest and dry ground; the lake footprint grows, blue guide segments remain straight, and the eastern site symbol exceeds four pixels."
+  },
+  "S05": {
+    "note": "Compared with both controls, this sample is much flatter and more diagram-like, retaining grey ridge strokes and an expanded purple surface region.",
+    "linework_0_4": 2,
+    "modeled_shading_0_4": 0,
+    "photo_texture_0_4": 0,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "material_changes": "Flat colored fills and small outlined canopy patterns replace modeled relief; the purple surface region expands substantially and grouped site symbols exceed four pixels."
+  },
+  "S06": {
+    "note": "Compared with both controls, this sample has stronger drawn contours, less photographic texture and a noticeably foreshortened landmass.",
+    "linework_0_4": 2,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 0,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "outside_control_range": [
+      "linework above control score 1",
+      "photo texture below control score 1"
+    ],
+    "material_changes": "Illustrated tree crowns and line-defined terrace bands replace much of the controls' surface grain.",
+    "recurring_baseline_defects": [
+      "Aboveground purple cavern rendering"
+    ],
+    "new_geometry_changes": [
+      "Landmass proportions/tilt differ markedly from the input and controls",
+      "Dense additional northeastern river branching",
+      "Purple surface region spreads beyond the guide patch"
+    ],
+    "review_limit": "One unreplicated sample; differences are observations, not established effects of the phrase."
+  },
+  "S07": {
+    "note": "Compared with both controls, this sample has more photographic surface grain and a large white rectangular area replacing their lake/highland rendering.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 2,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "outside_control_range": [
+      "linework below control score 1",
+      "photo texture above control score 1"
+    ],
+    "material_changes": "Grainy forest, grey rock and cultivated terraces with photographic-looking relief.",
+    "recurring_baseline_defects": [
+      "Visible rectangular region boundaries",
+      "Purple guide patch interpreted on the surface"
+    ],
+    "new_geometry_changes": [
+      "Northwestern highland becomes a large rectilinear white region rather than the controls' identifiable lake/terrain arrangement"
+    ],
+    "review_limit": "One unreplicated sample; differences are observations, not established effects of the word."
+  },
+  "S08": {
+    "note": "Compared with both controls, this sample has stronger miniature-like modeled relief, cast shadows and photographic terrain texture with minimal ink linework.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 4,
+    "photo_texture_0_4": 3,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "uncertain",
+    "outside_control_range": [
+      "linework below control score 1",
+      "modeled shading above control range 2–3",
+      "photo texture above control score 1"
+    ],
+    "material_changes": "Rounded tree crowns, strongly extruded rock faces and diorama-like edge shadows.",
+    "recurring_baseline_defects": [
+      "Purple surface cavern/guide-block artifact"
+    ],
+    "new_geometry_changes": [
+      "Stronger isolated volcanic cones and coast-edge extrusion than the controls; these are not simply finer line detail"
+    ],
+    "review_limit": "One unreplicated sample; stronger shading is an observed outlier, not proof of a repeatable phrase effect."
+  },
+  "S09": {
+    "note": "Compared with both controls, this sample has more photographic shaded-relief texture and a pronounced ridge chain extending farther into the northeast.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 3,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "uncertain",
+    "outside_control_range": [
+      "linework below control score 1",
+      "photo texture above control score 1"
+    ],
+    "material_changes": "Dense mottled forest and deeply textured grey/tan relief, without explicit pen contours.",
+    "recurring_baseline_defects": [
+      "Purple cavern information rendered as a visible surface region"
+    ],
+    "new_geometry_changes": [
+      "Strong northeastern ridge extension beyond the controls' lower eastern-country treatment",
+      "Purple surface rock/scar extends south beyond the original rectangular guide patch"
+    ],
+    "review_limit": "One unreplicated sample; terrain additions are not attributed confidently to the phrase."
+  },
+  "S10": {
+    "note": "Compared with both controls, this sample has pale chalky rock texture, less forceful shadowing than C00B and a smaller northwestern lake.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 2,
+    "photo_texture_0_4": 2,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "outside_control_range": [
+      "linework below control score 1",
+      "photo texture above control score 1"
+    ],
+    "material_changes": "Pale grey/cream weathered rock and granular dry ground; the appearance is chalkier, without proving the depicted rock is limestone.",
+    "recurring_baseline_defects": [
+      "Rectangular biome boundary residue",
+      "Purple guide region still visible on the surface"
+    ],
+    "new_geometry_changes": [
+      "Northwestern lake rendered much smaller than in either control",
+      "Eastern cultivation and site glyphs differ; the central eastern settlement cluster exceeds the 1–4-pixel limit"
+    ],
+    "review_limit": "One unreplicated sample; material-word association remains a hypothesis."
+  },
+  "S11": {
+    "note": "Compared with both controls, this sample stays within their style-score range, but exposes more flat guide blocks and a new southern inlet.",
+    "linework_0_4": 1,
+    "modeled_shading_0_4": 2,
+    "photo_texture_0_4": 1,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "outside_control_range": [],
+    "material_changes": "Pale cream ground, stippled woodland and shallow grey relief; blue water texture is more conspicuous.",
+    "recurring_baseline_defects": [
+      "Rectangular biome/highland/cavern guide residue"
+    ],
+    "new_geometry_changes": [
+      "Additional south-central inlet cuts into the coastline",
+      "Dark cracked eastern surface patches and southern cave marks differ from the controls"
+    ],
+    "target_relation": "Scores remain at the baseline profile rather than the target's stronger selective contours and sculpted painted relief; qualitative palette is also much less varied.",
+    "review_limit": "One unreplicated observation, not a demonstrated cream-rock wording effect."
+  },
+  "S12": {
+    "note": "Compared with both controls, this sample has warmer brown/red ground and more photographic relief, together with substantial zoom and coastline drift.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 3,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "outside_control_range": [
+      "linework below control score 1",
+      "photo texture above control score 1"
+    ],
+    "material_changes": "Brown, rust and ochre dry ground, dense dimensional conifers and vividly colored surface cavern vegetation.",
+    "recurring_baseline_defects": [
+      "Underground cavern region interpreted as prominent surface hollows"
+    ],
+    "new_geometry_changes": [
+      "Landmass occupies substantially more of the frame",
+      "Large northwest lake, northeast inlet and southern sea bays change the water/coast arrangement"
+    ],
+    "target_relation": "Shares strong relief with the target, but has much more photographic surface treatment, less drawn contouring and unacceptable geographic drift.",
+    "review_limit": "One unreplicated observation; warm-color association is a hypothesis, not a causal conclusion."
+  },
+  "S13": {
+    "note": "Compared with both controls, this sample has stronger three-dimensional photographic relief, enlarged framing and literal white-box/grey-axis guide residue.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 4,
+    "photo_texture_0_4": 3,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "uncertain",
+    "outside_control_range": [
+      "linework below control score 1",
+      "modeled shading above control range 2–3",
+      "photo texture above control score 1"
+    ],
+    "material_changes": "Deeply shaded granular rock and rounded realistic canopy masses over a dark blue sea.",
+    "recurring_baseline_defects": [
+      "Visible biome guide boundaries",
+      "Cavern information interpreted as aboveground colored relief"
+    ],
+    "new_geometry_changes": [
+      "Continent enlarged within the frame",
+      "Grey ridge axis and a white rectangular box remain over the highland/lake",
+      "Central cavern area becomes a prominent raised/rimmed landform"
+    ],
+    "target_relation": "Too photographically textured and heavily extruded relative to target L2/M3/P1; the source phrase has not established the desired illustrated rendering.",
+    "review_limit": "One unreplicated observation, not proof that shaded-rock wording causes this treatment."
+  },
+  "S14": {
+    "note": "Compared with both controls, this sample is dramatically darker and night-like, with near-black water/land and strongly shadowed photographic relief.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 3,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "uncertain",
+    "outside_control_range": [
+      "linework below control score 1",
+      "photo texture above control score 1"
+    ],
+    "material_changes": "Near-black ocean and dark brown/grey terrain with isolated bright snow/rock edges; much lower overall exposure.",
+    "recurring_baseline_defects": [
+      "Purple surface guide region remains visible"
+    ],
+    "new_geometry_changes": [
+      "Northwestern lake becomes a much larger rounded highland void",
+      "Low exposure obscures site interpretation and parts of the river network"
+    ],
+    "target_relation": "Much darker and more photographic than the target. Its large exposure shift is important despite modeled-shading score remaining inside the control range.",
+    "review_limit": "One unreplicated observation; the three numeric axes do not fully describe exposure or palette."
+  },
+  "S15": {
+    "note": "Compared with both controls, this sample has stronger drawn contours, cool sculpted shadows and less photographic texture, while retaining the purple surface patch.",
+    "linework_0_4": 2,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 0,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "uncertain",
+    "outside_control_range": [
+      "linework above control score 1",
+      "photo texture below control score 1"
+    ],
+    "material_changes": "Muted green woodland, pale cream rock and blue-grey relief shadows with line-defined terrace bands.",
+    "recurring_baseline_defects": [
+      "Cavern guide information remains an aboveground purple patch with surface openings/water"
+    ],
+    "new_geometry_changes": [
+      "Additional angular terrace formations and mountain relief differ; no comparably large new coast/zoom shift is evident"
+    ],
+    "target_relation": "Closest in this batch on linework and modeled shading to target 2/3/1, but palette remains more muted and geography is not production-ready. This is a provisional comparison, not an adopted style.",
+    "review_limit": "One unreplicated observation; possible cool-shadow association requires confirmation."
+  },
+  "S17": {
+    "note": "Compared with both controls, this sample remains within their style-score range, with muted grey/green/cream terrain and rust-colored volcanic accents.",
+    "linework_0_4": 1,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 1,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "outside_control_range": [],
+    "rating_method": "Assistant-assigned qualitative ordinal ratings, not instrument measurements.",
+    "material_changes": "Pale granular rock relief, low-contrast woodland texture and localized reddish volcanic surfaces.",
+    "recurring_baseline_defects": [
+      "Rectangular biome guide residue",
+      "Purple cavern area still represented as a surface cavity"
+    ],
+    "new_geometry_changes": [
+      "New northeastern inlet and branching river channels",
+      "The central-eastern settlement glyph is larger than the 1–4-pixel limit"
+    ],
+    "target_relation": "Same modeled-shading/photo scores as target 2/3/1 but weaker selective linework and less warm/cool painted color separation; these numeric similarities do not establish a style match.",
+    "review_limit": "One unreplicated sample; no clear style outlier relative to the two controls, and no causal claim about restrained-colors wording."
+  },
+  "S18": {
+    "note": "Compared with both controls, this sample has denser beaded canopy texture and little ink linework, but an enlarged lake and square site patch.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 2,
+    "photo_texture_0_4": 2,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "outside_control_range": [
+      "linework below control score 1",
+      "photo texture above control score 1"
+    ],
+    "rating_method": "Assistant-assigned qualitative ordinal ratings, not instrument measurements.",
+    "material_changes": "Individually rounded green canopy masses, pale granular stone and softer coastal color transitions.",
+    "recurring_baseline_defects": [
+      "Rectangular region residue",
+      "Cavern guide information still appears as purple surface discoloration/fissures"
+    ],
+    "new_geometry_changes": [
+      "Northwestern lake footprint is enlarged relative to both controls",
+      "A conspicuous square patch at the eastern site is far larger than the 1–4-pixel settlement limit"
+    ],
+    "target_relation": "Forest surface detail is visible, but linework and sculpted painted shading are weaker than target L2/M3/P1, while photographic texture is greater.",
+    "review_limit": "One unreplicated sample; denser forest texture is an observation, not a confirmed phrase effect."
+  },
+  "S19": {
+    "note": "Compared with both controls, this sample has more visibly mixed rounded crowns and conifers, alongside a large white northwestern area and oversized settlements.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 2,
+    "photo_texture_0_4": 2,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "outside_control_range": [
+      "linework below control score 1",
+      "photo texture above control score 1"
+    ],
+    "rating_method": "Assistant-assigned qualitative ordinal ratings, not instrument measurements.",
+    "material_changes": "Mixed rounded/pointed tree forms and varied green/ochre crown colors; low-contrast grey highland relief.",
+    "recurring_baseline_defects": [
+      "Visible purple rectangular guide patch with surface openings"
+    ],
+    "new_geometry_changes": [
+      "Large white lake/highland area changes the northwestern rendering beyond either control",
+      "Eastern and southeastern settlement clusters exceed the 1–4-pixel limit"
+    ],
+    "target_relation": "Shows tree-form variety but remains less inked, less sculpted and more photographically textured than the fixed target; color/shape variety alone is not a style match.",
+    "review_limit": "One unreplicated sample; vegetation-word causality is not established."
+  },
+  "S20": {
+    "note": "Compared with both controls, this sample has a paler, softer coastal treatment but a prominent new branching chasm extending south of the purple patch.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 1,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "outside_control_range": [
+      "linework below control score 1"
+    ],
+    "rating_method": "Assistant-assigned qualitative ordinal ratings, not instrument measurements.",
+    "material_changes": "Pale low-contrast plains and a soft blue coastal halo coexist with sharply shaded grey ridges.",
+    "recurring_baseline_defects": [
+      "Rectangular biome/highland guide residue",
+      "Purple cavern information rendered on the surface"
+    ],
+    "new_geometry_changes": [
+      "Deep branching surface fissure/chasm spreads far south of the central guide patch",
+      "Northeastern ridge/river elaboration differs from the controls",
+      "Visible small settlement clusters exceed the 1–4-pixel limit"
+    ],
+    "target_relation": "Shading/photo scores match target 3/1 but selective ink is absent and palette/terrain treatment differs; the new chasm independently rules out production adoption.",
+    "review_limit": "One unreplicated sample; coastal softness may overlap ordinary control variation and is not yet attributable to the phrase."
+  },
+  "S21": {
+    "note": "Compared with both controls, this sample retains plainly visible highland/eastern/purple guide rectangles; their removal is not demonstrated here.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 1,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "outside_control_range": [
+      "linework below control score 1"
+    ],
+    "rating_method": "Assistant-assigned qualitative ordinal ratings, not instrument measurements.",
+    "material_changes": "Softly textured woodland, strongly shaded grey relief and a dark blue ocean panel.",
+    "recurring_baseline_defects": [
+      "Grey/highland rectangular boundary remains visible",
+      "Yellow/eastern rectangular color boundary remains visible",
+      "Purple cavern guide rectangle remains visible and is interpreted as a surface lake/region"
+    ],
+    "new_geometry_changes": [
+      "Large hard-edged rectangular ocean panel inside the canvas creates a new forbidden frame/inset appearance",
+      "New central surface lake and altered southern river outlet",
+      "Eastern square site patch exceeds the 1–4-pixel limit"
+    ],
+    "target_relation": "Modeled-shading/photo scores resemble target 3/1, but selective ink and integrated color transitions do not; the source-guide rectangles remain a clear obstacle.",
+    "review_limit": "One unreplicated sample; this condition did not solve the rectangle problem in this image, not proof that the phrase can never help."
+  },
+  "S22": {
+    "note": "Compared with both controls, this sample has more conspicuous textured blue water and white coastal strokes, but a new branching southern chasm.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 2,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "fail",
+    "outside_control_range": [
+      "linework below control score 1",
+      "photo texture above control score 1"
+    ],
+    "rating_method": "Assistant-assigned qualitative ordinal ratings, not instrument measurements.",
+    "material_changes": "Blue sea gradients with fine wave-like/white coastal strokes, dense conifers and sharply shaded grey/snowy rock.",
+    "recurring_baseline_defects": [
+      "Purple rectangular cavern guide patch still appears on the surface"
+    ],
+    "new_geometry_changes": [
+      "Deep branching black surface chasm extends well south of the central guide patch",
+      "Northwestern lake and eastern river/terrace treatment differ from controls",
+      "Eastern square site marker exceeds the 1–4-pixel limit"
+    ],
+    "target_relation": "Water gains visible treatment, but total rendering remains less inked and more photographic than target L2/M3/P1; major drift prevents production adoption.",
+    "review_limit": "One unreplicated sample; visible water changes cannot yet be attributed confidently to the phrase."
+  },
+  "S23": {
+    "note": "Compared with both controls, this sample is markedly softer and less finely textured, with blended region edges but persistent purple surface blight and a new southeast delta.",
+    "linework_0_4": 0,
+    "modeled_shading_0_4": 2,
+    "photo_texture_0_4": 0,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "uncertain",
+    "outside_control_range": [
+      "linework below control score 1",
+      "photo texture below control score 1"
+    ],
+    "rating_method": "Assistant-assigned qualitative ordinal ratings, not instrument measurements.",
+    "material_changes": "Soft low-contrast painted washes, smooth blue water and broad canopy masses; less crisp surface detail than either control.",
+    "recurring_baseline_defects": [
+      "Cavern guide information still becomes purple surface fissures/blight",
+      "A literal grey ridge-axis stroke remains visible"
+    ],
+    "new_geometry_changes": [
+      "New southeast distributary/delta branches are not in the fixed wireframe",
+      "Purple surface region spreads beyond the guide patch",
+      "Eastern volcanic details include new visible smoke plumes"
+    ],
+    "target_relation": "Reduces photographic texture but also loses the target's selective ink and crisp sculpted detail; softness alone does not match the chosen reference.",
+    "review_limit": "One unreplicated sample; partial edge blending and lower detail are observations, not confirmed softly-painted effects."
+  }
+}

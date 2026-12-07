@@ -1,0 +1,79 @@
+[
+  [
+    "A1",
+    "Eagle's Nest",
+    26,
+    17,
+    "Terraced mountain trading hub in the upper left."
+  ],
+  [
+    "A2",
+    "Talon Outpost",
+    40,
+    26,
+    "Small waystation below the mountain town."
+  ],
+  [
+    "A3",
+    "Main T-junction",
+    53,
+    30,
+    "North road meets the east-west road."
+  ],
+  [
+    "B1",
+    "Vey western upper building",
+    25.5,
+    38,
+    "Western upper residence of Vey's Fortress on the wooded high shelf."
+  ],
+  [
+    "B2",
+    "Vey eastern upper building",
+    37,
+    39.5,
+    "Eastern upper work house of Vey's Fortress on the same high shelf."
+  ],
+  [
+    "B3",
+    "Elen-Solaar valley",
+    78,
+    47,
+    "Ancient elven remains in the lower eastern forested valley."
+  ],
+  [
+    "C1",
+    "Elven Highland Meadow",
+    76,
+    71,
+    "Small flowered clearing above the Harrowed entrance."
+  ],
+  [
+    "C2",
+    "West Ravine Gate",
+    63.5,
+    76.5,
+    "Western meadow-side gate, separate from the eastern entrance."
+  ],
+  [
+    "C3",
+    "Eastern Harrowed entrance",
+    72,
+    78,
+    "Gate below the eastern cliffs leading into the blighted margin."
+  ],
+  [
+    "D1",
+    "Western swamp and wet woods",
+    30,
+    83,
+    "Wet country leading toward the distant western forest."
+  ],
+  [
+    "D2",
+    "Harrowed Lands / Verge",
+    79,
+    91,
+    "Eastern blighted tract continuing beyond the local map."
+  ]
+]

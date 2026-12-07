@@ -1,0 +1,24 @@
+# Owner instructions for Severed Valleys map work
+
+- Preserve every map version. Never overwrite or delete an existing map unless the owner explicitly requests it.
+- Default delivery is native landscape 4K, 5056 x 3392. Previews are smaller copies, never the master.
+- No frame, north star, compass, text, labels, title or scale bar in clean continent artwork.
+- The approved painted finish is `talon-try-1-no-border.png`. The successful earlier improvement example is `the-vael-continent-landscape-v3-improved-test.png`.
+- Use TWO PAINTING PASSES. First establish the correct geography/composition at continent scale. Then resubmit that actual rendered image to Vertex at landscape 4K with the owner's exact improvement prompt:
+
+  `no frame, no north star, no text or labels, keep everything in the image the same but improve it.`
+
+- Finished-map full-resolution refinement must submit the actual native PNG bytes without thumbnailing or JPEG recompression, using the same improvement method as the liked Nacre Crown result. Save a new 5056 x 3392 version, preserving the finished source and its geography; do not regenerate a new layout.
+- Current style-matching correction: only Nacre Crown needs a LIGHT illustrative adjustment because its photorealistic finish is too far from The Vael's visible line drawing. The owner explicitly says no huge shift. Retain Nacre's color, terrain, detail and shading; introduce restrained fine linework and slightly more painted microtexture. The Vael, Avarra and Serevain are otherwise fine and stay as finished. Preserve the photorealistic Nacre as a separate version.
+- The second pass is required. A detailed prompt and a style reference alone are not a substitute. Compare the final color, modeling and detail with the approved Vael painting.
+- The improvement pass must not invent new geography or landmarks. Check for extra cave mouths, duplicated sites, restored deltas/farmland and enlarged icons; correct such additions before treating the image as final. Preserve the actual requested site count and positions.
+- Settlements must be tiny at continent scale. Do not enlarge towns, individual buildings, gates or towers for readability. Put the extra detail into terrain, stone, coast, forest and water. Use keys to find small locations.
+- Design terrain for RPG play: connected walkable country, reachable sites and meaningful overland routes. Do not fill usable coastal regions with decorative micro-islands, marsh mazes or countless water barriers. Keep deliberately approved central island divisions; extensive new island/delta terrain requires an explicit design reason and appropriate drainage/topography.
+- Avarra southeast correction: replace the entire fragmented southeastern delta/coast and eastern marsh maze with connected wild hilly coastal country. Preserve the approved central islands, main channels, rest of the continent, framing and rich color. Include small accessible cave entrance, ruins, bone yard and cemetery within those hills. No immense landmark icons; keep site scale continental. This supersedes earlier southeast-delta instructions and generation guides.
+- Color must have meaningful hue variation across vegetation, geology and water. The owner rejected the muted/monochrome earth-color treatment of Avarra. Do not impose an olive/brown earth-tone wash. The current Avarra redo is a fresh painting from the wireframe, followed by the exact improvement pass.
+- The Nacre Crown's current map must be wild high-fantasy terrain. Remove all farmland, orderly orchards, crop rows and artificial agricultural terraces from its artwork; replace them with natural woodland, meadows, heath and rock. Preserve the continent's shape and major geography, use richer varied color, then improve the actual revised image. This supersedes cultivated-terrain instructions for this Nacre map.
+- Fresh map geometry comes from the established continent wireframes and location guides. Painted references supply style; they do not replace the wireframe's geometry. For an edit/refinement, use the actual selected map as the edit target.
+- The owner wants closer framing and less excess ocean on the current refined continent versions, while keeping the entire shoreline visible.
+- Add map keys with PYTHON OVERLAYS only: tiny circles with A1, A2, etc.; separate transparent PNG layers and keyed copies; clean master pixels remain unchanged. Supply a location list organized by continent and key. Never ask Vertex to draw these keys.
+- Draft lore and map records stay under `C:\temp-new-content`. Do not ingest into the Lore Catalog until explicitly instructed.
+- Current owner instruction: continue until the goal is finished. Retry transient empty/429 Vertex failures sequentially with bounded backoff rather than stopping for permission. Keep updates brief. Do not silently change the Vertex model or art method.

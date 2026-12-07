@@ -1,0 +1,732 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "map": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "purpose": {
+          "enum": [
+            "world",
+            "regional",
+            "adventure",
+            "settlement",
+            "tactical",
+            "survey",
+            "ornamental"
+          ]
+        },
+        "scale_tier": {
+          "enum": [
+            "landmass",
+            "regional",
+            "local"
+          ]
+        },
+        "frame": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "width": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "height": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            },
+            "units": {
+              "enum": [
+                "schematic",
+                "feet",
+                "meters",
+                "miles",
+                "kilometers"
+              ]
+            }
+          },
+          "required": [
+            "width",
+            "height",
+            "units"
+          ]
+        },
+        "extent": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "mode": {
+              "enum": [
+                "full_landmass",
+                "crop"
+              ]
+            },
+            "edges": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "north": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4000
+                },
+                "east": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4000
+                },
+                "south": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4000
+                },
+                "west": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4000
+                }
+              },
+              "required": [
+                "north",
+                "east",
+                "south",
+                "west"
+              ]
+            }
+          },
+          "required": [
+            "mode"
+          ],
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "mode": {
+                    "const": "crop"
+                  }
+                },
+                "required": [
+                  "mode"
+                ]
+              },
+              "then": {
+                "required": [
+                  "edges"
+                ]
+              }
+            },
+            {
+              "if": {
+                "properties": {
+                  "mode": {
+                    "const": "full_landmass"
+                  }
+                },
+                "required": [
+                  "mode"
+                ]
+              },
+              "then": {
+                "not": {
+                  "required": [
+                    "edges"
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        "background_profile_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+        }
+      },
+      "required": [
+        "name",
+        "purpose",
+        "scale_tier",
+        "frame",
+        "extent",
+        "background_profile_id"
+      ]
+    },
+    "geometry": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "features": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+              },
+              "kind": {
+                "enum": [
+                  "land",
+                  "terrain",
+                  "biome",
+                  "water",
+                  "ridge",
+                  "cliff",
+                  "river",
+                  "road",
+                  "path",
+                  "site",
+                  "room",
+                  "building",
+                  "entrance",
+                  "junction",
+                  "bridge",
+                  "barrier"
+                ]
+              },
+              "geometry": {
+                "$ref": "#/$defs/geometry"
+              },
+              "profile_id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4000
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4000
+              },
+              "physical_support": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4000
+              },
+              "importance": {
+                "enum": [
+                  "common",
+                  "regional",
+                  "rare"
+                ]
+              },
+              "elevation": {
+                "type": "number"
+              },
+              "width": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            },
+            "required": [
+              "id",
+              "kind",
+              "geometry"
+            ],
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "enum": [
+                        "land",
+                        "terrain",
+                        "biome",
+                        "water",
+                        "room",
+                        "building"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "kind"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "geometry": {
+                      "properties": {
+                        "type": {
+                          "const": "polygon"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "enum": [
+                        "ridge",
+                        "cliff",
+                        "river",
+                        "road",
+                        "path",
+                        "barrier"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "kind"
+                  ]
+                },
+                "then": {
+                  "properties": {
+                    "geometry": {
+                      "properties": {
+                        "type": {
+                          "const": "polyline"
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "enum": [
+                        "terrain",
+                        "biome",
+                        "water",
+                        "land"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "kind"
+                  ]
+                },
+                "then": {
+                  "required": [
+                    "profile_id"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "enum": [
+                        "site",
+                        "room",
+                        "building"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "kind"
+                  ]
+                },
+                "then": {
+                  "required": [
+                    "name",
+                    "description"
+                  ]
+                }
+              }
+            ]
+          },
+          "minItems": 1
+        },
+        "connections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+              },
+              "from": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4000
+              },
+              "to": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4000
+              },
+              "via": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+              },
+              "kind": {
+                "enum": [
+                  "access",
+                  "drainage"
+                ]
+              },
+              "directed": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "from",
+              "to",
+              "via",
+              "kind",
+              "directed"
+            ]
+          }
+        },
+        "constraints": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "type": {
+                "enum": [
+                  "contains",
+                  "disjoint",
+                  "north_of",
+                  "connected",
+                  "min_distance",
+                  "min_width",
+                  "downhill"
+                ]
+              },
+              "a": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+              },
+              "b": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+              },
+              "value": {
+                "type": "number",
+                "minimum": 0
+              }
+            },
+            "required": [
+              "type",
+              "a"
+            ],
+            "allOf": [
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "enum": [
+                        "contains",
+                        "disjoint",
+                        "north_of",
+                        "connected",
+                        "min_distance",
+                        "downhill"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "type"
+                  ]
+                },
+                "then": {
+                  "required": [
+                    "b"
+                  ]
+                }
+              },
+              {
+                "if": {
+                  "properties": {
+                    "type": {
+                      "enum": [
+                        "min_distance",
+                        "min_width"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "type"
+                  ]
+                },
+                "then": {
+                  "required": [
+                    "value"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        "profile_definitions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4000
+              },
+              "environment": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "geologicalSubstrate": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  },
+                  "hydrologicBehavior": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  },
+                  "climateEnergyBalance": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  },
+                  "biologicalStructure": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  },
+                  "faunalCapacity": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  },
+                  "resourcesGeochemistry": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  },
+                  "stabilityAndEcotones": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  }
+                },
+                "required": [
+                  "geologicalSubstrate",
+                  "hydrologicBehavior",
+                  "climateEnergyBalance",
+                  "biologicalStructure",
+                  "faunalCapacity",
+                  "resourcesGeochemistry",
+                  "stabilityAndEcotones"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "description",
+              "environment"
+            ]
+          }
+        },
+        "crossings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "a": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+              },
+              "b": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+              },
+              "at": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "mode": {
+                "enum": [
+                  "junction",
+                  "bridge",
+                  "overpass",
+                  "blocked"
+                ]
+              }
+            },
+            "required": [
+              "a",
+              "b",
+              "at",
+              "mode"
+            ]
+          }
+        }
+      },
+      "required": [
+        "features",
+        "connections",
+        "constraints"
+      ]
+    },
+    "presentation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "style_id": {
+          "enum": [
+            "general_pictorial_regional",
+            "adventure_enhanced_landmark",
+            "illustrated_top_down",
+            "satellite_regional",
+            "survey_plate",
+            "ultima_fantasy"
+          ]
+        },
+        "landmark_prominence": {
+          "enum": [
+            "geographic",
+            "enhanced",
+            "adventure"
+          ]
+        },
+        "view": {
+          "enum": [
+            "plan",
+            "pictorial"
+          ]
+        },
+        "reference_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+        }
+      },
+      "required": [
+        "style_id",
+        "landmark_prominence",
+        "view"
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "map",
+    "geometry",
+    "presentation"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agromancy:map-job:1",
+  "title": "Map job specification",
+  "$defs": {
+    "geometry": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "point"
+            },
+            "position": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          },
+          "required": [
+            "type",
+            "position"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "polyline"
+            },
+            "points": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "minItems": 2
+            }
+          },
+          "required": [
+            "type",
+            "points"
+          ]
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "type": {
+              "const": "polygon"
+            },
+            "outer": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "minItems": 3
+            },
+            "holes": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 2,
+                  "maxItems": 2
+                },
+                "minItems": 3
+              }
+            }
+          },
+          "required": [
+            "type",
+            "outer"
+          ]
+        }
+      ]
+    }
+  }
+}

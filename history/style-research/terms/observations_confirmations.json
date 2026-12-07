@@ -1,0 +1,24 @@
+{
+  "R01": {
+    "condition_label": "subtle fine ink \u2014 repeat",
+    "note": "Dominant ink hatching and flat washes repeat the first sample. Independent blind-style review rated both ink outputs 4/1/0.",
+    "linework_0_4": 4,
+    "modeled_shading_0_4": 1,
+    "photo_texture_0_4": 0,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "uncertain",
+    "repeat_consistent_yes_no_uncertain": "yes \u2014 two-sample direction only",
+    "review_limit": "Independent reviewer; compare within-reviewer controls in repeat_findings.json, not as instrument measurements."
+  },
+  "R02": {
+    "condition_label": "high-angle \u2014 repeat",
+    "note": "Illustrated outlined mountains and textured trees replace the first sample\u2019s photographic terrain. Photorealistic direction did not repeat.",
+    "linework_0_4": 3,
+    "modeled_shading_0_4": 3,
+    "photo_texture_0_4": 1,
+    "geography_pass_fail": "fail",
+    "site_scale_pass_fail": "uncertain",
+    "repeat_consistent_yes_no_uncertain": "no \u2014 photographic direction reversed",
+    "review_limit": "Independent reviewer; compare within-reviewer controls in repeat_findings.json."
+  }
+}
