@@ -766,6 +766,123 @@
         }
       ],
       "geometry_refs": []
+    },
+    {
+      "id": "sv:the-vael:eagles-nest",
+      "name": "Eagle's Nest",
+      "short_description": "Eastern mountain terrace region of The Vael centered on Eagle's Nest, its outposts (Talon Outpost, Talon Cloudhook), Needlewash Gorge, and Vey's Overlook.",
+      "parent_id": "sv:the-vael",
+      "metadata_status": "curated",
+      "biome_status": "partial",
+      "source_refs": [
+        {
+          "path": "locations/location_register.json",
+          "pointer": "/hubs/0",
+          "note": "Owner-confirmed Eagle's Nest regional scope under The Vael."
+        },
+        {
+          "path": "sources/the-vael/regional-geography.md",
+          "pointer": null,
+          "note": "Eastern Alpine district centered on Eagle's Nest."
+        }
+      ],
+      "geometry_refs": []
+    },
+    {
+      "id": "sv:the-vael:alpine:reality-pin-peak",
+      "name": "Reality Pin Peak",
+      "short_description": "Named northern Alpine area noted in historical survey plates (distinct from The Abyssal Peak); locations, lore, biomes, and reference images not yet defined.",
+      "parent_id": "sv:the-vael:region_0",
+      "metadata_status": "declared_only",
+      "biome_status": "unknown",
+      "source_refs": [
+        {
+          "path": "sources/the-vael/regional-geography.md",
+          "pointer": null,
+          "note": "Named northern Alpine area noted from historical survey plates; details remain open."
+        }
+      ],
+      "geometry_refs": []
+    },
+    {
+      "id": "sv:the-vael:alpine:crimson-fissure",
+      "name": "Crimson Fissure",
+      "short_description": "Named northern Alpine area noted in historical survey plates (distinct from The False Cathedral); locations, lore, biomes, and reference images not yet defined.",
+      "parent_id": "sv:the-vael:region_0",
+      "metadata_status": "declared_only",
+      "biome_status": "unknown",
+      "source_refs": [
+        {
+          "path": "sources/the-vael/regional-geography.md",
+          "pointer": null,
+          "note": "Named northern Alpine area noted from historical survey plates; details remain open."
+        }
+      ],
+      "geometry_refs": []
+    },
+    {
+      "id": "sv:the-vael:alpine:glacial-stream",
+      "name": "Glacial Stream",
+      "short_description": "Named northern Alpine area noted in historical survey plates; locations, lore, biomes, and reference images not yet defined.",
+      "parent_id": "sv:the-vael:region_0",
+      "metadata_status": "declared_only",
+      "biome_status": "unknown",
+      "source_refs": [
+        {
+          "path": "sources/the-vael/regional-geography.md",
+          "pointer": null,
+          "note": "Named northern Alpine area noted from historical survey plates; details remain open."
+        }
+      ],
+      "geometry_refs": []
+    },
+    {
+      "id": "sv:the-vael:alpine:ash-vaults",
+      "name": "Ash Vaults",
+      "short_description": "Named northern Alpine area noted in historical survey plates (distinct from adventure interiors); locations, lore, biomes, and reference images not yet defined.",
+      "parent_id": "sv:the-vael:region_0",
+      "metadata_status": "declared_only",
+      "biome_status": "unknown",
+      "source_refs": [
+        {
+          "path": "sources/the-vael/regional-geography.md",
+          "pointer": null,
+          "note": "Named northern Alpine area noted from historical survey plates; details remain open."
+        }
+      ],
+      "geometry_refs": []
+    },
+    {
+      "id": "sv:noreval",
+      "name": "Noreval — The Unlit North",
+      "short_description": "Separate northern continent linked from northern Alpine on The Vael by a hidden land bridge omitted from The Vael continent map; playable cold frontier with restrained ice. Detailed lore, biomes, locations, and reference images not yet defined.",
+      "parent_id": null,
+      "metadata_status": "declared_only",
+      "biome_status": "unknown",
+      "source_refs": [
+        {
+          "path": "sources/noreval/README.md",
+          "pointer": null,
+          "note": "Placeholder registration for Noreval — The Unlit North and The Frost-Neck."
+        }
+      ],
+      "geometry_refs": []
+    },
+    {
+      "id": "sv:noreval:frost-neck",
+      "name": "The Frost-Neck",
+      "short_description": "Southern sub-arctic belt of Noreval — The Unlit North along the hidden northern land bridge from The Vael; restrained ice for playability. Detailed lore, biomes, locations, and reference images not yet defined.",
+      "parent_id": "sv:noreval",
+      "metadata_status": "declared_only",
+      "biome_status": "unknown",
+      "source_refs": [
+        {
+          "path": "sources/noreval/README.md",
+          "pointer": null,
+          "note": "Placeholder registration for Noreval — The Unlit North and The Frost-Neck."
+        }
+      ],
+      "geometry_refs": []
     }
   ],
   "biomes": [
@@ -6439,13 +6556,130 @@
           "note": "Vey's Overlook — LM001"
         }
       ]
+    },
+    {
+      "region_id": "sv:the-vael:eagles-nest",
+      "biome_id": "sv:preset.severed_valleys.eagles_alpine",
+      "basis": "approved_preset",
+      "coverage": "local_allowed",
+      "area_refs": [],
+      "source_refs": [
+        {
+          "path": "locations/location_register.json",
+          "pointer": "/hubs/0/canonical_record",
+          "note": "Explicit source-specific rendering description, not inherited from an unrelated parent landscape."
+        }
+      ]
+    },
+    {
+      "region_id": "sv:the-vael:eagles-nest",
+      "biome_id": "sv:preset.severed_valleys.talon_shelf",
+      "basis": "approved_preset",
+      "coverage": "local_allowed",
+      "area_refs": [],
+      "source_refs": [
+        {
+          "path": "locations/location_register.json",
+          "pointer": "/small_places/0/canonical_record",
+          "note": "Explicit source-specific rendering description, not inherited from an unrelated parent landscape."
+        }
+      ]
+    },
+    {
+      "region_id": "sv:the-vael:eagles-nest",
+      "biome_id": "sv:the-vael:local.alpine",
+      "basis": "approved_preset",
+      "coverage": "local_allowed",
+      "area_refs": [],
+      "source_refs": [
+        {
+          "path": "locations/location_register.json",
+          "pointer": "/small_places/4",
+          "note": "Current source identity, position and local description."
+        }
+      ]
+    },
+    {
+      "region_id": "sv:the-vael:eagles-nest",
+      "biome_id": "sv:landmark.LM001:biome",
+      "basis": "approved_preset",
+      "coverage": "local_allowed",
+      "area_refs": [],
+      "source_refs": [
+        {
+          "path": "locations/landmark_register.json",
+          "pointer": "/landmarks/0",
+          "note": "Owner-authorized landmark designation and public environment."
+        },
+        {
+          "path": "sources/the-vael/landmarks.md",
+          "pointer": null,
+          "note": "Vey's Overlook — LM001"
+        }
+      ]
+    },
+    {
+      "region_id": "sv:the-vael:eagles-nest",
+      "biome_id": "sv:preset.severed_valleys.needlewash",
+      "basis": "approved_preset",
+      "coverage": "local_allowed",
+      "area_refs": [],
+      "source_refs": [
+        {
+          "path": "locations/landmark_register.json",
+          "pointer": "/landmarks/2/canonical_record",
+          "note": "Explicit source-specific rendering description, not inherited from an unrelated parent landscape."
+        }
+      ]
+    },
+    {
+      "region_id": "sv:the-vael:region_0",
+      "biome_id": "sv:the-vael:local.alpine",
+      "basis": "approved_preset",
+      "coverage": "local_allowed",
+      "area_refs": [],
+      "source_refs": [
+        {
+          "path": "locations/location_register.json",
+          "pointer": "/small_places/21",
+          "note": "Current source identity, position and local description."
+        }
+      ]
+    },
+    {
+      "region_id": "sv:the-vael:region_0",
+      "biome_id": "sv:the-vael:local.ghost",
+      "basis": "approved_preset",
+      "coverage": "local_allowed",
+      "area_refs": [],
+      "source_refs": [
+        {
+          "path": "locations/location_register.json",
+          "pointer": "/small_places/25",
+          "note": "Current source identity, position and local description."
+        }
+      ]
+    },
+    {
+      "region_id": "sv:the-vael:region_0",
+      "biome_id": "sv:the-vael:local.woodland",
+      "basis": "approved_preset",
+      "coverage": "local_allowed",
+      "area_refs": [],
+      "source_refs": [
+        {
+          "path": "locations/location_register.json",
+          "pointer": "/small_places/27",
+          "note": "Current source identity, position and local description."
+        }
+      ]
     }
   ],
   "locations": [
     {
       "id": "sv:H1",
       "source_key": "H1",
-      "region_id": "sv:the-vael:region_0",
+      "region_id": "sv:the-vael:eagles-nest",
       "name": "Eagle's Nest",
       "short_description": "The Vael; the existing six districts on elven terraces. Preserve the mapped town's scale.",
       "metadata_status": "curated",
@@ -6606,7 +6840,7 @@
     {
       "id": "sv:S001",
       "source_key": "S001",
-      "region_id": "sv:the-vael:region_0",
+      "region_id": "sv:the-vael:eagles-nest",
       "name": "Talon Outpost",
       "short_description": "The existing inn, guardhouse, forge, and stalls support Eagle's Nest's mountain road.",
       "metadata_status": "curated",
@@ -6707,7 +6941,7 @@
     {
       "id": "sv:S005",
       "source_key": "S005",
-      "region_id": "sv:the-vael",
+      "region_id": "sv:the-vael:eagles-nest",
       "name": "Talon Cloudhook",
       "short_description": "One hoist frame and a keeper's hut receive freight too awkward for icy roads.",
       "metadata_status": "curated",
@@ -6731,7 +6965,7 @@
     {
       "id": "sv:S006",
       "source_key": "S006",
-      "region_id": "sv:the-vael",
+      "region_id": "sv:the-vael:eagles-nest",
       "name": "The Empty Eagle Roost",
       "short_description": "Two nest platforms above a shepherd's shelter once hosted trained mountain eagles.",
       "metadata_status": "curated",
@@ -6755,7 +6989,7 @@
     {
       "id": "sv:S007",
       "source_key": "S007",
-      "region_id": "sv:the-vael",
+      "region_id": "sv:the-vael:eagles-nest",
       "name": "The Snowglass Chapel",
       "short_description": "A single dragonborn household maintains a glazed wayside chapel inherited through a marriage into the mountain community.",
       "metadata_status": "curated",
@@ -6779,7 +7013,7 @@
     {
       "id": "sv:S008",
       "source_key": "S008",
-      "region_id": "sv:the-vael",
+      "region_id": "sv:the-vael:eagles-nest",
       "name": "The Third Hearth",
       "short_description": "Three stone fireplaces and a lean-to mark a goliath winter refuge shared by neighboring travelers.",
       "metadata_status": "curated",
@@ -6803,7 +7037,7 @@
     {
       "id": "sv:S009",
       "source_key": "S009",
-      "region_id": "sv:the-vael",
+      "region_id": "sv:the-vael:eagles-nest",
       "name": "The Crooked Survey Cairn",
       "short_description": "Dwarven terrace surveyors left a measured cairn beside an old road bend to keep drainage off the route.",
       "metadata_status": "curated",
@@ -6923,7 +7157,7 @@
     {
       "id": "sv:S014",
       "source_key": "S014",
-      "region_id": "sv:the-vael",
+      "region_id": "sv:the-vael:eagles-nest",
       "name": "The Bell Without a Tower",
       "short_description": "A fallen bronze bell stands beside a shepherd's stone enclosure, reused as a communal weather signal.",
       "metadata_status": "curated",
@@ -7067,7 +7301,7 @@
     {
       "id": "sv:S020",
       "source_key": "S020",
-      "region_id": "sv:the-vael",
+      "region_id": "sv:the-vael:eagles-nest",
       "name": "The Mender's Cart",
       "short_description": "One covered wagon serves several mountain hamlets with repairs, letters, and household news.",
       "metadata_status": "curated",
@@ -7115,7 +7349,7 @@
     {
       "id": "sv:S022",
       "source_key": "S022",
-      "region_id": "sv:the-vael",
+      "region_id": "sv:the-vael:region_0",
       "name": "Lantern Chain",
       "short_description": "Two sheltered platforms and a mooring cable occupy a reliable bend on the northern Shrouded Switchbacks.",
       "metadata_status": "curated",
@@ -7133,6 +7367,15 @@
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
           "pointer": "/map_specification/geometry/features/53",
           "note": "Current schematic site anchor, not a measured building footprint."
+        }
+      ],
+      "reference_images": [
+        {
+          "path": "references/battlemaps/ref-battlemap-glacial-canyon-walled-road.png",
+          "role": "Lantern Chain steep rocky pass and high ledge art style reference (style only; never layout).",
+          "style_ids": [
+            "illustrated_top_down"
+          ]
         }
       ]
     },
@@ -7226,7 +7469,7 @@
     {
       "id": "sv:S026",
       "source_key": "S026",
-      "region_id": "sv:the-vael",
+      "region_id": "sv:the-vael:region_0",
       "name": "The Last Procession Seat",
       "short_description": "A stone bench and a ruined lamp stand beside a crossing in the northern Ghost Woods.",
       "metadata_status": "curated",
@@ -7244,6 +7487,15 @@
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
           "pointer": "/map_specification/geometry/features/57",
           "note": "Current schematic site anchor, not a measured building footprint."
+        }
+      ],
+      "reference_images": [
+        {
+          "path": "references/battlemaps/ref-battlemap-snow-road-frozen-creek-bluffs.png",
+          "role": "The Last Procession Seat pale-trunk ridge trees and snowy crossing art style reference (style only; never layout).",
+          "style_ids": [
+            "illustrated_top_down"
+          ]
         }
       ]
     },
@@ -7269,12 +7521,21 @@
           "pointer": "/map_specification/geometry/features/58",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
+      ],
+      "reference_images": [
+        {
+          "path": "references/battlemaps/ref-battlemap-snow-cliff-cave-muddy-ruins.png",
+          "role": "The Thaw Room rocky slope foot and cold stone threshold art style reference (style only; never layout).",
+          "style_ids": [
+            "illustrated_top_down"
+          ]
+        }
       ]
     },
     {
       "id": "sv:S028",
       "source_key": "S028",
-      "region_id": "sv:the-vael",
+      "region_id": "sv:the-vael:region_0",
       "name": "The Antler Loom",
       "short_description": "A wood elven family keeps a weaving shelter beside a migratory crossing, making ceremonial cloth that records the herd's passage.",
       "metadata_status": "curated",
@@ -7292,6 +7553,15 @@
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
           "pointer": "/map_specification/geometry/features/59",
           "note": "Current schematic site anchor, not a measured building footprint."
+        }
+      ],
+      "reference_images": [
+        {
+          "path": "references/battlemaps/ref-battlemap-snow-road-cliff-ledge-pass.png",
+          "role": "The Antler Loom cold spruce timberline and migratory pass art style reference (style only; never layout).",
+          "style_ids": [
+            "illustrated_top_down"
+          ]
         }
       ]
     },
@@ -7370,7 +7640,7 @@
     {
       "id": "sv:S032",
       "source_key": "S032",
-      "region_id": "sv:the-vael",
+      "region_id": "sv:the-vael:region_0",
       "name": "The Winter Name Stone",
       "short_description": "One standing stone above a goliath refuge lists people expected before the snows.",
       "metadata_status": "curated",
@@ -7388,6 +7658,15 @@
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
           "pointer": "/map_specification/geometry/features/63",
           "note": "Current schematic site anchor, not a measured building footprint."
+        }
+      ],
+      "reference_images": [
+        {
+          "path": "references/battlemaps/ref-battlemap-snow-tundra-frozen-stream.png",
+          "role": "The Winter Name Stone windswept high snowfield and erratic boulder art style reference (style only; never layout).",
+          "style_ids": [
+            "illustrated_top_down"
+          ]
         }
       ]
     },
@@ -12408,7 +12687,7 @@
     {
       "id": "sv:landmark.LM001",
       "source_key": "LM001",
-      "region_id": "sv:the-vael:region_0",
+      "region_id": "sv:the-vael:eagles-nest",
       "location_id": null,
       "name": "Vey's Overlook",
       "short_description": "A wooded alpine overlook on the high shelf above the lower Elen-Solaar valley, with weathered pale stone and modest surface terraces.",
@@ -12473,7 +12752,7 @@
     {
       "id": "sv:landmark.LM003",
       "source_key": "LM003",
-      "region_id": "sv:the-vael:region_0",
+      "region_id": "sv:the-vael:eagles-nest",
       "location_id": null,
       "name": "Needlewash Gorge",
       "short_description": "A recognized alpine river-cut gorge and crossing bottleneck, connected to the ravine system below Eagle's Nest.",

@@ -13,6 +13,7 @@ This workspace is the local home for world lore, locations, biomes, topography, 
 - World-facing configuration and source precedence: [config/atlas-config.json](config/atlas-config.json)
 - Required Avarra correction: [sources/avarra/southeast-amendment.md](sources/avarra/southeast-amendment.md)
 - Regional geography: [sources/the-vael/regional-geography.md](sources/the-vael/regional-geography.md)
+- Northern Arctic continent placeholder (`Noreval — The Unlit North` & `The Frost-Neck`): [sources/noreval/README.md](sources/noreval/README.md)
 - Recovered legacy-source detail: [alpine cluster source review](docs/regional-cluster-source-review.md), including additional environment descriptions and source-retirement findings.
 - Migration provenance: [manifests/metadata-migration.json](manifests/metadata-migration.json) and [manifests/world-extracts.json](manifests/world-extracts.json)
 

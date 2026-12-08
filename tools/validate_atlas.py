@@ -95,6 +95,21 @@ def main():
     check(world_shapes['the-nacre-crown'].centroid.x>world_shapes['the-vael'].centroid.x,'Nacre no longer offshore east')
     for item in read('manifests/active-world-derivatives.json'):
         check(item['current_sha256']==hashlib.sha256((ROOT/item['destination']).read_bytes()).hexdigest(),item['destination']+': stale current derivation hash')
+    manifest_file=ROOT/'references/manifest.json'
+    if manifest_file.exists():
+        manifest=json.loads(manifest_file.read_text(encoding='utf-8'))
+        for entry in manifest.get('files',[]):
+            ref_path=ROOT/entry['path']
+            check(ref_path.exists(),f'references: missing file {entry["path"]}')
+            if ref_path.exists():
+                check(entry['sha256']==hashlib.sha256(ref_path.read_bytes()).hexdigest(),f'references: stale sha256 for {entry["path"]}')
+    intake_file=ROOT/'metadata/intake-v2.json'
+    if intake_file.exists():
+        intake=json.loads(intake_file.read_text(encoding='utf-8'))
+        for table in ('regions','locations','landmarks'):
+            for row in intake.get(table,[]):
+                for img in row.get('reference_images',[]):
+                    check((ROOT/img['path']).exists(),f'{table}: missing reference_image {img["path"]} on {row["id"]}')
     markdown=[ROOT/'README.md']+list((ROOT/'sources').rglob('*.md'))
     for file in markdown:
         for raw in re.findall(r'\]\(([^)]+)\)',file.read_text(encoding='utf-8')):

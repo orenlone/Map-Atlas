@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "purpose": "Style-only battlemap reference images for Map-Atlas Alpine sites (art style and environment look only; never layout).",
+  "files": [
+    {
+      "path": "references/battlemaps/ref-battlemap-snow-road-cliff-ledge-pass.png",
+      "sha256": "75f90f6f93e63f9d9196815500cbe7957f1b3c2668de0af195659a0668fd9fa0",
+      "bytes": 2968744,
+      "width": 1526,
+      "height": 1024,
+      "role": "Alpine cold pass, snow-dusted spruce timberline, and rock ledge art style reference only (never layout)."
+    },
+    {
+      "path": "references/battlemaps/ref-battlemap-glacial-canyon-walled-road.png",
+      "sha256": "36a39e9544930172ac4c321a7b5985b19e9c9860a4a2b32ba7d32c5e366d24d0",
+      "bytes": 3038501,
+      "width": 1526,
+      "height": 1024,
+      "role": "Steep rocky mountain gorge and narrow alpine pass art style reference only (never layout)."
+    },
+    {
+      "path": "references/battlemaps/ref-battlemap-snow-road-frozen-creek-bluffs.png",
+      "sha256": "1d8474769d1f37858322a2a5e43705af304550f625c426d7cb0ee3538798d301",
+      "bytes": 2847533,
+      "width": 1526,
+      "height": 1024,
+      "role": "Pale-bark ridge woodland, rocky bluff, and frozen headwater crossing art style reference only (never layout)."
+    },
+    {
+      "path": "references/battlemaps/ref-battlemap-snow-tundra-frozen-stream.png",
+      "sha256": "9435ae1644d9c6bc4503809ff733dc0aea54b3a6853d2508b777ea5c96b1a098",
+      "bytes": 2347860,
+      "width": 1526,
+      "height": 1024,
+      "role": "Windswept high snow ground, erratic boulders, and sparse alpine conifer art style reference only (never layout)."
+    },
+    {
+      "path": "references/battlemaps/ref-battlemap-snow-cliff-cave-muddy-ruins.png",
+      "sha256": "1d3dfb63d93d25a3b4681a64d1de50e0cc97743a1df189b9122769ef23ce371a",
+      "bytes": 3151846,
+      "width": 1526,
+      "height": 1024,
+      "role": "Rock slope foot and cold stone threshold art style reference only (never layout)."
+    },
+    {
+      "path": "references/battlemaps/ref-battlemap-dungeon-frosted-stone-vault.png",
+      "sha256": "8de9224314d057167a36a9f57334af951ac5ea02454ac3ecb326622ef7bc7fb0",
+      "bytes": 2187290,
+      "width": 1526,
+      "height": 1024,
+      "role": "Carved subterranean flagstones, stone stairs, and dark unexcavated void art style reference only (never layout)."
+    },
+    {
+      "path": "references/battlemaps/ref-battlemap-cavern-violet-fissure-dais.png",
+      "sha256": "87bce1a610f9e11568df7917a87b6a1d886d553f7e4d8685a50411d7ade64b18",
+      "bytes": 2305896,
+      "width": 1526,
+      "height": 1024,
+      "role": "Excavated stone chamber, rock dais, and subterranean pillar art style reference only (never layout)."
+    },
+    {
+      "path": "references/battlemaps/ref-battlemap-cavern-glacier-ice-tunnel.png",
+      "sha256": "350d72979b85601189a353274a0ea4cd893ce220b166213d2fdba58b73e6d9d9",
+      "bytes": 1330471,
+      "width": 1526,
+      "height": 1024,
+      "role": "Natural rock and ice subterranean cavern art style reference only (never layout)."
+    }
+  ]
+}
