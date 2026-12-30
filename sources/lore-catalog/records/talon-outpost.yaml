@@ -48,6 +48,7 @@ provenance:
   transformations:
   - Created canonical location record for Talon Outpost (formerly Eagle's Nest Outpost / Vael Outpost) per operator ruling.
   - Map-Atlas geographic projection omits private adventure operations from notes; identity and geographic fields are unchanged.
+  - Updated on 2026-12-29 per layout amendment to reflect the T-junction south of Talon Outpost and the east-west regional road connections (public geography only).
   notes: ''
 publication:
   intended_game: None
@@ -67,8 +68,8 @@ geography:
   - name: sub-alpine timberline shelf
     role: primary
     notes: Positioned below the high crags of Mount Vey along the road from Eagle's Nest.
-  access_notes: "Reached from Eagle's Nest via the High Alpine road across Needlewash Gorge; connects eastward past The Crossroads Stone to the front gatehouse of Vey's Fortress (1A-v3)."
-  spatial_notes: "Near Vey's Fortress and the deep valley of Elen-Solaar; hundreds of miles removed from Blackwood Basin."
+  access_notes: "Stands on the north-south mountain road south of Eagle's Nest and a short distance north of the T-junction with the east-west regional road. Westbound from the T-junction (north of Vey's cliff shelf), the road passes three separate southbound turns in order — (1) closest to the T, an inconspicuous dirt track toward concealed east-side cliff approaches (no west-side cave), (2) the public upper-terrace front entrance, and (3) farther west, the rear cargo/service entrance — before crossing the foggy Mistwater wet corridor to just south of Dead Man's Curve. Eastbound crosses living eastern coastal woodland north of Elen-Solaar toward Ilyrath."
+  spatial_notes: "Walled roadside outpost compound (guardhouse/bell tower, The Wayfarer's Rest inn, smithy, merchant stalls, Talon Cloudhook hoist) north of the T-junction on the granite-and-slate eastern Alpine mountainside, northeast of Vey's pale-limestone cliff shelf and the lower Elen-Solaar valley; hundreds of miles east of Blackwood Basin and Ironwood Forest."
 population:
   resident_ids: []
   creature_ids: []

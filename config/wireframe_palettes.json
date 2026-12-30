@@ -698,6 +698,160 @@
       "notes": [
         "Diagram is a local labeled correction guide with hardcoded coordinates; not a continental GIS layer or an API inpainting mask."
       ]
+    },
+    "vael_v3_python": {
+      "renderer": "geography/wireframes/the-vael/render_vael_v3_wireframes.py",
+      "layout": "geography/wireframes/the-vael/vael-v3-layout.json",
+      "output_dimensions": {
+        "annotated": [
+          2200,
+          1400
+        ],
+        "generation": [
+          1800,
+          1200
+        ]
+      },
+      "colors": {
+        "generation_ocean": {
+          "hex": "#D8E8EB",
+          "rgb": [
+            216,
+            232,
+            235
+          ]
+        },
+        "annotated_ocean_box": {
+          "hex": "#D8E8EB",
+          "rgb": [
+            216,
+            232,
+            235
+          ]
+        },
+        "annotated_canvas": {
+          "hex": "#F6F7F3",
+          "rgb": [
+            246,
+            247,
+            243
+          ]
+        },
+        "land_base": {
+          "hex": "#EFE9D8",
+          "rgb": [
+            239,
+            233,
+            216
+          ]
+        },
+        "coast": {
+          "hex": "#355058",
+          "rgb": [
+            53,
+            80,
+            88
+          ]
+        },
+        "ridges": {
+          "hex": "#7D7671",
+          "rgb": [
+            125,
+            118,
+            113
+          ]
+        },
+        "rivers": {
+          "hex": "#3D88B5",
+          "rgb": [
+            61,
+            136,
+            181
+          ]
+        },
+        "roads": {
+          "hex": "#9B6E42",
+          "rgb": [
+            155,
+            110,
+            66
+          ]
+        },
+        "ink_and_sites": {
+          "hex": "#1F343B",
+          "rgb": [
+            31,
+            52,
+            59
+          ]
+        },
+        "landmark_dot": {
+          "hex": "#566E75",
+          "rgb": [
+            86,
+            110,
+            117
+          ]
+        },
+        "annotated_peak_fill": {
+          "hex": "#F3F5F6",
+          "rgb": [
+            243,
+            245,
+            246
+          ]
+        },
+        "annotated_peak_outline": {
+          "hex": "#5E5A56",
+          "rgb": [
+            94,
+            90,
+            86
+          ]
+        }
+      },
+      "symbols": [
+        {
+          "role": "coast",
+          "shape": "closed polygon outline",
+          "color_role": "coast"
+        },
+        {
+          "role": "ridge",
+          "shape": "polyline; triangles on the reference chart",
+          "color_role": "ridges"
+        },
+        {
+          "role": "river",
+          "shape": "solid polyline",
+          "color_role": "rivers"
+        },
+        {
+          "role": "road",
+          "shape": "dashed polyline",
+          "color_role": "roads"
+        },
+        {
+          "role": "hub",
+          "shape": "filled square",
+          "color_role": "ink_and_sites"
+        },
+        {
+          "role": "site",
+          "shape": "filled dot",
+          "color_role": "ink_and_sites"
+        },
+        {
+          "role": "landmark",
+          "shape": "small filled dot",
+          "color_role": "landmark_dot"
+        },
+        {
+          "role": "offshore wreck",
+          "shape": "hollow circle",
+          "color_role": "ink_and_sites"
+        }
+      ]
     }
   },
   "layout_region_colors": [
@@ -705,145 +859,214 @@
       "layout": "geography/layouts/World_Map_Layout.json",
       "regions": [
         {
-          "continent_key": "Vael",
+          "continent_key": "the-vael",
           "continent_name": "The Vael",
-          "region_name": "Northern alpine belt",
-          "kind": null,
-          "label": "Northern alpine belt",
+          "region_name": "Central Living Plains",
+          "kind": "Central living plains",
+          "label": "Central Living Plains",
           "json_pointer": "/continents/0/regions/0/color",
-          "hex": "#E1E5E6",
+          "hex": "#E2D8B0",
           "rgb": [
-            225,
-            229,
-            230
-          ]
-        },
-        {
-          "continent_key": "Vael",
-          "continent_name": "The Vael",
-          "region_name": "Ironwood forest country",
-          "kind": null,
-          "label": "Ironwood forest country",
-          "json_pointer": "/continents/0/regions/1/color",
-          "hex": "#B1C8AE",
-          "rgb": [
-            177,
-            200,
-            174
-          ]
-        },
-        {
-          "continent_key": "Vael",
-          "continent_name": "The Vael",
-          "region_name": "Mistwater wet corridor",
-          "kind": null,
-          "label": "Mistwater wet corridor",
-          "json_pointer": "/continents/0/regions/2/color",
-          "hex": "#B7D4CA",
-          "rgb": [
-            183,
-            212,
-            202
-          ]
-        },
-        {
-          "continent_key": "Vael",
-          "continent_name": "The Vael",
-          "region_name": "Central living plains",
-          "kind": null,
-          "label": "Central living plains",
-          "json_pointer": "/continents/0/regions/3/color",
-          "hex": "#E1D9B3",
-          "rgb": [
-            225,
-            217,
-            179
-          ]
-        },
-        {
-          "continent_key": "Vael",
-          "continent_name": "The Vael",
-          "region_name": "Eastern coastal forest",
-          "kind": null,
-          "label": "Eastern coastal forest",
-          "json_pointer": "/continents/0/regions/4/color",
-          "hex": "#BDD3B7",
-          "rgb": [
-            189,
-            211,
-            183
-          ]
-        },
-        {
-          "continent_key": "Vael",
-          "continent_name": "The Vael",
-          "region_name": "Western basin woodland",
-          "kind": null,
-          "label": "Western basin woodland",
-          "json_pointer": "/continents/0/regions/5/color",
-          "hex": "#C2D0B5",
-          "rgb": [
-            194,
-            208,
-            181
-          ]
-        },
-        {
-          "continent_key": "Vael",
-          "continent_name": "The Vael",
-          "region_name": "Drowned March",
-          "kind": null,
-          "label": "Drowned March",
-          "json_pointer": "/continents/0/regions/6/color",
-          "hex": "#9FC6BD",
-          "rgb": [
-            159,
-            198,
-            189
-          ]
-        },
-        {
-          "continent_key": "Vael",
-          "continent_name": "The Vael",
-          "region_name": "Western wet woods",
-          "kind": null,
-          "label": "Western wet woods",
-          "json_pointer": "/continents/0/regions/7/color",
-          "hex": "#A9CBC0",
-          "rgb": [
-            169,
-            203,
-            192
-          ]
-        },
-        {
-          "continent_key": "Vael",
-          "continent_name": "The Vael",
-          "region_name": "Eastern elven valley",
-          "kind": null,
-          "label": "Eastern elven valley",
-          "json_pointer": "/continents/0/regions/8/color",
-          "hex": "#C3D8BC",
-          "rgb": [
-            195,
+            226,
             216,
+            176
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Western Foothills & Headland",
+          "kind": "Western Foothills & Headland",
+          "label": "Western Foothills & Headland",
+          "json_pointer": "/continents/0/regions/1/color",
+          "hex": "#E6DCBE",
+          "rgb": [
+            230,
+            220,
+            190
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Northern alpine and sub-arctic highlands",
+          "kind": "Alpine",
+          "label": "Northern alpine and sub-arctic highlands",
+          "json_pointer": "/continents/0/regions/2/color",
+          "hex": "#C7C3BC",
+          "rgb": [
+            199,
+            195,
             188
           ]
         },
         {
-          "continent_key": "Vael",
+          "continent_key": "the-vael",
           "continent_name": "The Vael",
-          "region_name": "Harrowed scar",
-          "kind": null,
-          "label": "Harrowed scar",
+          "region_name": "Eastern Coastal Forest",
+          "kind": "Eastern coastal forest",
+          "label": "Eastern Coastal Forest",
+          "json_pointer": "/continents/0/regions/3/color",
+          "hex": "#AAC89F",
+          "rgb": [
+            170,
+            200,
+            159
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Eastern Elven Valley (Elen-Solaar)",
+          "kind": "Eastern elven valley",
+          "label": "Eastern Elven Valley (Elen-Solaar)",
+          "json_pointer": "/continents/0/regions/4/color",
+          "hex": "#C7DAB3",
+          "rgb": [
+            199,
+            218,
+            179
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Ironwood Forest and wooded mountain passes",
+          "kind": "Ironwood forest country",
+          "label": "Ironwood Forest and wooded mountain passes",
+          "json_pointer": "/continents/0/regions/5/color",
+          "hex": "#9AB895",
+          "rgb": [
+            154,
+            184,
+            149
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Western basin woodland",
+          "kind": "Western basin woodland",
+          "label": "Western basin woodland",
+          "json_pointer": "/continents/0/regions/6/color",
+          "hex": "#A5BD9E",
+          "rgb": [
+            165,
+            189,
+            158
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Mistwater wet corridor",
+          "kind": "Mistwater wet corridor",
+          "label": "Mistwater wet corridor",
+          "json_pointer": "/continents/0/regions/7/color",
+          "hex": "#ADC9BF",
+          "rgb": [
+            173,
+            201,
+            191
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Western Wet Woods",
+          "kind": "Western wet woods",
+          "label": "Western Wet Woods",
+          "json_pointer": "/continents/0/regions/8/color",
+          "hex": "#B4CDC3",
+          "rgb": [
+            180,
+            205,
+            195
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Compact Drowned March",
+          "kind": "Drowned March",
+          "label": "Compact Drowned March",
           "json_pointer": "/continents/0/regions/9/color",
-          "hex": "#B9A4BF",
+          "hex": "#98BFB8",
+          "rgb": [
+            152,
+            191,
+            184
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Living southeast coastal hills and woods",
+          "kind": "Living southeast coastal hills and woods",
+          "label": "Living southeast coastal hills and woods",
+          "json_pointer": "/continents/0/regions/10/color",
+          "hex": "#B9D2A8",
           "rgb": [
             185,
-            164,
-            191
-          ],
-          "meaning": "Local Harrowed blight/scar in The Vael; distinct from Serevain cavern habitation."
+            210,
+            168
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "The Harrowed Lands",
+          "kind": "Harrowed scar",
+          "label": "The Harrowed Lands",
+          "json_pointer": "/continents/0/regions/11/color",
+          "hex": "#B89FC0",
+          "rgb": [
+            184,
+            159,
+            192
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "The Drowned Coast",
+          "kind": "The Drowned Coast",
+          "label": "The Drowned Coast",
+          "json_pointer": "/continents/0/regions/12/color",
+          "hex": "#9EAAB5",
+          "rgb": [
+            158,
+            170,
+            181
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Elven Highland Meadow",
+          "kind": "Elven Highland Meadow",
+          "label": "Elven Highland Meadow",
+          "json_pointer": "/continents/0/regions/13/color",
+          "hex": "#E5C878",
+          "rgb": [
+            229,
+            200,
+            120
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "High summit snow",
+          "kind": "High summit snow",
+          "label": "High summit snow",
+          "json_pointer": "/continents/0/regions/14/color",
+          "hex": "#DFE6EA",
+          "rgb": [
+            223,
+            230,
+            234
+          ]
         },
         {
           "continent_key": "Avarra",
@@ -1062,145 +1285,214 @@
       "layout": "geography/layouts/The_Vael_Continent_Layout.json",
       "regions": [
         {
-          "continent_key": "vael",
+          "continent_key": "the-vael",
           "continent_name": "The Vael",
-          "region_name": "Northern alpine belt",
-          "kind": null,
-          "label": "Northern alpine belt",
+          "region_name": "Northern alpine and sub-arctic highlands",
+          "kind": "Alpine",
+          "label": "Northern alpine and sub-arctic highlands",
           "json_pointer": "/regions/0/color",
-          "hex": "#E1E5E6",
+          "hex": "#C7C3BC",
           "rgb": [
-            225,
-            229,
-            230
-          ]
-        },
-        {
-          "continent_key": "vael",
-          "continent_name": "The Vael",
-          "region_name": "Ironwood forest country",
-          "kind": null,
-          "label": "Ironwood forest country",
-          "json_pointer": "/regions/1/color",
-          "hex": "#B1C8AE",
-          "rgb": [
-            177,
-            200,
-            174
-          ]
-        },
-        {
-          "continent_key": "vael",
-          "continent_name": "The Vael",
-          "region_name": "Mistwater wet corridor",
-          "kind": null,
-          "label": "Mistwater wet corridor",
-          "json_pointer": "/regions/2/color",
-          "hex": "#B7D4CA",
-          "rgb": [
-            183,
-            212,
-            202
-          ]
-        },
-        {
-          "continent_key": "vael",
-          "continent_name": "The Vael",
-          "region_name": "Central living plains",
-          "kind": null,
-          "label": "Central living plains",
-          "json_pointer": "/regions/3/color",
-          "hex": "#E1D9B3",
-          "rgb": [
-            225,
-            217,
-            179
-          ]
-        },
-        {
-          "continent_key": "vael",
-          "continent_name": "The Vael",
-          "region_name": "Eastern coastal forest",
-          "kind": null,
-          "label": "Eastern coastal forest",
-          "json_pointer": "/regions/4/color",
-          "hex": "#BDD3B7",
-          "rgb": [
-            189,
-            211,
-            183
-          ]
-        },
-        {
-          "continent_key": "vael",
-          "continent_name": "The Vael",
-          "region_name": "Western basin woodland",
-          "kind": null,
-          "label": "Western basin woodland",
-          "json_pointer": "/regions/5/color",
-          "hex": "#C2D0B5",
-          "rgb": [
-            194,
-            208,
-            181
-          ]
-        },
-        {
-          "continent_key": "vael",
-          "continent_name": "The Vael",
-          "region_name": "Drowned March",
-          "kind": null,
-          "label": "Drowned March",
-          "json_pointer": "/regions/6/color",
-          "hex": "#9FC6BD",
-          "rgb": [
-            159,
-            198,
-            189
-          ]
-        },
-        {
-          "continent_key": "vael",
-          "continent_name": "The Vael",
-          "region_name": "Western wet woods",
-          "kind": null,
-          "label": "Western wet woods",
-          "json_pointer": "/regions/7/color",
-          "hex": "#A9CBC0",
-          "rgb": [
-            169,
-            203,
-            192
-          ]
-        },
-        {
-          "continent_key": "vael",
-          "continent_name": "The Vael",
-          "region_name": "Eastern elven valley",
-          "kind": null,
-          "label": "Eastern elven valley",
-          "json_pointer": "/regions/8/color",
-          "hex": "#C3D8BC",
-          "rgb": [
+            199,
             195,
-            216,
             188
           ]
         },
         {
-          "continent_key": "vael",
+          "continent_key": "the-vael",
           "continent_name": "The Vael",
-          "region_name": "Harrowed scar",
-          "kind": null,
-          "label": "Harrowed scar",
+          "region_name": "Ironwood Forest and wooded mountain passes",
+          "kind": "Ironwood forest country",
+          "label": "Ironwood Forest and wooded mountain passes",
+          "json_pointer": "/regions/1/color",
+          "hex": "#9AB895",
+          "rgb": [
+            154,
+            184,
+            149
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Mistwater wet corridor",
+          "kind": "Mistwater wet corridor",
+          "label": "Mistwater wet corridor",
+          "json_pointer": "/regions/2/color",
+          "hex": "#ADC9BF",
+          "rgb": [
+            173,
+            201,
+            191
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Central Living Plains",
+          "kind": "Central living plains",
+          "label": "Central Living Plains",
+          "json_pointer": "/regions/3/color",
+          "hex": "#E2D8B0",
+          "rgb": [
+            226,
+            216,
+            176
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Eastern Coastal Forest",
+          "kind": "Eastern coastal forest",
+          "label": "Eastern Coastal Forest",
+          "json_pointer": "/regions/4/color",
+          "hex": "#AAC89F",
+          "rgb": [
+            170,
+            200,
+            159
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Western basin woodland",
+          "kind": "Western basin woodland",
+          "label": "Western basin woodland",
+          "json_pointer": "/regions/5/color",
+          "hex": "#A5BD9E",
+          "rgb": [
+            165,
+            189,
+            158
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Compact Drowned March",
+          "kind": "Drowned March",
+          "label": "Compact Drowned March",
+          "json_pointer": "/regions/6/color",
+          "hex": "#98BFB8",
+          "rgb": [
+            152,
+            191,
+            184
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Western Wet Woods",
+          "kind": "Western wet woods",
+          "label": "Western Wet Woods",
+          "json_pointer": "/regions/7/color",
+          "hex": "#B4CDC3",
+          "rgb": [
+            180,
+            205,
+            195
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Eastern Elven Valley (Elen-Solaar)",
+          "kind": "Eastern elven valley",
+          "label": "Eastern Elven Valley (Elen-Solaar)",
+          "json_pointer": "/regions/8/color",
+          "hex": "#C7DAB3",
+          "rgb": [
+            199,
+            218,
+            179
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "The Harrowed Lands",
+          "kind": "Harrowed scar",
+          "label": "The Harrowed Lands",
           "json_pointer": "/regions/9/color",
-          "hex": "#B9A4BF",
+          "hex": "#B89FC0",
+          "rgb": [
+            184,
+            159,
+            192
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Western Foothills & Headland",
+          "kind": "Western Foothills & Headland",
+          "label": "Western Foothills & Headland",
+          "json_pointer": "/regions/10/color",
+          "hex": "#E6DCBE",
+          "rgb": [
+            230,
+            220,
+            190
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Living southeast coastal hills and woods",
+          "kind": "Living southeast coastal hills and woods",
+          "label": "Living southeast coastal hills and woods",
+          "json_pointer": "/regions/11/color",
+          "hex": "#B9D2A8",
           "rgb": [
             185,
-            164,
-            191
-          ],
-          "meaning": "Local Harrowed blight/scar in The Vael; distinct from Serevain cavern habitation."
+            210,
+            168
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "The Drowned Coast",
+          "kind": "The Drowned Coast",
+          "label": "The Drowned Coast",
+          "json_pointer": "/regions/12/color",
+          "hex": "#9EAAB5",
+          "rgb": [
+            158,
+            170,
+            181
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "Elven Highland Meadow",
+          "kind": "Elven Highland Meadow",
+          "label": "Elven Highland Meadow",
+          "json_pointer": "/regions/13/color",
+          "hex": "#E5C878",
+          "rgb": [
+            229,
+            200,
+            120
+          ]
+        },
+        {
+          "continent_key": "the-vael",
+          "continent_name": "The Vael",
+          "region_name": "High summit snow",
+          "kind": "High summit snow",
+          "label": "High summit snow",
+          "json_pointer": "/regions/14/color",
+          "hex": "#DFE6EA",
+          "rgb": [
+            223,
+            230,
+            234
+          ]
         }
       ]
     },

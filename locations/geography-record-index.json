@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "2026-12-04.4",
+  "revision": "2026-12-29.1",
   "provenance": {
     "source_repository": "Severed_Valleys_Lore_Catalog",
     "source_commit": "5d7bad6d1818d074fa713d961b1837baad0679ad",
@@ -94,7 +94,7 @@
       "source_path": "catalog/locations/blackwood-basin.yaml",
       "file": "blackwood-basin.yaml",
       "source_sha256": "271755b84eff362a332aec362ecd6d05b30d589ee444c354727654e25050903c",
-      "packet_sha256": "4e60f27af3276f1e959e684334caaeae7679b5b0953126781d49cc213aed8a1a",
+      "packet_sha256": "12075726a6ef04f009344654c6b4768d23cf88329150cdd6bb8b31d5ecfc8933",
       "intake": [
         {
           "table": "regions",
@@ -117,7 +117,7 @@
       "source_path": "catalog/locations/blackwood-forest.yaml",
       "file": "blackwood-forest.yaml",
       "source_sha256": "56b2b6c05e8fd670af4feccbb138106d9cc0da1944b709bdb67a45aee6f7d726",
-      "packet_sha256": "56b2b6c05e8fd670af4feccbb138106d9cc0da1944b709bdb67a45aee6f7d726",
+      "packet_sha256": "b8a7ad6d20f2f5da441780cb1381439061c085ed29c610df1cf57caffffa515d",
       "intake": [
         {
           "table": "regions",
@@ -177,24 +177,25 @@
       "title": "The Drowned Coast",
       "aliases": [
         "Area 4",
-        "Cliffharbor and the Drowned Maritime Reach"
+        "Cliffharbor and the Drowned Maritime Reach",
+        "Cliffharbor"
       ],
       "status": "canon",
       "visibility": "gm-only",
       "location_kind": "area",
-      "parent_location_id": "location.severed-valleys.unassigned",
+      "parent_location_id": "location.severed-valleys.the-vael",
       "record_path": "sources/lore-catalog/records/drowned-coast.yaml",
       "record_pointer": null,
       "evidence_path": "sources/lore-catalog/records/drowned-coast.yaml",
       "source_path": "catalog/locations/drowned-coast.yaml",
       "file": "drowned-coast.yaml",
       "source_sha256": "4b3bedccf0e8fa51fb401fba278002149eed6f0dd7ccec616439b7ce6be4048c",
-      "packet_sha256": "4b3bedccf0e8fa51fb401fba278002149eed6f0dd7ccec616439b7ce6be4048c",
+      "packet_sha256": "700310bb250f6b18bf7935fac1e75baa01d97f3d98bcb5986fbe76ea27a530f9",
       "intake": [
         {
           "table": "regions",
           "id": "location.severed-valleys.drowned-coast",
-          "note": "Specific world placement remains unassigned in the Catalog. This is a selectable local scope, not a new island or a placement on The Vael."
+          "note": "Placed on The Vael's rugged dark sea-cliff coast northeast of The Harrowed Verge / Lands per 29 December 2026 layout amendment (incorporating Cliffharbor)."
         }
       ]
     },
@@ -207,19 +208,19 @@
       "status": "canon",
       "visibility": "gm-only",
       "location_kind": "region",
-      "parent_location_id": "location.severed-valleys.severed-valleys",
+      "parent_location_id": "location.severed-valleys.the-vael",
       "record_path": "geography/layouts/The_Vael_Continent_Layout.json",
       "record_pointer": "/regions/6/canonical_record",
       "evidence_path": "sources/lore-catalog/records/drowned-march.yaml",
       "source_path": "catalog/locations/drowned-march.yaml",
       "file": "drowned-march.yaml",
       "source_sha256": "b4d00a6d93470d80b2932a47c9d0c718652a9ecefbc75e05609b2ae448fe879f",
-      "packet_sha256": "b4d00a6d93470d80b2932a47c9d0c718652a9ecefbc75e05609b2ae448fe879f",
+      "packet_sha256": "51d5e549e330d163a29d60d219d46616dc235ba60a29174c294a7d81a528b37e",
       "intake": [
         {
           "table": "regions",
           "id": "sv:the-vael:region_6",
-          "note": "Same named existing region. Preserve the accepted broad spatial polygon and its UI identity."
+          "note": "Parented under The Vael; compact low-gradient SW floodplain basin per 29 December 2026 layout amendment."
         }
       ]
     },
@@ -259,19 +260,19 @@
       "status": "canon",
       "visibility": "gm-only",
       "location_kind": "location",
-      "parent_location_id": "location.severed-valleys.severed-valleys",
+      "parent_location_id": "location.severed-valleys.the-vael",
       "record_path": "locations/landmark_register.json",
       "record_pointer": "/landmarks/1/canonical_record",
       "evidence_path": "sources/lore-catalog/records/elen-solaar.yaml",
       "source_path": "catalog/locations/elen-solaar.yaml",
       "file": "elen-solaar.yaml",
       "source_sha256": "1569fd65dc2aa5ebc66eaea294e5202dd067ffac57951b8602140b79b0654fc1",
-      "packet_sha256": "1569fd65dc2aa5ebc66eaea294e5202dd067ffac57951b8602140b79b0654fc1",
+      "packet_sha256": "e1d4259f4550dcfed8a4246a47747c05e4d24b0808c5f9c928b7b6ea02e7e71a",
       "intake": [
         {
           "table": "landmarks",
           "id": "sv:landmark.LM002",
-          "note": "Explicit curator mapping."
+          "note": "Parented under The Vael per 29 December 2026 layout amendment; lower wooded valley below Vey's Overlook shelf."
         }
       ]
     },
@@ -352,24 +353,26 @@
       "id": "location.severed-valleys.harrowed-verge",
       "title": "The Harrowed Verge",
       "aliases": [
-        "Harrowed Verge"
+        "Harrowed Verge",
+        "The Harrowed Lands",
+        "Harrowed Lands"
       ],
       "status": "canon",
       "visibility": "gm-only",
       "location_kind": "region",
-      "parent_location_id": "location.severed-valleys.severed-valleys",
+      "parent_location_id": "location.severed-valleys.the-vael",
       "record_path": "sources/lore-catalog/records/harrowed-verge.yaml",
       "record_pointer": null,
       "evidence_path": "sources/lore-catalog/records/harrowed-verge.yaml",
       "source_path": "catalog/locations/harrowed-verge.yaml",
       "file": "harrowed-verge.yaml",
       "source_sha256": "39c06fced99f2ccd62d7ef770dcce63edb373128720f43f86fcdd7f83472dd2d",
-      "packet_sha256": "39c06fced99f2ccd62d7ef770dcce63edb373128720f43f86fcdd7f83472dd2d",
+      "packet_sha256": "c6722112247b3f80faeefe1df955a199a8afc9eedac607b715494c310410846f",
       "intake": [
         {
           "table": "locations",
           "id": "location.severed-valleys.harrowed-verge",
-          "note": "Explicit curator mapping."
+          "note": "Parented under The Vael; compact inland blighted region buffered from the living SE coast per 29 December 2026 layout amendment."
         }
       ]
     },
@@ -510,7 +513,7 @@
       "source_path": "catalog/locations/oakhaven.yaml",
       "file": "oakhaven.yaml",
       "source_sha256": "9371eb548d67ae41334d0723ee6efdfa4ff253a1b4069879a11d1e76234e859e",
-      "packet_sha256": "9371eb548d67ae41334d0723ee6efdfa4ff253a1b4069879a11d1e76234e859e",
+      "packet_sha256": "15ffc3016ebf2bdb2cda3885fc86e439d2acd928b6d67ee4afbe4eda404e6dbb",
       "intake": [
         {
           "table": "locations",
@@ -763,7 +766,7 @@
       "source_path": "catalog/locations/talon-outpost.yaml",
       "file": "talon-outpost.yaml",
       "source_sha256": "1d0aa000e7518fdc2142c0989edb99d88eb1a7c029afc832d5c39c3790c3d2e7",
-      "packet_sha256": "cfdf7e877586f96b0c54cf6c886559b90d35858786ac66969829322ad727b4a8",
+      "packet_sha256": "0cec610f421e88de08ccb23485c79897a706dd29fefd1157957ce608c47110ab",
       "intake": [
         {
           "table": "locations",
@@ -837,7 +840,7 @@
       "source_path": "catalog/locations/the-vael.yaml",
       "file": "the-vael.yaml",
       "source_sha256": "6a815ef60214bd7bf918ff873e8f8b872cbea9eea265d7c4e7fe79394b048852",
-      "packet_sha256": "036a93e7c5c1ff79529103eec1afea28ec74741d0d159a77e94e0d91228ebcd7",
+      "packet_sha256": "084bffc91a480c2cf7b949540e2d7252acd1235b7eeb65ff4f805388b9d50d84",
       "intake": [
         {
           "table": "regions",
@@ -888,7 +891,7 @@
       "source_path": "catalog/locations/unassigned.yaml",
       "file": "unassigned.yaml",
       "source_sha256": "e5cb78c83e69c88672220e786d7da0f87f5b9098ab08e96293fa2f8ef9a881c1",
-      "packet_sha256": "e5cb78c83e69c88672220e786d7da0f87f5b9098ab08e96293fa2f8ef9a881c1",
+      "packet_sha256": "a83aca69b33108f8c7b80412c9452f94084feb4ff7e4c2e14ce30494e037f3af",
       "intake": []
     },
     {
@@ -900,19 +903,19 @@
       "status": "canon",
       "visibility": "gm-only",
       "location_kind": "location",
-      "parent_location_id": "location.severed-valleys.severed-valleys",
+      "parent_location_id": "location.severed-valleys.the-vael",
       "record_path": "sources/lore-catalog/records/vael-solaar.yaml",
       "record_pointer": null,
       "evidence_path": "sources/lore-catalog/records/vael-solaar.yaml",
       "source_path": "catalog/locations/vael-solaar.yaml",
       "file": "vael-solaar.yaml",
       "source_sha256": "d7fc9182e464bc18772ebc82ee0112f86154c714f9c5b5c0f4f223054d663be9",
-      "packet_sha256": "d7fc9182e464bc18772ebc82ee0112f86154c714f9c5b5c0f4f223054d663be9",
+      "packet_sha256": "d2be53902d2ccb6e077289f67025b9e41dc458978aa4f9d8dbe85fe5bba68c03",
       "intake": [
         {
           "table": "locations",
           "id": "location.severed-valleys.vael-solaar",
-          "note": "Explicit curator mapping."
+          "note": "Parented under The Vael within/beside the compact inland Harrowed Verge / Lands per 29 December 2026 layout amendment."
         }
       ]
     },

@@ -10,8 +10,8 @@
       "short_description": "A wooded alpine overlook on the high shelf above the lower Elen-Solaar valley, with weathered pale stone and modest surface terraces.",
       "source_section": "Vey's Overlook — LM001",
       "map_position": [
-        62.1,
-        38.95
+        65.5,
+        35.5
       ],
       "position_status": "Schematic midpoint of the existing upper service-terrace anchors; not a surveyed footprint.",
       "biome_name": "Wooded alpine shelf",
@@ -37,7 +37,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/9",
+          "pointer": "/map_specification/geometry/features/5",
           "note": "Consult the eastern elven-valley feature by identity; its broad area is context, not a surveyed ruin boundary."
         }
       ],
@@ -165,7 +165,13 @@
       "position_status": "Relative geographic relationships established; exact surveyed position and width remain unspecified.",
       "biome_name": "Alpine gorge ground",
       "biome_description": "A confined watercourse between weathered rock, grounded banks, narrow ledges, damp moss-filled cracks and sparse conifers on wider shelves.",
-      "geometry_refs": [],
+      "geometry_refs": [
+        {
+          "path": "geography/layouts/The_Vael_Continent_Layout.json",
+          "pointer": "/map_specification/geometry/features/47",
+          "note": "Schematic gorge anchor; the exact ravine footprint remains unspecified."
+        }
+      ],
       "canonical_record": {
         "schema_version": 2,
         "id": "location.severed-valleys.needlewash-gorge",

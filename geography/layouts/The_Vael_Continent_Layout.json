@@ -5,177 +5,284 @@
   ],
   "coastline": [
     [
-      24,
-      6
+      48.2,
+      8.2
     ],
     [
-      33,
-      4
+      52.5,
+      10.0
     ],
     [
-      40,
-      12
+      58.5,
+      9.2
     ],
     [
-      52,
-      9
+      66.0,
+      8.2
     ],
     [
-      62,
-      14
+      73.5,
+      10.0
     ],
     [
-      73,
-      12
+      80.0,
+      9.5
     ],
     [
-      82,
-      19
+      85.0,
+      13.0
     ],
     [
-      91,
-      23
+      84.0,
+      18.8
     ],
     [
-      95,
-      34
+      86.8,
+      22.0
     ],
     [
-      91,
-      45
+      86.0,
+      25.5
     ],
     [
-      97,
-      54
+      90.2,
+      29.0
     ],
     [
-      88,
-      62
+      92.8,
+      35.0
     ],
     [
-      82,
-      71
+      91.8,
+      40.5
     ],
     [
-      68,
-      75
+      90.2,
+      43.2
     ],
     [
-      58,
-      72
+      88.6,
+      45.0
     ],
     [
-      49,
-      78
+      89.4,
+      46.8
     ],
     [
-      38,
-      75
+      91.8,
+      47.4
     ],
     [
-      32,
-      69
+      90.8,
+      50.2
     ],
     [
-      22,
-      70
+      87.4,
+      52.8
     ],
     [
-      13,
-      62
+      82.8,
+      56.2
     ],
     [
-      7,
-      53
+      79.2,
+      61.5
     ],
     [
-      11,
-      43
+      74.0,
+      65.8
     ],
     [
-      5,
-      35
+      67.2,
+      67.6
     ],
     [
-      8,
-      25
+      61.5,
+      68.8
     ],
     [
-      12,
-      20
+      56.2,
+      68.0
     ],
     [
-      20,
-      15
+      50.4,
+      71.0
     ],
     [
-      24,
-      6
+      44.0,
+      72.0
+    ],
+    [
+      38.2,
+      70.2
+    ],
+    [
+      33.2,
+      68.0
+    ],
+    [
+      26.0,
+      69.8
+    ],
+    [
+      19.2,
+      68.0
+    ],
+    [
+      14.2,
+      64.8
+    ],
+    [
+      10.4,
+      60.4
+    ],
+    [
+      8.2,
+      53.0
+    ],
+    [
+      9.4,
+      45.0
+    ],
+    [
+      7.4,
+      39.0
+    ],
+    [
+      11.4,
+      35.0
+    ],
+    [
+      16.2,
+      33.0
+    ],
+    [
+      13.0,
+      29.0
+    ],
+    [
+      9.0,
+      24.8
+    ],
+    [
+      10.2,
+      19.2
+    ],
+    [
+      15.0,
+      15.0
+    ],
+    [
+      22.0,
+      13.0
+    ],
+    [
+      28.5,
+      10.2
+    ],
+    [
+      35.0,
+      9.0
+    ],
+    [
+      41.0,
+      8.2
+    ],
+    [
+      45,
+      7.8
     ]
   ],
   "regions": [
     {
-      "name": "Alpine",
-      "color": "#e1e5e6",
+      "id": "alpine_subarctic",
+      "name": "Northern alpine and sub-arctic highlands",
+      "color": "#c7c3bc",
       "points": [
         [
-          32,
-          23
+          84.0,
+          18.8
         ],
         [
-          44,
-          22
+          85.0,
+          13.0
         ],
         [
-          55,
-          24
+          80.0,
+          9.5
         ],
         [
-          67,
-          23
+          73.5,
+          10.0
         ],
         [
-          78,
-          28
+          66.0,
+          8.2
         ],
         [
-          82,
-          23
+          58.5,
+          9.2
         ],
         [
-          73,
-          16
+          52.5,
+          10.0
         ],
         [
-          62,
-          17
+          48.2,
+          8.2
         ],
         [
-          53,
-          13
+          45.0,
+          7.8
         ],
         [
-          41,
-          15
+          41.0,
+          8.2
         ],
         [
-          33,
-          7
+          35.0,
+          9.0
         ],
         [
-          25,
-          8
+          28.5,
+          10.2
         ],
         [
-          19,
-          18
+          22.0,
+          13.0
         ],
         [
-          23,
-          27
+          17.333333,
+          14.333333
+        ],
+        [
+          20.0,
+          19.0
+        ],
+        [
+          36.0,
+          22.0
+        ],
+        [
+          49.0,
+          27.0
+        ],
+        [
+          60.0,
+          24.0
+        ],
+        [
+          72.0,
+          22.0
+        ],
+        [
+          85.253731,
+          20.232836
         ]
       ],
-      "description": "Northern mountainous country of The Vael: high crags, slate routes, mountain settlements, gorge country, the Reliquary grouping and Ghost Woods. Sites within this large region are not assumed to be immediate neighbors.",
+      "description": "Traversable granite-and-slate alpine terrain and rocky sub-arctic upland. Snow stays on high summits and in the far north.",
+      "kind": "Alpine",
+      "profile_id": "rock",
       "aliases": [
         "Northern alpine belt",
         "Northern Alpine Heights"
@@ -315,214 +422,291 @@
       }
     },
     {
-      "name": "Ironwood forest country",
-      "color": "#b1c8ae",
+      "id": "ironwood_forest",
+      "name": "Ironwood Forest and wooded mountain passes",
+      "color": "#9ab895",
       "points": [
         [
-          21,
-          50
+          10.2,
+          19.2
         ],
         [
-          28,
-          51
+          9.0,
+          24.8
         ],
         [
-          34,
-          50
+          13.0,
+          29.0
         ],
         [
-          39,
-          47
+          16.2,
+          33.0
         ],
         [
-          40,
-          40
+          13.363636,
+          34.181818
         ],
         [
-          32,
-          38
+          14.0,
+          35.0
         ],
         [
-          24,
-          39
+          25.5,
+          37.5
         ],
         [
-          15,
-          38
+          33.0,
+          41.5
         ],
         [
-          15,
-          44
+          38.5,
+          44.0
+        ],
+        [
+          46.5,
+          44.5
+        ],
+        [
+          49.5,
+          39.0
+        ],
+        [
+          48.5,
+          28.0
+        ],
+        [
+          42.0,
+          21.0
+        ],
+        [
+          34.0,
+          15.0
+        ],
+        [
+          15.0,
+          15.0
         ]
       ],
-      "description": "Ironwood forest country; use its supplied boundaries and ordinary physical terrain."
+      "kind": "Ironwood forest country",
+      "profile_id": "forest",
+      "description": "Ironwood Forest and wooded mountain passes. Follow the supplied geographic boundaries."
     },
     {
+      "id": "mistwater_corridor",
       "name": "Mistwater wet corridor",
-      "color": "#b7d4ca",
+      "color": "#adc9bf",
       "points": [
         [
-          38,
-          39
+          45.5,
+          34.5
         ],
         [
-          48,
-          40
+          52.0,
+          35.5
         ],
         [
-          60,
-          41
+          62.5,
+          34.5
         ],
         [
-          61,
-          38
+          62.0,
+          28.5
         ],
         [
-          53,
-          35
-        ],
-        [
-          40,
-          34
-        ],
-        [
-          28,
-          35
-        ],
-        [
-          28,
-          38
+          46.0,
+          28.0
         ]
       ],
-      "description": "Mistwater wet corridor; use its supplied boundaries and ordinary physical terrain."
+      "kind": "Mistwater wet corridor",
+      "profile_id": "wetland",
+      "description": "Mistwater wet corridor. Follow the supplied geographic boundaries."
     },
     {
-      "name": "Central living plains",
-      "color": "#e1d9b3",
+      "id": "central_living_plains",
+      "name": "Central Living Plains",
+      "color": "#e2d8b0",
       "points": [
         [
-          38,
-          65
+          50.4,
+          71.0
         ],
         [
-          49,
-          70
+          56.2,
+          68.0
         ],
         [
-          57,
-          63
+          61.5,
+          68.8
         ],
         [
-          58,
-          51
+          61.862047,
+          68.72378
         ],
         [
-          54,
-          39
+          60.0,
+          38.0
         ],
         [
-          37,
-          42
+          27.0,
+          38.0
         ],
         [
-          34,
-          55
+          24.0,
+          56.0
+        ],
+        [
+          28.902857,
+          69.074286
+        ],
+        [
+          33.2,
+          68.0
+        ],
+        [
+          38.2,
+          70.2
+        ],
+        [
+          42.719243,
+          71.602524
+        ],
+        [
+          47.5,
+          71.453125
         ]
       ],
-      "description": "Central living plains; use its supplied boundaries and ordinary physical terrain."
+      "kind": "Central living plains",
+      "profile_id": "plain",
+      "description": "Central Living Plains. Follow the supplied geographic boundaries."
     },
     {
-      "name": "Eastern coastal forest",
-      "color": "#bdd3b7",
+      "id": "eastern_coastal_forest",
+      "name": "Eastern Coastal Forest",
+      "color": "#aac89f",
       "points": [
         [
-          77,
-          45
+          91.8,
+          40.5
         ],
         [
-          88,
-          43
+          92.8,
+          35.0
         ],
         [
-          92,
-          34
+          90.2,
+          29.0
         ],
         [
-          89,
-          25
+          86.0,
+          25.5
         ],
         [
-          74,
-          25
+          86.8,
+          22.0
         ],
         [
-          69,
-          40
+          72.0,
+          22.0
+        ],
+        [
+          71.0,
+          37.0
+        ],
+        [
+          80.0,
+          43.0
+        ],
+        [
+          91.353605,
+          41.253292
         ]
       ],
-      "description": "Eastern coastal forest; use its supplied boundaries and ordinary physical terrain."
+      "kind": "Eastern coastal forest",
+      "profile_id": "forest",
+      "description": "Eastern Coastal Forest. Follow the supplied geographic boundaries."
     },
     {
       "name": "Western basin woodland",
-      "color": "#c2d0b5",
+      "color": "#a5bd9e",
+      "description": "Pines run continuously from north of Oakhaven through the wooded passes into Ironwood Forest, above the settlement clearing.",
       "points": [
         [
-          23,
-          63
+          26.0,
+          37.0
         ],
         [
-          34,
-          61
+          29.0,
+          41.0
         ],
         [
-          36,
-          56
+          37.0,
+          44.0
         ],
         [
-          32,
-          50
+          40.0,
+          42.0
         ],
         [
-          24,
-          50
+          44.0,
+          43.0
         ],
         [
-          16,
-          48
+          47.0,
+          42.0
         ],
         [
-          15,
-          58
+          48.0,
+          37.0
+        ],
+        [
+          44.0,
+          33.0
+        ],
+        [
+          37.0,
+          29.0
+        ],
+        [
+          30.0,
+          31.0
         ]
       ],
-      "description": "Western basin woodland; use its supplied boundaries and ordinary physical terrain."
+      "kind": "Western basin woodland",
+      "profile_id": "forest"
     },
     {
-      "name": "Drowned March",
-      "color": "#9fc6bd",
+      "id": "drowned_march",
+      "name": "Compact Drowned March",
+      "color": "#98bfb8",
       "points": [
         [
-          33,
-          66
+          16.0,
+          61.0
         ],
         [
-          36,
-          63
+          21.0,
+          63.2
         ],
         [
-          34,
-          59
+          26.2,
+          62.2
         ],
         [
-          29,
-          59
+          26.8,
+          56.8
         ],
         [
-          28,
-          64
+          22.5,
+          54.5
+        ],
+        [
+          16.5,
+          55.2
         ]
       ],
-      "description": "Drowned March; use its supplied boundaries and ordinary physical terrain.",
+      "kind": "Drowned March",
+      "profile_id": "wetland",
+      "description": "Compact Drowned March. Follow the supplied geographic boundaries.",
       "canonical_record": {
         "schema_version": 2,
         "id": "location.severed-valleys.drowned-march",
@@ -533,7 +717,7 @@
         ],
         "status": "canon",
         "visibility": "gm-only",
-        "summary": "A broad, distant basin-side wetland corridor on The Vael traversed by sinking raised causeways and marsh communities, completely distinct from The Drowned Coast and The Ashen Wastes and far removed from the Harrowed Verge and Alpine sector.",
+        "summary": "A compact, distant basin-side wetland corridor in southwestern The Vael traversed by sinking raised causeways and marsh communities, completely distinct from The Drowned Coast and The Ashen Wastes and far removed from the Harrowed Verge and Alpine sector.",
         "collection_ids": [
           "severed-valleys"
         ],
@@ -574,7 +758,10 @@
           "ownership_or_license": "operator-supplied",
           "source_asset_id": null,
           "transformations": [
-            "Created canonical location record for The Drowned March per operator ruling."
+            "Created canonical location record for The Drowned March per operator ruling.",
+            {
+              "Updated on 2026-12-29 per layout amendment": "parented under The Vael and clarified compact low-gradient SW floodplain footprint (not continent-spanning marsh)."
+            }
           ],
           "notes": ""
         },
@@ -582,10 +769,10 @@
           "intended_game": "None",
           "foundry_targets": []
         },
-        "notes": "The Drowned March is a distinct basin-side wetland corridor on The Vael. It is NOT the same place as The Drowned Coast (location.severed-valleys.drowned-coast) or The Ashen Wastes (location.severed-valleys.ashen-wastes), and it is far removed from the Harrowed Verge, Vael-Solaar, Eagle's Nest, and Vey's Fortress.",
+        "notes": "The Drowned March is a compact, geographically realistic basin-side wetland corridor in southwestern The Vael. Per the 29 December 2026 amendment, it must NOT consume a huge swath of the southwestern continent. It is NOT the same place as The Drowned Coast (location.severed-valleys.drowned-coast) or The Ashen Wastes (location.severed-valleys.ashen-wastes), and it is far removed from the Harrowed Verge, Vael-Solaar, Eagle's Nest, and Vey's Fortress.",
         "geography": {
           "location_kind": "region",
-          "parent_location_id": "location.severed-valleys.severed-valleys",
+          "parent_location_id": "location.severed-valleys.the-vael",
           "child_location_ids": [],
           "contained_location_ids": [],
           "connected_location_ids": [],
@@ -593,11 +780,11 @@
             {
               "name": "basin-side wetland corridor",
               "role": "primary",
-              "notes": "Expansive marshland crossed by raised timber-and-stone causeways."
+              "notes": "Compact low-gradient southwestern floodplain marsh crossed by raised timber-and-stone causeways."
             }
           ],
-          "access_notes": "Reached via raised causeways across the basin-side marshlands and seasonal airship transfers at Reedhook.",
-          "spatial_notes": "Distant basin-side wetland corridor on The Vael; far removed from the Harrowed Verge, Eagle's Nest, and Vey's Fortress, and completely distinct from The Drowned Coast and The Ashen Wastes."
+          "access_notes": "Reached via raised causeways across the compact basin-side marshlands and seasonal airship transfers at Reedhook.",
+          "spatial_notes": "Compact, distant low-gradient wetland corridor in southwestern The Vael; does not dominate the SW coastline or form an oversized delta. Far removed from the Harrowed Verge, Eagle's Nest, and Vey's Fortress, and completely distinct from The Drowned Coast and The Ashen Wastes."
         },
         "population": {
           "resident_ids": [],
@@ -627,739 +814,1257 @@
         "source_commit": "5d7bad6d1818d074fa713d961b1837baad0679ad",
         "original_record_path": "catalog/locations/drowned-march.yaml",
         "original_sha256": "b4d00a6d93470d80b2932a47c9d0c718652a9ecefbc75e05609b2ae448fe879f",
-        "copied_data_sha256": "b4d00a6d93470d80b2932a47c9d0c718652a9ecefbc75e05609b2ae448fe879f",
+        "copied_data_sha256": "51d5e549e330d163a29d60d219d46616dc235ba60a29174c294a7d81a528b37e",
         "access_policy": "Copied data, not an external Catalog reference."
       }
     },
     {
-      "name": "Western wet woods",
-      "color": "#a9cbc0",
+      "id": "western_wet_woods",
+      "name": "Western Wet Woods",
+      "color": "#b4cdc3",
       "points": [
         [
-          50,
-          48
+          52.0,
+          53.0
         ],
         [
-          62,
-          48
+          63.0,
+          52.0
         ],
         [
-          65,
-          43
+          62.5,
+          43.5
         ],
         [
-          62,
-          39
-        ],
-        [
-          45,
-          40
-        ],
-        [
-          43,
-          45
+          52.5,
+          44.0
         ]
       ],
-      "description": "Western wet woods; use its supplied boundaries and ordinary physical terrain."
+      "kind": "Western wet woods",
+      "profile_id": "wetland",
+      "description": "Western Wet Woods. Follow the supplied geographic boundaries."
     },
     {
-      "name": "Eastern elven valley",
-      "color": "#c3d8bc",
+      "id": "eastern_elven_valley",
+      "name": "Eastern Elven Valley (Elen-Solaar)",
+      "color": "#c7dab3",
       "points": [
         [
-          76,
-          54
+          63.0,
+          49.0
         ],
         [
-          82,
-          49
+          84.0,
+          49.0
         ],
         [
-          79,
-          40
+          85.0,
+          34.0
         ],
         [
-          66,
-          40
-        ],
-        [
-          68,
-          51
+          63.0,
+          33.0
         ]
       ],
-      "description": "Eastern elven valley; use its supplied boundaries and ordinary physical terrain."
+      "kind": "Eastern elven valley",
+      "profile_id": "forest",
+      "description": "Eastern Elven Valley (Elen-Solaar). Follow the supplied geographic boundaries."
     },
     {
-      "name": "Harrowed scar",
-      "color": "#b9a4bf",
+      "id": "harrowed_lands",
+      "name": "The Harrowed Lands",
+      "color": "#b89fc0",
       "points": [
         [
-          66.6,
-          48
+          64.0,
+          55.5
         ],
         [
-          68,
-          47
+          66.5,
+          61.0
         ],
         [
-          66.6,
-          42.2
+          74.5,
+          60.5
         ],
         [
-          65.15,
-          41.9
+          79.0,
+          55.5
         ],
         [
-          65.2,
-          44
+          77.5,
+          49.0
+        ],
+        [
+          65.5,
+          50.0
         ]
       ],
-      "description": "Localized eastern necrotic disturbance in this small supplied patch only: pallid ground, sickened scrub and damaged roots. Do not spread it to the rest of The Vael."
+      "description": "Compact inland Harrowed blight south of the eastern gate, with pallid ground and damaged vegetation confined to this area.",
+      "kind": "Harrowed scar",
+      "profile_id": "plain"
+    },
+    {
+      "id": "western_foothills",
+      "name": "Western Foothills & Headland",
+      "color": "#e6dcbe",
+      "points": [
+        [
+          31.958209,
+          68.310448
+        ],
+        [
+          30.0,
+          36.0
+        ],
+        [
+          12.5,
+          34.541667
+        ],
+        [
+          11.4,
+          35.0
+        ],
+        [
+          7.4,
+          39.0
+        ],
+        [
+          9.4,
+          45.0
+        ],
+        [
+          8.2,
+          53.0
+        ],
+        [
+          10.4,
+          60.4
+        ],
+        [
+          14.2,
+          64.8
+        ],
+        [
+          19.2,
+          68.0
+        ],
+        [
+          22.977778,
+          69.0
+        ],
+        [
+          29.2,
+          69.0
+        ]
+      ],
+      "kind": "Western Foothills & Headland",
+      "profile_id": "plain",
+      "description": "Western Foothills & Headland. Follow the supplied geographic boundaries."
+    },
+    {
+      "id": "se_coastal_hills",
+      "name": "Living southeast coastal hills and woods",
+      "color": "#b9d2a8",
+      "points": [
+        [
+          61.5,
+          68.8
+        ],
+        [
+          67.2,
+          67.6
+        ],
+        [
+          74.0,
+          65.8
+        ],
+        [
+          79.2,
+          61.5
+        ],
+        [
+          82.8,
+          56.2
+        ],
+        [
+          85.153488,
+          54.460465
+        ],
+        [
+          84.0,
+          51.0
+        ],
+        [
+          58.0,
+          57.0
+        ],
+        [
+          58.0,
+          65.0
+        ],
+        [
+          60.158506,
+          68.59751
+        ]
+      ],
+      "description": "Continuous walkable green woodland and low coastal hills along the living southeast shore, below the inland blight.",
+      "kind": "Living southeast coastal hills and woods",
+      "profile_id": "forest"
+    },
+    {
+      "id": "cliffharbor_coast",
+      "name": "The Drowned Coast",
+      "color": "#9eaab5",
+      "points": [
+        [
+          87.4,
+          52.8
+        ],
+        [
+          90.8,
+          50.2
+        ],
+        [
+          91.8,
+          47.4
+        ],
+        [
+          89.4,
+          46.8
+        ],
+        [
+          88.6,
+          45.0
+        ],
+        [
+          90.2,
+          43.2
+        ],
+        [
+          91.8,
+          40.5
+        ],
+        [
+          92.036364,
+          39.2
+        ],
+        [
+          81.5,
+          39.2
+        ],
+        [
+          82.0,
+          43.0
+        ],
+        [
+          81.8,
+          49.0
+        ],
+        [
+          84.5,
+          53.5
+        ],
+        [
+          86.611661,
+          53.382686
+        ]
+      ],
+      "description": "Jagged dark sea cliffs at Cliffharbor northeast of the Harrowed Verge, with tidal caves, a breakwater and whaling docks.",
+      "kind": "The Drowned Coast",
+      "profile_id": "rock"
+    },
+    {
+      "id": "elven_highland_meadow",
+      "name": "Elven Highland Meadow",
+      "color": "#e5c878",
+      "points": [
+        [
+          74.2,
+          45.4
+        ],
+        [
+          78.0,
+          45.2
+        ],
+        [
+          77.6,
+          42.6
+        ],
+        [
+          74.4,
+          42.6
+        ]
+      ],
+      "kind": "Elven Highland Meadow",
+      "profile_id": "plain",
+      "description": "Elven Highland Meadow. Follow the supplied geographic boundaries."
+    },
+    {
+      "name": "High summit snow",
+      "color": "#dfe6ea",
+      "description": "Restricted snow cover at the highest northern granite-and-slate summits.",
+      "points": [
+        [
+          64.5,
+          13.1
+        ],
+        [
+          68.5,
+          14.2
+        ],
+        [
+          72.5,
+          13.4
+        ],
+        [
+          70.8,
+          11.3
+        ],
+        [
+          66.5,
+          10.5
+        ],
+        [
+          61.5,
+          11.6
+        ]
+      ],
+      "kind": "High summit snow",
+      "profile_id": "snow"
     }
   ],
   "ridges": [
-    [
-      [
-        19,
-        20
-      ],
-      [
-        27,
-        14
-      ],
-      [
-        38,
-        17
-      ],
-      [
-        48,
-        16
-      ],
-      [
-        59,
-        18
-      ],
-      [
-        70,
-        19
-      ],
-      [
-        80,
-        24
+    {
+      "name": "Northern Alpine Belt",
+      "points": [
+        [
+          22.0,
+          16.0
+        ],
+        [
+          29.0,
+          13.0
+        ],
+        [
+          37.0,
+          13.0
+        ],
+        [
+          44.0,
+          11.4
+        ],
+        [
+          52.0,
+          12.0
+        ],
+        [
+          60.0,
+          13.0
+        ],
+        [
+          69.0,
+          12.2
+        ],
+        [
+          79.0,
+          13.2
+        ]
       ]
-    ],
-    [
-      [
-        25,
-        10
-      ],
-      [
-        29,
-        16
-      ],
-      [
-        36,
-        20
+    },
+    {
+      "name": "NE to Central Alpine Spine",
+      "points": [
+        [
+          74.0,
+          14.5
+        ],
+        [
+          66.0,
+          16.8
+        ],
+        [
+          58.0,
+          20.5
+        ],
+        [
+          50.5,
+          25.5
+        ],
+        [
+          47.5,
+          29.0
+        ]
       ]
-    ],
-    [
-      [
-        52,
-        20
-      ],
-      [
-        58,
-        23
-      ],
-      [
-        62,
-        30
-      ],
-      [
-        62,
-        38
-      ],
-      [
-        64,
-        46
-      ],
-      [
-        60,
-        54
+    },
+    {
+      "name": "Central Interior Divide",
+      "points": [
+        [
+          48.5,
+          29.5
+        ],
+        [
+          51.5,
+          34.5
+        ],
+        [
+          54.2,
+          40.0
+        ],
+        [
+          54.5,
+          47.0
+        ],
+        [
+          52.5,
+          53.0
+        ]
       ]
-    ],
-    [
-      [
-        19,
-        25
-      ],
-      [
-        16,
-        31
-      ],
-      [
-        14,
-        39
+    },
+    {
+      "name": "Western Shoulder Ridge (West of Pass 1)",
+      "points": [
+        [
+          24.8,
+          41.2
+        ],
+        [
+          27.8,
+          38.0
+        ],
+        [
+          30.2,
+          35.4
+        ]
       ]
-    ]
+    },
+    {
+      "name": "Mid-Pass Ridge Spur (Between Wooded Passes)",
+      "points": [
+        [
+          36.4,
+          36.8
+        ],
+        [
+          38.2,
+          34.8
+        ]
+      ]
+    },
+    {
+      "name": "Southwestern Flank Ridge",
+      "points": [
+        [
+          28.5,
+          47.2
+        ],
+        [
+          31.5,
+          53.2
+        ],
+        [
+          33.4,
+          59.2
+        ],
+        [
+          34.2,
+          65.0
+        ]
+      ]
+    }
   ],
   "rivers": [
     {
-      "name": "Western headwater",
+      "name": "Northern Glacial Meltwater",
       "points": [
         [
-          20,
-          24
+          48.0,
+          12.0
         ],
         [
-          18,
-          32
+          43.0,
+          18.0
         ],
         [
-          18,
-          40
+          36.0,
+          25.0
         ],
         [
-          19,
-          47
+          29.0,
+          32.0
         ],
         [
-          24,
-          51
+          23.0,
+          41.0
         ],
         [
-          28,
-          53
+          19.0,
+          49.0
+        ],
+        [
+          15.5,
+          56.2
+        ],
+        [
+          10.4,
+          60.4
         ]
       ]
     },
     {
-      "name": "Eastern forest tributary",
+      "name": "Ironwood Tributary",
       "points": [
         [
-          34,
-          25
+          18.5,
+          21.0
         ],
         [
-          35,
-          33
+          22.2,
+          27.5
         ],
         [
-          34,
-          40
+          24.2,
+          34.2
         ],
         [
-          34,
-          44
-        ],
-        [
-          34,
-          47
-        ],
-        [
-          33,
-          49
-        ],
-        [
-          28,
-          53
+          23.0,
+          41.0
         ]
       ]
     },
     {
-      "name": "Oakhaven downstream river",
+      "name": "Oakhaven Northern Headwater",
       "points": [
         [
-          28,
-          53
+          47.0,
+          25.0
         ],
         [
-          29,
-          56
+          45.6,
+          31.2
         ],
         [
-          31,
-          59
+          44.2,
+          37.2
         ],
         [
-          32,
-          62
-        ],
-        [
-          28,
-          65
-        ],
-        [
-          21,
-          66
-        ],
-        [
-          16.04977,
-          64.644009
-        ],
-        [
-          16.016552,
-          64.681379
+          43.0,
+          43.0
         ]
       ]
     },
     {
-      "name": "Central river",
+      "name": "Oakhaven Western Upland Stream",
       "points": [
         [
-          58,
-          28
+          32.0,
+          39.2
         ],
         [
-          54,
-          37
+          36.5,
+          40.6
         ],
         [
-          46,
-          45
+          40.2,
+          42.0
         ],
         [
-          47,
-          57
-        ],
-        [
-          51,
-          66
-        ],
-        [
-          58,
-          72
+          43.0,
+          43.0
         ]
       ]
     },
     {
-      "name": "Eastern drainage",
+      "name": "Oakhaven Eastern Forest Tributary",
       "points": [
         [
-          65,
-          27
+          50.2,
+          35.0
         ],
         [
-          66,
-          34
+          47.8,
+          39.4
         ],
         [
-          66,
-          40
+          45.5,
+          42.0
         ],
         [
-          70,
-          46
-        ],
-        [
-          68,
-          55
-        ],
-        [
-          70,
-          66
-        ],
-        [
-          68,
-          75
+          43.0,
+          43.0
         ]
       ]
     },
     {
-      "name": "Coastal stream",
+      "name": "Central Trunk River (Single-Channel Estuary)",
       "points": [
         [
-          78,
-          29
+          43.0,
+          43.0
         ],
         [
-          84,
-          31
+          44.6,
+          49.2
         ],
         [
-          95,
-          34
+          45.2,
+          56.2
+        ],
+        [
+          44.6,
+          64.0
+        ],
+        [
+          44.0,
+          72.0
+        ]
+      ]
+    },
+    {
+      "name": "Eastern Valley Stream (Single-Channel Outlet)",
+      "points": [
+        [
+          67.0,
+          20.0
+        ],
+        [
+          72.0,
+          27.2
+        ],
+        [
+          75.0,
+          35.2
+        ],
+        [
+          75.8,
+          43.8
+        ],
+        [
+          72.8,
+          51.0
+        ],
+        [
+          67.0,
+          57.2
+        ],
+        [
+          63.2,
+          63.8
+        ],
+        [
+          61.5,
+          68.8
+        ]
+      ]
+    },
+    {
+      "name": "Eastern Coastal Stream",
+      "points": [
+        [
+          78.0,
+          25.0
+        ],
+        [
+          84.2,
+          27.6
+        ],
+        [
+          90.2,
+          29.0
         ]
       ]
     }
   ],
   "roads": [
     {
-      "name": "Basin and Reliquary road",
+      "name": "Northern Alpine Through-Road (North of Eagle's Nest)",
       "points": [
         [
-          27,
-          52
+          67,
+          12.8
         ],
         [
-          27,
-          48
+          65.74,
+          15.6
         ],
         [
-          27,
-          43
+          65.2,
+          16.8
         ],
         [
-          27,
-          39
+          64.6,
+          18.9
         ],
         [
-          27,
-          37
-        ],
-        [
-          27,
-          34
-        ],
-        [
-          27,
-          30
-        ],
-        [
-          27,
-          27
-        ],
-        [
-          29,
-          24
+          64,
+          21
         ]
       ]
     },
     {
-      "name": "West-to-east regional road",
+      "name": "Gorge Descent Spur (North)",
       "points": [
         [
-          27,
-          37
+          65.74,
+          15.6
         ],
         [
-          37,
-          37
+          68.6,
+          17.0
+        ]
+      ]
+    },
+    {
+      "name": "Gorge Descent Spur (South)",
+      "points": [
+        [
+          64.6,
+          18.9
         ],
         [
-          46,
-          36
+          68.2,
+          19.4
+        ]
+      ]
+    },
+    {
+      "name": "Eagle's Nest to Talon to T-Junction",
+      "points": [
+        [
+          64.0,
+          21.0
         ],
         [
-          55,
-          37
+          67.8,
+          23.6
         ],
         [
-          63.01,
-          37.9
+          71.0,
+          26.0
+        ],
+        [
+          72.0,
+          29.0
+        ]
+      ]
+    },
+    {
+      "name": "East-West Regional Road",
+      "points": [
+        [
+          40.0,
+          31.0
+        ],
+        [
+          46.0,
+          31.5
+        ],
+        [
+          53.0,
+          30.5
+        ],
+        [
+          59.0,
+          31.0
+        ],
+        [
+          64.0,
+          30.5
+        ],
+        [
+          66.6,
+          30.0
+        ],
+        [
+          69.2,
+          29.6
+        ],
+        [
+          72.0,
+          29.0
+        ],
+        [
+          75,
+          29.72
+        ],
+        [
+          77.0,
+          30.2
+        ],
+        [
+          82.0,
+          32.0
+        ],
+        [
+          85.5,
+          34.0
+        ]
+      ]
+    },
+    {
+      "name": "Eastern shelf track",
+      "points": [
+        [
+          69.2,
+          29.6
+        ],
+        [
+          69.5,
+          36.2
+        ]
+      ]
+    },
+    {
+      "name": "Upper terrace approach",
+      "points": [
+        [
+          66.6,
+          30.0
+        ],
+        [
+          66.6,
+          34.4
+        ]
+      ]
+    },
+    {
+      "name": "Western terrace approach",
+      "points": [
+        [
+          64.0,
+          30.5
+        ],
+        [
+          64.0,
+          34.5
+        ]
+      ]
+    },
+    {
+      "name": "Basin & Reliquary Road",
+      "points": [
+        [
+          43.0,
+          43.0
+        ],
+        [
+          41.6,
+          38.2
+        ],
+        [
+          40.6,
+          33.8
+        ],
+        [
+          40.0,
+          31.0
+        ],
+        [
+          39.0,
+          28.0
+        ],
+        [
+          37.4,
+          23.2
+        ],
+        [
+          36.0,
+          17.0
+        ]
+      ]
+    },
+    {
+      "name": "Ghost Woods Spur",
+      "points": [
+        [
+          36.0,
+          17.0
+        ],
+        [
+          30.5,
+          18.5
+        ]
+      ]
+    },
+    {
+      "name": "Thorne's Folly Spur",
+      "points": [
+        [
+          41.6,
+          38.2
+        ],
+        [
+          37.5,
+          39.5
+        ]
+      ]
+    },
+    {
+      "name": "Western Basin Road",
+      "points": [
+        [
+          43.0,
+          43.0
+        ],
+        [
+          34.5,
+          45.2
+        ],
+        [
+          24.2,
+          48.0
+        ]
+      ]
+    },
+    {
+      "name": "Eastern Shelf Descent & Harrowed Road",
+      "points": [
+        [
+          75,
+          29.72
+        ],
+        [
+          73.8,
+          33
+        ],
+        [
+          72.5,
+          36.7
+        ],
+        [
+          73.4,
+          40.4
+        ],
+        [
+          74.5,
+          42
         ],
         [
           76,
-          35
+          44
         ],
         [
-          87,
-          32
+          75,
+          49
+        ],
+        [
+          73,
+          54.5
+        ],
+        [
+          68.5,
+          58.5
         ]
       ]
     },
     {
-      "name": "Thorne spur",
+      "name": "Cliffharbor Spur (East-Northeast)",
       "points": [
         [
-          27,
-          46
+          78.8,
+          46.2
         ],
         [
-          23,
-          46
+          84.2,
+          46.0
+        ],
+        [
+          88.5,
+          45.8
         ]
       ]
     },
     {
-      "name": "Eastern forest access",
+      "name": "Meadow to Cliffharbor Connector",
       "points": [
         [
-          27,
+          76.0,
+          44.0
+        ],
+        [
+          78.8,
+          46.2
+        ]
+      ]
+    },
+    {
+      "name": "West Ravine Gate path",
+      "points": [
+        [
+          74.5,
+          42
+        ],
+        [
+          73,
+          43
+        ],
+        [
+          71.8,
+          44.6
+        ]
+      ]
+    },
+    {
+      "name": "Reedhook causeway approach",
+      "points": [
+        [
+          24.2,
           48
         ],
         [
-          31,
-          47
+          23.6,
+          52
         ],
         [
-          34,
-          47
+          22.5,
+          56
         ],
         [
-          33,
-          43
-        ]
-      ]
-    },
-    {
-      "name": "Eastern north-south road",
-      "points": [
-        [
-          62.17,
-          34.54
-        ],
-        [
-          62.73,
-          36.36
-        ],
-        [
-          63.01,
-          37.9
-        ]
-      ]
-    },
-    {
-      "name": "Cargo approach",
-      "points": [
-        [
-          61.4,
-          37.9
-        ],
-        [
-          61.33,
-          38.39
-        ],
-        [
-          61.68,
-          38.88
-        ]
-      ]
-    },
-    {
-      "name": "Public approach",
-      "points": [
-        [
-          62.1,
-          37.9
-        ],
-        [
-          62.1,
-          38.53
-        ],
-        [
-          62.1,
-          38.88
-        ]
-      ]
-    },
-    {
-      "name": "East cave track",
-      "points": [
-        [
-          62.66,
-          37.9
-        ],
-        [
-          62.94,
-          38.6
-        ],
-        [
-          63.15,
-          39.37
-        ]
-      ]
-    },
-    {
-      "name": "Eastern shelf descent",
-      "points": [
-        [
-          63.15,
-          39.37
-        ],
-        [
-          63.5,
-          39.72
-        ],
-        [
-          64.2,
-          40.07
-        ],
-        [
-          64.97,
-          40.35
-        ],
-        [
-          65.18,
-          40.7
-        ],
-        [
-          65.18,
-          41.26
+          21.5,
+          59
         ]
       ]
     }
   ],
   "sites": [
     [
-      "W1",
-      "Oakhaven",
-      27,
-      52
-    ],
-    [
-      "W2",
-      "Thorne's Folly",
-      23,
-      46
-    ],
-    [
-      "W3",
-      "Old Ada-Rell Estate",
-      33,
-      43
-    ],
-    [
-      "W4",
-      "Spore-scarred Logging Camp",
-      34,
-      47
-    ],
-    [
-      "W5",
-      "Timber flumes",
-      33,
-      49
-    ],
-    [
-      "W6",
-      "Fallow farm",
-      23,
-      54
-    ],
-    [
-      "W7",
-      "Reed cattle grounds",
-      24,
-      57
-    ],
-    [
-      "W8",
-      "Miller's Watermill",
-      29,
-      56
-    ],
-    [
-      "W9",
-      "Mud-market tents",
-      30,
-      54
+      "G1",
+      "Needlewash Gorge",
+      69.0,
+      18.0
     ],
     [
       "N1",
       "Reliquary Grounds",
-      27,
-      27
+      36.0,
+      17.0
     ],
     [
       "N2",
       "Dead Man's Curve",
-      27,
-      34
+      39.0,
+      28.0
     ],
     [
       "N3",
-      "West-road connection",
-      27,
-      37
+      "West-road junction south of Dead Man’s Curve",
+      40.0,
+      31.0
     ],
     [
       "N4",
       "Ghost Woods",
-      23,
-      27
+      30.5,
+      18.5
     ],
     [
       "N5",
       "Shrouded Road Mire",
-      27,
-      39
+      40.6,
+      33.8
+    ],
+    [
+      "N6",
+      "Iron Canopy Outpost",
+      35.2,
+      23.8
+    ],
+    [
+      "W1",
+      "Oakhaven",
+      43.0,
+      43.0
+    ],
+    [
+      "W2",
+      "Thorne's Folly",
+      37.5,
+      39.5
+    ],
+    [
+      "W3",
+      "Old Ada-Rell Estate",
+      46.5,
+      39.5
+    ],
+    [
+      "W4",
+      "Spore-Scarred Logging Camp",
+      47.5,
+      41.8
+    ],
+    [
+      "W5",
+      "Timber Flumes",
+      46.2,
+      43.2
+    ],
+    [
+      "W6",
+      "Fallow Farm",
+      39.5,
+      45.5
+    ],
+    [
+      "W7",
+      "Reed Cattle Grounds",
+      38.5,
+      48.0
+    ],
+    [
+      "W8",
+      "Miller's Watermill",
+      45.2,
+      47.0
+    ],
+    [
+      "W9",
+      "Mud-Market Tents",
+      45.0,
+      45.2
     ],
     [
       "S1",
-      "Drowned March",
-      32,
-      62
+      "Reedhook, Drowned March",
+      21.5,
+      59.0
     ],
     [
       "E1",
       "Eagle's Nest",
-      62.17,
-      34.54
+      64.0,
+      21.0
     ],
     [
       "E2",
       "Talon Outpost",
-      62.73,
-      36.36
+      71.0,
+      26.0
     ],
     [
       "E3",
       "T-junction",
-      63.01,
-      37.9
+      72.0,
+      29.0
+    ],
+    [
+      "E4",
+      "Limestone overlook",
+      65.5,
+      35.5
     ],
     [
       "E5",
-      "Tiny meadow / east entrance",
-      65.18,
-      40.8
+      "Elven Highland Meadow",
+      76.0,
+      44.0
     ],
     [
       "E6",
       "Ilyrath",
-      83,
-      30
+      85.5,
+      34.0
+    ],
+    [
+      "E7",
+      "Elen-Solaar Ruins",
+      79.5,
+      38.5
+    ],
+    [
+      "E8",
+      "Eastern gatehouse",
+      75.0,
+      49.0
+    ],
+    [
+      "V1",
+      "Vael-Solaar Ruins",
+      73.0,
+      54.5
+    ],
+    [
+      "V2",
+      "Sanctuary of the Broken Vigil",
+      68.5,
+      58.5
+    ],
+    [
+      "C1",
+      "Cliffharbor cove and docks",
+      88.5,
+      45.8
+    ],
+    [
+      "C2",
+      "Jonas’s Lighthouse",
+      90.1,
+      48.1
+    ],
+    [
+      "E9",
+      "West Ravine Gate",
+      71.8,
+      44.6
     ]
   ],
   "eastern_district": {
     "origin": [
-      60,
-      33
+      62,
+      20
     ],
-    "scale": 0.07,
+    "scale": 0.2,
     "bounds": [
-      60,
-      33,
-      67,
-      43.5
+      62,
+      20,
+      82,
+      52
     ],
     "regional_anchors": {
       "Eagles Nest": [
-        31,
-        22
+        10.0,
+        5.0
       ],
       "Talon": [
-        39,
-        48
+        45.0,
+        30.0
       ],
       "T": [
-        43,
-        70
-      ],
-      "East cave": [
-        45,
-        91
+        50.0,
+        45.0
       ],
       "Meadow": [
-        74,
-        110
+        70.0,
+        120.0
       ],
       "East gate": [
-        74,
-        118
+        65.0,
+        145.0
+      ],
+      "West Ravine Gate": [
+        49.0,
+        123.0
       ],
       "Western service terrace": [
-        26.5,
-        85
+        15.25,
+        77.5
       ],
       "Eastern service terrace": [
-        33.5,
-        85
+        19.75,
+        77.5
+      ],
+      "Elen-Solaar": [
+        87.5,
+        92.5
+      ],
+      "Needlewash Gorge": [
+        35.0,
+        -10.0
       ]
     }
   },
-  "authority": "Current playable schematic geography; owner-confirmed relative regional relationships, reconciled 2026-12-03. Coordinates are planning units, not measured miles.",
+  "authority": "Current playable schematic geography under the 29 December 2026 amendment. Positions are planning anchors.",
   "land_key": "the-vael",
   "coordinate_units": "schematic",
   "geographic_status": "current playable atlas geometry",
@@ -1390,311 +2095,403 @@
             "type": "polygon",
             "outer": [
               [
-                392,
-                128
+                585.6,
+                145.6
               ],
               [
-                464,
-                112
+                620.0,
+                160.0
               ],
               [
-                520,
-                176
+                668.0,
+                153.6
               ],
               [
-                616,
-                152
+                728.0,
+                145.6
               ],
               [
-                696,
-                192
+                788.0,
+                160.0
               ],
               [
-                784,
-                176
+                840.0,
+                156.0
               ],
               [
-                856,
-                232
+                880.0,
+                184.0
               ],
               [
-                928,
-                264
+                872.0,
+                230.4
               ],
               [
-                960,
-                352
+                894.4,
+                256.0
               ],
               [
-                928,
-                440
+                888.0,
+                284.0
               ],
               [
-                976,
-                512
+                921.6,
+                312.0
               ],
               [
-                904,
-                576
+                942.4,
+                360.0
               ],
               [
-                856,
-                648
+                934.4,
+                404.0
               ],
               [
-                744,
-                680
+                921.6,
+                425.6
               ],
               [
-                664,
-                656
+                908.8,
+                440.0
               ],
               [
-                592,
-                704
+                915.2,
+                454.4
               ],
               [
-                504,
-                680
+                934.4,
+                459.2
               ],
               [
-                456,
-                632
+                926.4,
+                481.6
               ],
               [
-                376,
-                640
+                899.2,
+                502.4
               ],
               [
-                304,
-                576
+                862.4,
+                529.6
               ],
               [
-                256,
-                504
+                833.6,
+                572.0
               ],
               [
-                288,
-                424
+                792.0,
+                606.4
               ],
               [
-                240,
-                360
+                737.6,
+                620.8
               ],
               [
-                264,
-                280
+                692.0,
+                630.4
               ],
               [
-                296,
-                240
+                649.6,
+                624.0
               ],
               [
-                360,
-                200
+                603.2,
+                648.0
               ],
               [
-                392,
-                128
+                552.0,
+                656.0
+              ],
+              [
+                505.6,
+                641.6
+              ],
+              [
+                465.6,
+                624.0
+              ],
+              [
+                408.0,
+                638.4
+              ],
+              [
+                353.6,
+                624.0
+              ],
+              [
+                313.6,
+                598.4
+              ],
+              [
+                283.2,
+                563.2
+              ],
+              [
+                265.6,
+                504.0
+              ],
+              [
+                275.2,
+                440.0
+              ],
+              [
+                259.2,
+                392.0
+              ],
+              [
+                291.2,
+                360.0
+              ],
+              [
+                329.6,
+                344.0
+              ],
+              [
+                304.0,
+                312.0
+              ],
+              [
+                272.0,
+                278.4
+              ],
+              [
+                281.6,
+                233.6
+              ],
+              [
+                320.0,
+                200.0
+              ],
+              [
+                376.0,
+                184.0
+              ],
+              [
+                428.0,
+                161.6
+              ],
+              [
+                480.0,
+                152.0
+              ],
+              [
+                528.0,
+                145.6
+              ],
+              [
+                560,
+                142.4
               ]
             ]
-          }
-        },
-        {
-          "id": "region_0",
-          "kind": "terrain",
-          "profile_id": "snow",
-          "description": "Northern alpine belt; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
-          "geometry": {
-            "type": "polygon",
-            "outer": [
-              [
-                456,
-                264
-              ],
-              [
-                552,
-                256
-              ],
-              [
-                640,
-                272
-              ],
-              [
-                736,
-                264
-              ],
-              [
-                824,
-                304
-              ],
-              [
-                856,
-                264
-              ],
-              [
-                784,
-                208
-              ],
-              [
-                696,
-                216
-              ],
-              [
-                624,
-                184
-              ],
-              [
-                528,
-                200
-              ],
-              [
-                464,
-                136
-              ],
-              [
-                400,
-                144
-              ],
-              [
-                352,
-                224
-              ],
-              [
-                384,
-                296
-              ]
-            ],
-            "holes": []
-          }
-        },
-        {
-          "id": "region_1",
-          "kind": "biome",
-          "profile_id": "forest",
-          "description": "Ironwood forest country; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
-          "geometry": {
-            "type": "polygon",
-            "outer": [
-              [
-                368,
-                480
-              ],
-              [
-                424,
-                488
-              ],
-              [
-                472,
-                480
-              ],
-              [
-                512,
-                456
-              ],
-              [
-                520,
-                400
-              ],
-              [
-                456,
-                384
-              ],
-              [
-                392,
-                392
-              ],
-              [
-                320,
-                384
-              ],
-              [
-                320,
-                432
-              ]
-            ],
-            "holes": []
-          }
-        },
-        {
-          "id": "region_2",
-          "kind": "biome",
-          "profile_id": "wetland",
-          "description": "Mistwater wet corridor; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
-          "geometry": {
-            "type": "polygon",
-            "outer": [
-              [
-                504,
-                392
-              ],
-              [
-                584,
-                400
-              ],
-              [
-                680,
-                408
-              ],
-              [
-                688,
-                384
-              ],
-              [
-                624,
-                360
-              ],
-              [
-                520,
-                352
-              ],
-              [
-                424,
-                360
-              ],
-              [
-                424,
-                384
-              ]
-            ],
-            "holes": []
           }
         },
         {
           "id": "region_3",
           "kind": "terrain",
           "profile_id": "plain",
-          "description": "Central living plains; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+          "description": "Central Living Plains. Follow the supplied geographic boundaries.",
           "geometry": {
             "type": "polygon",
             "outer": [
               [
-                504,
-                600
+                603.2,
+                648.0
               ],
               [
-                592,
-                640
+                649.6,
+                624.0
               ],
               [
-                656,
-                584
+                692.0,
+                630.4
               ],
               [
-                664,
-                488
+                694.896376,
+                629.79024
               ],
               [
-                632,
-                392
+                680.0,
+                384.0
               ],
               [
-                496,
-                416
+                416.0,
+                384.0
               ],
               [
-                472,
-                520
+                392.0,
+                528.0
+              ],
+              [
+                431.222856,
+                632.594288
+              ],
+              [
+                465.6,
+                624.0
+              ],
+              [
+                505.6,
+                641.6
+              ],
+              [
+                541.753944,
+                652.820192
+              ],
+              [
+                580.0,
+                651.625
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_10",
+          "kind": "terrain",
+          "profile_id": "plain",
+          "description": "Western Foothills & Headland. Follow the supplied geographic boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                455.665672,
+                626.483584
+              ],
+              [
+                440.0,
+                368.0
+              ],
+              [
+                300.0,
+                356.333336
+              ],
+              [
+                291.2,
+                360.0
+              ],
+              [
+                259.2,
+                392.0
+              ],
+              [
+                275.2,
+                440.0
+              ],
+              [
+                265.6,
+                504.0
+              ],
+              [
+                283.2,
+                563.2
+              ],
+              [
+                313.6,
+                598.4
+              ],
+              [
+                353.6,
+                624.0
+              ],
+              [
+                383.822224,
+                632.0
+              ],
+              [
+                433.6,
+                632.0
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_0",
+          "kind": "terrain",
+          "profile_id": "rock",
+          "description": "Traversable granite-and-slate alpine terrain and rocky sub-arctic upland. Snow stays on high summits and in the far north.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                872.0,
+                230.4
+              ],
+              [
+                880.0,
+                184.0
+              ],
+              [
+                840.0,
+                156.0
+              ],
+              [
+                788.0,
+                160.0
+              ],
+              [
+                728.0,
+                145.6
+              ],
+              [
+                668.0,
+                153.6
+              ],
+              [
+                620.0,
+                160.0
+              ],
+              [
+                585.6,
+                145.6
+              ],
+              [
+                560.0,
+                142.4
+              ],
+              [
+                528.0,
+                145.6
+              ],
+              [
+                480.0,
+                152.0
+              ],
+              [
+                428.0,
+                161.6
+              ],
+              [
+                376.0,
+                184.0
+              ],
+              [
+                338.666664,
+                194.666664
+              ],
+              [
+                360.0,
+                232.0
+              ],
+              [
+                488.0,
+                256.0
+              ],
+              [
+                592.0,
+                296.0
+              ],
+              [
+                680.0,
+                272.0
+              ],
+              [
+                776.0,
+                256.0
+              ],
+              [
+                882.029848,
+                241.862688
               ]
             ],
             "holes": []
@@ -1704,141 +2501,45 @@
           "id": "region_4",
           "kind": "biome",
           "profile_id": "forest",
-          "description": "Eastern coastal forest; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+          "description": "Eastern Coastal Forest. Follow the supplied geographic boundaries.",
           "geometry": {
             "type": "polygon",
             "outer": [
               [
-                816,
-                440
+                934.4,
+                404.0
               ],
               [
-                904,
-                424
+                942.4,
+                360.0
               ],
               [
-                936,
-                352
+                921.6,
+                312.0
               ],
               [
-                912,
-                280
+                888.0,
+                284.0
               ],
               [
-                792,
-                280
+                894.4,
+                256.0
               ],
               [
-                752,
-                400
-              ]
-            ],
-            "holes": []
-          }
-        },
-        {
-          "id": "region_5",
-          "kind": "biome",
-          "profile_id": "forest",
-          "description": "Western basin woodland; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
-          "geometry": {
-            "type": "polygon",
-            "outer": [
-              [
-                384,
-                584
+                776.0,
+                256.0
               ],
               [
-                472,
-                568
+                768.0,
+                376.0
               ],
               [
-                488,
-                528
+                840.0,
+                424.0
               ],
               [
-                456,
-                480
-              ],
-              [
-                392,
-                480
-              ],
-              [
-                328,
-                464
-              ],
-              [
-                320,
-                544
-              ]
-            ],
-            "holes": []
-          }
-        },
-        {
-          "id": "region_6",
-          "kind": "biome",
-          "profile_id": "wetland",
-          "description": "Drowned March; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
-          "geometry": {
-            "type": "polygon",
-            "outer": [
-              [
-                464,
-                608
-              ],
-              [
-                488,
-                584
-              ],
-              [
-                472,
-                552
-              ],
-              [
-                432,
-                552
-              ],
-              [
-                424,
-                592
-              ]
-            ],
-            "holes": []
-          }
-        },
-        {
-          "id": "region_7",
-          "kind": "biome",
-          "profile_id": "wetland",
-          "description": "Western wet woods; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
-          "geometry": {
-            "type": "polygon",
-            "outer": [
-              [
-                600,
-                464
-              ],
-              [
-                696,
-                464
-              ],
-              [
-                720,
-                424
-              ],
-              [
-                696,
-                392
-              ],
-              [
-                560,
-                400
-              ],
-              [
-                544,
-                440
+                930.82884,
+                410.026336
               ]
             ],
             "holes": []
@@ -1848,29 +2549,297 @@
           "id": "region_8",
           "kind": "biome",
           "profile_id": "forest",
-          "description": "Eastern elven valley; use its supplied boundaries and ordinary physical terrain. Retain its supplied land boundaries.",
+          "description": "Eastern Elven Valley (Elen-Solaar). Follow the supplied geographic boundaries.",
           "geometry": {
             "type": "polygon",
             "outer": [
               [
-                808,
-                512
+                704.0,
+                472.0
               ],
               [
-                856,
-                472
+                872.0,
+                472.0
               ],
               [
-                832,
-                400
+                880.0,
+                352.0
               ],
               [
-                728,
-                400
+                704.0,
+                344.0
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_1",
+          "kind": "biome",
+          "profile_id": "forest",
+          "description": "Ironwood Forest and wooded mountain passes. Follow the supplied geographic boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                281.6,
+                233.6
               ],
               [
-                744,
-                488
+                272.0,
+                278.4
+              ],
+              [
+                304.0,
+                312.0
+              ],
+              [
+                329.6,
+                344.0
+              ],
+              [
+                306.909088,
+                353.454544
+              ],
+              [
+                312.0,
+                360.0
+              ],
+              [
+                404.0,
+                380.0
+              ],
+              [
+                464.0,
+                412.0
+              ],
+              [
+                508.0,
+                432.0
+              ],
+              [
+                572.0,
+                436.0
+              ],
+              [
+                596.0,
+                392.0
+              ],
+              [
+                588.0,
+                304.0
+              ],
+              [
+                536.0,
+                248.0
+              ],
+              [
+                472.0,
+                200.0
+              ],
+              [
+                320.0,
+                200.0
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_5",
+          "kind": "biome",
+          "profile_id": "forest",
+          "description": "Pines run continuously from north of Oakhaven through the wooded passes into Ironwood Forest, above the settlement clearing.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                408.0,
+                376.0
+              ],
+              [
+                432.0,
+                408.0
+              ],
+              [
+                496.0,
+                432.0
+              ],
+              [
+                520.0,
+                416.0
+              ],
+              [
+                552.0,
+                424.0
+              ],
+              [
+                576.0,
+                416.0
+              ],
+              [
+                584.0,
+                376.0
+              ],
+              [
+                552.0,
+                344.0
+              ],
+              [
+                496.0,
+                312.0
+              ],
+              [
+                440.0,
+                328.0
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_2",
+          "kind": "biome",
+          "profile_id": "wetland",
+          "description": "Mistwater wet corridor. Follow the supplied geographic boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                564.0,
+                356.0
+              ],
+              [
+                616.0,
+                364.0
+              ],
+              [
+                700.0,
+                356.0
+              ],
+              [
+                696.0,
+                308.0
+              ],
+              [
+                568.0,
+                304.0
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_7",
+          "kind": "biome",
+          "profile_id": "wetland",
+          "description": "Western Wet Woods. Follow the supplied geographic boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                616.0,
+                504.0
+              ],
+              [
+                704.0,
+                496.0
+              ],
+              [
+                700.0,
+                428.0
+              ],
+              [
+                620.0,
+                432.0
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_6",
+          "kind": "biome",
+          "profile_id": "wetland",
+          "description": "Compact Drowned March. Follow the supplied geographic boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                328.0,
+                568.0
+              ],
+              [
+                368.0,
+                585.6
+              ],
+              [
+                409.6,
+                577.6
+              ],
+              [
+                414.4,
+                534.4
+              ],
+              [
+                380.0,
+                516.0
+              ],
+              [
+                332.0,
+                521.6
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_11",
+          "kind": "biome",
+          "profile_id": "forest",
+          "description": "Continuous walkable green woodland and low coastal hills along the living southeast shore, below the inland blight.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                692.0,
+                630.4
+              ],
+              [
+                737.6,
+                620.8
+              ],
+              [
+                792.0,
+                606.4
+              ],
+              [
+                833.6,
+                572.0
+              ],
+              [
+                862.4,
+                529.6
+              ],
+              [
+                881.227904,
+                515.68372
+              ],
+              [
+                872.0,
+                488.0
+              ],
+              [
+                664.0,
+                536.0
+              ],
+              [
+                664.0,
+                600.0
+              ],
+              [
+                681.268048,
+                628.78008
               ]
             ],
             "holes": []
@@ -1880,29 +2849,161 @@
           "id": "region_9",
           "kind": "terrain",
           "profile_id": "plain",
-          "description": "Localized eastern necrotic disturbance in this small supplied patch only: pallid ground, sickened scrub and damaged roots. Do not spread it to the rest of The Vael. Retain its supplied land boundaries.",
+          "description": "Compact inland Harrowed blight south of the eastern gate, with pallid ground and damaged vegetation confined to this area.",
           "geometry": {
             "type": "polygon",
             "outer": [
               [
-                732.8,
-                464
+                712.0,
+                524.0
               ],
               [
-                744,
-                456
+                732.0,
+                568.0
               ],
               [
-                732.8,
-                417.6
+                796.0,
+                564.0
               ],
               [
-                721.2,
-                415.2
+                832.0,
+                524.0
               ],
               [
-                721.6,
-                432
+                820.0,
+                472.0
+              ],
+              [
+                724.0,
+                480.0
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_12",
+          "kind": "terrain",
+          "profile_id": "rock",
+          "description": "Jagged dark sea cliffs at Cliffharbor northeast of the Harrowed Verge, with tidal caves, a breakwater and whaling docks.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                899.2,
+                502.4
+              ],
+              [
+                926.4,
+                481.6
+              ],
+              [
+                934.4,
+                459.2
+              ],
+              [
+                915.2,
+                454.4
+              ],
+              [
+                908.8,
+                440.0
+              ],
+              [
+                921.6,
+                425.6
+              ],
+              [
+                934.4,
+                404.0
+              ],
+              [
+                936.290912,
+                393.6
+              ],
+              [
+                852.0,
+                393.6
+              ],
+              [
+                856.0,
+                424.0
+              ],
+              [
+                854.4,
+                472.0
+              ],
+              [
+                876.0,
+                508.0
+              ],
+              [
+                892.893288,
+                507.061488
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_13",
+          "kind": "terrain",
+          "profile_id": "plain",
+          "description": "Elven Highland Meadow. Follow the supplied geographic boundaries.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                793.6,
+                443.2
+              ],
+              [
+                824.0,
+                441.6
+              ],
+              [
+                820.8,
+                420.8
+              ],
+              [
+                795.2,
+                420.8
+              ]
+            ],
+            "holes": []
+          }
+        },
+        {
+          "id": "region_14",
+          "kind": "terrain",
+          "profile_id": "snow",
+          "description": "Restricted snow cover at the highest northern granite-and-slate summits.",
+          "geometry": {
+            "type": "polygon",
+            "outer": [
+              [
+                716.0,
+                184.8
+              ],
+              [
+                748.0,
+                193.6
+              ],
+              [
+                780.0,
+                187.2
+              ],
+              [
+                766.4,
+                170.4
+              ],
+              [
+                732.0,
+                164.0
+              ],
+              [
+                692.0,
+                172.8
               ]
             ],
             "holes": []
@@ -1911,37 +3012,41 @@
         {
           "id": "ridge_0",
           "kind": "ridge",
-          "description": "ridge",
+          "description": "Northern Alpine Belt",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                352,
-                240
+                376.0,
+                208.0
               ],
               [
-                416,
-                192
+                432.0,
+                184.0
               ],
               [
-                504,
-                216
+                496.0,
+                184.0
               ],
               [
-                584,
-                208
+                552.0,
+                171.2
               ],
               [
-                672,
-                224
+                616.0,
+                176.0
               ],
               [
-                760,
-                232
+                680.0,
+                184.0
               ],
               [
-                840,
-                272
+                752.0,
+                177.6
+              ],
+              [
+                832.0,
+                185.6
               ]
             ]
           }
@@ -1949,21 +3054,29 @@
         {
           "id": "ridge_1",
           "kind": "ridge",
-          "description": "ridge",
+          "description": "NE to Central Alpine Spine",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                400,
-                160
+                792.0,
+                196.0
               ],
               [
-                432,
-                208
+                728.0,
+                214.4
               ],
               [
-                488,
-                240
+                664.0,
+                244.0
+              ],
+              [
+                604.0,
+                284.0
+              ],
+              [
+                580.0,
+                312.0
               ]
             ]
           }
@@ -1971,33 +3084,29 @@
         {
           "id": "ridge_2",
           "kind": "ridge",
-          "description": "ridge",
+          "description": "Central Interior Divide",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                616,
-                240
+                588.0,
+                316.0
               ],
               [
-                664,
-                264
+                612.0,
+                356.0
               ],
               [
-                696,
-                320
+                633.6,
+                400.0
               ],
               [
-                696,
-                384
+                636.0,
+                456.0
               ],
               [
-                712,
-                448
-              ],
-              [
-                680,
-                512
+                620.0,
+                504.0
               ]
             ]
           }
@@ -2005,21 +3114,65 @@
         {
           "id": "ridge_3",
           "kind": "ridge",
-          "description": "ridge",
+          "description": "Western Shoulder Ridge (West of Pass 1)",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                352,
-                280
+                398.4,
+                409.6
               ],
               [
-                328,
-                328
+                422.4,
+                384.0
               ],
               [
-                312,
-                392
+                441.6,
+                363.2
+              ]
+            ]
+          }
+        },
+        {
+          "id": "ridge_4",
+          "kind": "ridge",
+          "description": "Mid-Pass Ridge Spur (Between Wooded Passes)",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                491.2,
+                374.4
+              ],
+              [
+                505.6,
+                358.4
+              ]
+            ]
+          }
+        },
+        {
+          "id": "ridge_5",
+          "kind": "ridge",
+          "description": "Southwestern Flank Ridge",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                428.0,
+                457.6
+              ],
+              [
+                452.0,
+                505.6
+              ],
+              [
+                467.2,
+                553.6
+              ],
+              [
+                473.6,
+                600.0
               ]
             ]
           }
@@ -2027,33 +3180,41 @@
         {
           "id": "river_0",
           "kind": "river",
-          "description": "Western headwater",
+          "description": "Northern Glacial Meltwater",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                360,
-                272
+                584.0,
+                176.0
               ],
               [
-                344,
-                336
+                544.0,
+                224.0
               ],
               [
-                344,
-                400
+                488.0,
+                280.0
               ],
               [
-                352,
-                456
+                432.0,
+                336.0
               ],
               [
-                392,
-                488
+                384.0,
+                408.0
               ],
               [
-                424,
-                504
+                352.0,
+                472.0
+              ],
+              [
+                324.0,
+                529.6
+              ],
+              [
+                283.2,
+                563.2
               ]
             ]
           }
@@ -2061,37 +3222,25 @@
         {
           "id": "river_1",
           "kind": "river",
-          "description": "Eastern forest tributary",
+          "description": "Ironwood Tributary",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                472,
-                280
+                348.0,
+                248.0
               ],
               [
-                480,
-                344
+                377.6,
+                300.0
               ],
               [
-                472,
-                400
+                393.6,
+                353.6
               ],
               [
-                472,
-                432
-              ],
-              [
-                472,
-                456
-              ],
-              [
-                464,
-                472
-              ],
-              [
-                424,
-                504
+                384.0,
+                408.0
               ]
             ]
           }
@@ -2099,41 +3248,25 @@
         {
           "id": "river_2",
           "kind": "river",
-          "description": "Oakhaven downstream river",
+          "description": "Oakhaven Northern Headwater",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                424,
-                504
+                576.0,
+                280.0
               ],
               [
-                432,
-                528
+                564.8,
+                329.6
               ],
               [
-                448,
-                552
+                553.6,
+                377.6
               ],
               [
-                456,
-                576
-              ],
-              [
-                424,
-                600
-              ],
-              [
-                368,
-                608
-              ],
-              [
-                328.39816,
-                597.152072
-              ],
-              [
-                328.132416,
-                597.451032
+                544.0,
+                424.0
               ]
             ]
           }
@@ -2141,33 +3274,25 @@
         {
           "id": "river_3",
           "kind": "river",
-          "description": "Central river",
+          "description": "Oakhaven Western Upland Stream",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                664,
-                304
+                456.0,
+                393.6
               ],
               [
-                632,
-                376
+                492.0,
+                404.8
               ],
               [
-                568,
-                440
+                521.6,
+                416.0
               ],
               [
-                576,
-                536
-              ],
-              [
-                608,
-                608
-              ],
-              [
-                664,
-                656
+                544.0,
+                424.0
               ]
             ]
           }
@@ -2175,37 +3300,25 @@
         {
           "id": "river_4",
           "kind": "river",
-          "description": "Eastern drainage",
+          "description": "Oakhaven Eastern Forest Tributary",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                720,
-                296
+                601.6,
+                360.0
               ],
               [
-                728,
-                352
+                582.4,
+                395.2
               ],
               [
-                728,
-                400
+                564.0,
+                416.0
               ],
               [
-                760,
-                448
-              ],
-              [
-                744,
-                520
-              ],
-              [
-                760,
-                608
-              ],
-              [
-                744,
-                680
+                544.0,
+                424.0
               ]
             ]
           }
@@ -2213,21 +3326,93 @@
         {
           "id": "river_5",
           "kind": "river",
-          "description": "Coastal stream",
+          "description": "Central Trunk River (Single-Channel Estuary)",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                824,
-                312
+                544.0,
+                424.0
               ],
               [
-                872,
-                328
+                556.8,
+                473.6
               ],
               [
-                960,
-                352
+                561.6,
+                529.6
+              ],
+              [
+                556.8,
+                592.0
+              ],
+              [
+                552.0,
+                656.0
+              ]
+            ]
+          }
+        },
+        {
+          "id": "river_6",
+          "kind": "river",
+          "description": "Eastern Valley Stream (Single-Channel Outlet)",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                736.0,
+                240.0
+              ],
+              [
+                776.0,
+                297.6
+              ],
+              [
+                800.0,
+                361.6
+              ],
+              [
+                806.4,
+                430.4
+              ],
+              [
+                782.4,
+                488.0
+              ],
+              [
+                736.0,
+                537.6
+              ],
+              [
+                705.6,
+                590.4
+              ],
+              [
+                692.0,
+                630.4
+              ]
+            ]
+          }
+        },
+        {
+          "id": "river_7",
+          "kind": "river",
+          "description": "Eastern Coastal Stream",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                824.0,
+                280.0
+              ],
+              [
+                873.6,
+                300.8
+              ],
+              [
+                921.6,
+                312.0
               ]
             ]
           }
@@ -2235,101 +3420,65 @@
         {
           "id": "road_0",
           "kind": "road",
-          "description": "Basin and Reliquary road",
+          "description": "Northern Alpine Through-Road (North of Eagle's Nest)",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                416,
-                496
+                736,
+                182.4
               ],
               [
-                416,
-                464
+                725.92,
+                204.8
               ],
               [
-                416,
-                424
+                721.6,
+                214.4
               ],
               [
-                416,
-                392
+                716.8,
+                231.2
               ],
               [
-                416,
-                376
-              ],
-              [
-                416,
-                352
-              ],
-              [
-                416,
-                320
-              ],
-              [
-                416,
-                296
-              ],
-              [
-                432,
-                272
+                712,
+                248
               ]
             ]
           }
         },
         {
           "id": "road_1",
-          "kind": "road",
-          "description": "West-to-east regional road",
+          "kind": "path",
+          "description": "Gorge Descent Spur (North)",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                416,
-                376
+                725.92,
+                204.8
               ],
               [
-                496,
-                376
-              ],
-              [
-                568,
-                368
-              ],
-              [
-                640,
-                376
-              ],
-              [
-                704.08,
-                383.2
-              ],
-              [
-                808,
-                360
-              ],
-              [
-                896,
-                336
+                748.8,
+                216.0
               ]
             ]
           }
         },
         {
           "id": "road_2",
-          "kind": "road",
-          "description": "Thorne spur",
+          "kind": "path",
+          "description": "Gorge Descent Spur (South)",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                416,
-                448
+                716.8,
+                231.2
               ],
               [
-                384,
-                448
+                745.6,
+                235.2
               ]
             ]
           }
@@ -2337,25 +3486,25 @@
         {
           "id": "road_3",
           "kind": "road",
-          "description": "Eastern forest access",
+          "description": "Eagle's Nest to Talon to T-Junction",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                416,
-                464
+                712.0,
+                248.0
               ],
               [
-                448,
-                456
+                742.4,
+                268.8
               ],
               [
-                472,
-                456
+                768.0,
+                288.0
               ],
               [
-                464,
-                424
+                776.0,
+                312.0
               ]
             ]
           }
@@ -2363,43 +3512,75 @@
         {
           "id": "road_4",
           "kind": "road",
-          "description": "Eastern north-south road",
+          "description": "East-West Regional Road",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                697.36,
-                356.32
+                520.0,
+                328.0
               ],
               [
-                701.84,
-                370.88
+                568.0,
+                332.0
               ],
               [
-                704.08,
-                383.2
+                624.0,
+                324.0
+              ],
+              [
+                672.0,
+                328.0
+              ],
+              [
+                712.0,
+                324.0
+              ],
+              [
+                732.8,
+                320.0
+              ],
+              [
+                753.6,
+                316.8
+              ],
+              [
+                776.0,
+                312.0
+              ],
+              [
+                800,
+                317.76
+              ],
+              [
+                816.0,
+                321.6
+              ],
+              [
+                856.0,
+                336.0
+              ],
+              [
+                884.0,
+                352.0
               ]
             ]
           }
         },
         {
           "id": "road_5",
-          "kind": "road",
-          "description": "Cargo approach",
+          "kind": "path",
+          "description": "Eastern shelf track",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                691.2,
-                383.2
+                753.6,
+                316.8
               ],
               [
-                690.64,
-                387.12
-              ],
-              [
-                693.44,
-                391.04
+                756.0,
+                369.6
               ]
             ]
           }
@@ -2407,21 +3588,17 @@
         {
           "id": "road_6",
           "kind": "road",
-          "description": "Public approach",
+          "description": "Upper terrace approach",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                696.8,
-                383.2
+                732.8,
+                320.0
               ],
               [
-                696.8,
-                388.24
-              ],
-              [
-                696.8,
-                391.04
+                732.8,
+                355.2
               ]
             ]
           }
@@ -2429,21 +3606,17 @@
         {
           "id": "road_7",
           "kind": "road",
-          "description": "East cave track",
+          "description": "Western terrace approach",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                701.28,
-                383.2
+                712.0,
+                324.0
               ],
               [
-                703.52,
-                388.8
-              ],
-              [
-                705.2,
-                394.96
+                712.0,
+                356.0
               ]
             ]
           }
@@ -2451,34 +3624,503 @@
         {
           "id": "road_8",
           "kind": "road",
-          "description": "Eastern shelf descent",
+          "description": "Basin & Reliquary Road",
           "geometry": {
             "type": "polyline",
             "points": [
               [
-                705.2,
-                394.96
+                544.0,
+                424.0
               ],
               [
-                708,
-                397.76
+                532.8,
+                385.6
               ],
               [
-                713.6,
-                400.56
+                524.8,
+                350.4
               ],
               [
-                719.76,
-                402.8
+                520.0,
+                328.0
               ],
               [
-                721.44,
-                405.6
+                512.0,
+                304.0
               ],
               [
-                721.44,
-                410.08
+                499.2,
+                265.6
+              ],
+              [
+                488.0,
+                216.0
               ]
+            ]
+          }
+        },
+        {
+          "id": "road_9",
+          "kind": "road",
+          "description": "Ghost Woods Spur",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                488.0,
+                216.0
+              ],
+              [
+                444.0,
+                228.0
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_10",
+          "kind": "road",
+          "description": "Thorne's Folly Spur",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                532.8,
+                385.6
+              ],
+              [
+                500.0,
+                396.0
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_11",
+          "kind": "road",
+          "description": "Western Basin Road",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                544.0,
+                424.0
+              ],
+              [
+                476.0,
+                441.6
+              ],
+              [
+                393.6,
+                464.0
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_12",
+          "kind": "road",
+          "description": "Eastern Shelf Descent & Harrowed Road",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                800,
+                317.76
+              ],
+              [
+                790.4,
+                344
+              ],
+              [
+                780.0,
+                373.6
+              ],
+              [
+                787.2,
+                403.2
+              ],
+              [
+                796.0,
+                416
+              ],
+              [
+                808,
+                432
+              ],
+              [
+                800,
+                472
+              ],
+              [
+                784,
+                516.0
+              ],
+              [
+                748.0,
+                548.0
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_13",
+          "kind": "road",
+          "description": "Cliffharbor Spur (East-Northeast)",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                830.4,
+                449.6
+              ],
+              [
+                873.6,
+                448.0
+              ],
+              [
+                908.0,
+                446.4
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_14",
+          "kind": "path",
+          "description": "Meadow to Cliffharbor Connector",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                808.0,
+                432.0
+              ],
+              [
+                830.4,
+                449.6
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_15",
+          "kind": "path",
+          "description": "West Ravine Gate path",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                796.0,
+                416
+              ],
+              [
+                784,
+                424
+              ],
+              [
+                774.4,
+                436.8
+              ]
+            ]
+          }
+        },
+        {
+          "id": "road_16",
+          "kind": "path",
+          "description": "Reedhook causeway approach",
+          "geometry": {
+            "type": "polyline",
+            "points": [
+              [
+                393.6,
+                464
+              ],
+              [
+                388.8,
+                496
+              ],
+              [
+                380.0,
+                528
+              ],
+              [
+                372.0,
+                552
+              ]
+            ]
+          }
+        },
+        {
+          "id": "needlewash_gorge",
+          "kind": "site",
+          "name": "Needlewash Gorge",
+          "description": "Schematic gorge location north of the local ravine below Eagle’s Nest. Two short descent tracks connect to the road along the mountainside.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              752.0,
+              224.0
+            ]
+          }
+        },
+        {
+          "id": "vael_site_n1",
+          "kind": "site",
+          "name": "Reliquary Grounds",
+          "description": "Small schematic site mark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              488.0,
+              216.0
+            ]
+          }
+        },
+        {
+          "id": "vael_site_n2",
+          "kind": "site",
+          "name": "Dead Man's Curve",
+          "description": "Small schematic site mark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              512.0,
+              304.0
+            ]
+          }
+        },
+        {
+          "id": "vael_site_n3",
+          "kind": "site",
+          "name": "West-road junction south of Dead Man’s Curve",
+          "description": "Small schematic site mark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              520.0,
+              328.0
+            ]
+          }
+        },
+        {
+          "id": "vael_site_n4",
+          "kind": "site",
+          "name": "Ghost Woods",
+          "description": "Small schematic site mark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              444.0,
+              228.0
+            ]
+          }
+        },
+        {
+          "id": "vael_site_n5",
+          "kind": "site",
+          "name": "Shrouded Road Mire",
+          "description": "Small schematic site mark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              524.8,
+              350.4
+            ]
+          }
+        },
+        {
+          "id": "vael_site_w1",
+          "kind": "site",
+          "name": "Oakhaven",
+          "description": "Small schematic site mark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              544.0,
+              424.0
+            ]
+          }
+        },
+        {
+          "id": "vael_site_w2",
+          "kind": "site",
+          "name": "Thorne's Folly",
+          "description": "Small schematic site mark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              500.0,
+              396.0
+            ]
+          }
+        },
+        {
+          "id": "vael_site_w5",
+          "kind": "site",
+          "name": "Timber Flumes",
+          "description": "Small schematic site mark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              569.6,
+              425.6
+            ]
+          }
+        },
+        {
+          "id": "vael_site_w6",
+          "kind": "site",
+          "name": "Fallow Farm",
+          "description": "Small schematic site mark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              516.0,
+              444.0
+            ]
+          }
+        },
+        {
+          "id": "vael_site_w7",
+          "kind": "site",
+          "name": "Reed Cattle Grounds",
+          "description": "Small schematic site mark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              508.0,
+              464.0
+            ]
+          }
+        },
+        {
+          "id": "vael_site_w8",
+          "kind": "site",
+          "name": "Miller's Watermill",
+          "description": "Small schematic site mark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              561.6,
+              456.0
+            ]
+          }
+        },
+        {
+          "id": "vael_site_w9",
+          "kind": "site",
+          "name": "Mud-Market Tents",
+          "description": "Small schematic site mark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              560.0,
+              441.6
+            ]
+          }
+        },
+        {
+          "id": "talon_t_junction",
+          "kind": "junction",
+          "name": "T-junction",
+          "description": "Three-way ground junction south of Talon Outpost. The north road continues through Eagle’s Nest. Three southbound approaches branch separately to the west.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              776.0,
+              312.0
+            ]
+          }
+        },
+        {
+          "id": "limestone_overlook",
+          "kind": "site",
+          "name": "Limestone overlook",
+          "description": "High, wooded pale-limestone shelf overlooking the much lower living Elen-Solaar valley. Two low horizontal elven terrace buildings sit on the shelf.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              724.0,
+              364.0
+            ]
+          }
+        },
+        {
+          "id": "elen_solaar",
+          "kind": "site",
+          "name": "Elen-Solaar Ruins",
+          "description": "Ancient elven ruins in the lower wooded valley. Keep the site distinct from Vael-Solaar.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              836.0,
+              388.0
+            ]
+          }
+        },
+        {
+          "id": "eastern_gatehouse",
+          "kind": "entrance",
+          "name": "Eastern gatehouse",
+          "description": "The fortified stone gatehouse on the eastern descent from the tiny Elven Highland Meadow into the inland Harrowed Verge.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              800.0,
+              472.0
+            ]
+          }
+        },
+        {
+          "id": "vael_site_v1",
+          "kind": "site",
+          "name": "Vael-Solaar Ruins",
+          "description": "Small schematic site mark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              784.0,
+              516.0
+            ]
+          }
+        },
+        {
+          "id": "cliffharbor",
+          "kind": "site",
+          "name": "Cliffharbor cove and docks",
+          "description": "Small cliffside cove with the breakwater and whaling docks.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              908.0,
+              446.4
+            ]
+          }
+        },
+        {
+          "id": "jonas_lighthouse",
+          "kind": "site",
+          "name": "Jonas’s Lighthouse",
+          "description": "Tiny lighthouse standing on the sea cliff at Cliffharbor.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              920.8,
+              464.8
+            ]
+          }
+        },
+        {
+          "id": "offshore_flagship",
+          "kind": "site",
+          "name": "Offshore Flagship Wreck",
+          "description": "The old flagship wreck lies in open water off Cliffharbor. It is a maritime landmark.",
+          "geometry": {
+            "type": "point",
+            "position": [
+              953.6,
+              470.4
             ]
           }
         },
@@ -2492,8 +4134,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              697.36,
-              356.32
+              712.0,
+              248.0
             ]
           }
         },
@@ -2507,8 +4149,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              864,
-              320
+              884.0,
+              352.0
             ]
           }
         },
@@ -2522,8 +4164,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              701.84,
-              370.88
+              768.0,
+              288.0
             ]
           }
         },
@@ -2537,8 +4179,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              721.44,
-              406.4
+              808.0,
+              432.0
             ]
           }
         },
@@ -2552,8 +4194,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              691.2,
-              383.2
+              774.4,
+              436.8
             ]
           }
         },
@@ -2567,8 +4209,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              716.8,
-              412
+              748.0,
+              548.0
             ]
           }
         },
@@ -2582,8 +4224,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              700,
-              369.6
+              766.16,
+              286.72
             ]
           }
         },
@@ -2597,8 +4239,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              693.6,
-              356
+              708.24,
+              247.68
             ]
           }
         },
@@ -2612,8 +4254,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              692,
-              351.2
+              706.64,
+              242.88
             ]
           }
         },
@@ -2627,8 +4269,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              704,
-              352
+              718.64,
+              243.68
             ]
           }
         },
@@ -2642,8 +4284,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              698.4,
-              364
+              730.4,
+              261.6
             ]
           }
         },
@@ -2657,8 +4299,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              707.2,
-              390.4
+              784.8,
+              373.6
             ]
           }
         },
@@ -2672,8 +4314,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              715.2,
-              404
+              801.76,
+              429.6
             ]
           }
         },
@@ -2687,8 +4329,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              744,
-              416
+              855.2,
+              397.6
             ]
           }
         },
@@ -2702,8 +4344,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              742.4,
-              420
+              853.6,
+              401.6
             ]
           }
         },
@@ -2717,8 +4359,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              696,
-              345.6
+              710.64,
+              237.28
             ]
           }
         },
@@ -2732,8 +4374,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              720,
-              411.2
+              751.2,
+              547.2
             ]
           }
         },
@@ -2747,8 +4389,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              718.4,
-              414.4
+              749.6,
+              550.4
             ]
           }
         },
@@ -2762,8 +4404,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              731.2,
-              403.2
+              845.76,
+              384.8
             ]
           }
         },
@@ -2777,8 +4419,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              732.8,
-              404.8
+              847.36,
+              386.4
             ]
           }
         },
@@ -2792,8 +4434,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              724,
-              425.6
+              790.4,
+              488
             ]
           }
         },
@@ -2807,8 +4449,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              713.6,
-              372
+              779.76,
+              289.12
             ]
           }
         },
@@ -2822,8 +4464,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              862.4,
-              321.6
+              882.4,
+              353.6
             ]
           }
         },
@@ -2837,8 +4479,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              416,
-              307.2
+              491.2,
+              228.4
             ]
           }
         },
@@ -2852,8 +4494,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              403.2,
-              312
+              481.6,
+              270.4
             ]
           }
         },
@@ -2867,8 +4509,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              464,
-              424
+              572.0,
+              396.0
             ]
           }
         },
@@ -2882,8 +4524,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              472,
-              456
+              580.0,
+              414.4
             ]
           }
         },
@@ -2897,8 +4539,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              384,
-              296
+              444.0,
+              228.0
             ]
           }
         },
@@ -2912,8 +4554,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              414.4,
-              280
+              489.6,
+              201.2
             ]
           }
         },
@@ -2927,8 +4569,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              372,
-              307.2
+              443.6,
+              239.6
             ]
           }
         },
@@ -2942,8 +4584,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              400,
-              488
+              528,
+              416
             ]
           }
         },
@@ -2957,8 +4599,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              448,
-              456
+              560,
+              427.2
             ]
           }
         },
@@ -2972,8 +4614,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              840,
-              336
+              860.0,
+              368.0
             ]
           }
         },
@@ -2987,8 +4629,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              432,
-              280
+              507.2,
+              201.2
             ]
           }
         },
@@ -3002,8 +4644,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              456,
-              576
+              372.0,
+              552.0
             ]
           }
         },
@@ -3017,8 +4659,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              448,
-              584
+              364.0,
+              560.0
             ]
           }
         },
@@ -3032,8 +4674,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              424,
-              552
+              340.0,
+              528.0
             ]
           }
         },
@@ -3047,8 +4689,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              848,
-              337.6
+              868.0,
+              369.6
             ]
           }
         },
@@ -3062,8 +4704,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              856,
-              332.8
+              876.0,
+              364.8
             ]
           }
         },
@@ -3077,8 +4719,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              872,
-              316
+              892.0,
+              348.0
             ]
           }
         },
@@ -3092,8 +4734,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              852,
-              312
+              872.0,
+              344.0
             ]
           }
         },
@@ -3107,8 +4749,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              880,
-              310.4
+              900.0,
+              342.4
             ]
           }
         },
@@ -3122,8 +4764,8 @@
           "geometry": {
             "type": "point",
             "position": [
-              904,
-              380
+              924.0,
+              412.0
             ]
           }
         }
@@ -3132,38 +4774,56 @@
       "constraints": [],
       "crossings": [
         {
-          "a": "river_1",
-          "b": "road_1",
+          "a": "river_0",
+          "b": "river_1",
           "at": [
-            475.428571,
-            376
+            384.0,
+            408.0
+          ],
+          "mode": "junction"
+        },
+        {
+          "a": "river_0",
+          "b": "road_8",
+          "at": [
+            500.0,
+            268.0
           ],
           "mode": "bridge"
         },
         {
-          "a": "river_1",
-          "b": "road_3",
+          "a": "river_2",
+          "b": "road_4",
           "at": [
-            472,
-            456
+            564.311717,
+            331.692643
           ],
           "mode": "bridge"
         },
         {
-          "a": "river_3",
-          "b": "road_1",
+          "a": "river_6",
+          "b": "road_4",
           "at": [
-            632.376471,
-            375.152941
+            781.934066,
+            313.424176
           ],
           "mode": "bridge"
         },
         {
-          "a": "river_4",
-          "b": "road_1",
+          "a": "river_6",
+          "b": "road_12",
           "at": [
-            728,
-            377.859892
+            791.881481,
+            339.950617
+          ],
+          "mode": "bridge"
+        },
+        {
+          "a": "river_6",
+          "b": "road_12",
+          "at": [
+            806.343363,
+            429.79115
           ],
           "mode": "bridge"
         },
@@ -3171,8 +4831,8 @@
           "a": "road_0",
           "b": "road_1",
           "at": [
-            416,
-            376
+            725.92,
+            204.8
           ],
           "mode": "junction"
         },
@@ -3180,26 +4840,89 @@
           "a": "road_0",
           "b": "road_2",
           "at": [
-            416,
-            448
+            716.8,
+            231.2
           ],
           "mode": "junction"
         },
         {
-          "a": "road_0",
-          "b": "road_3",
-          "at": [
-            416,
-            464
-          ],
-          "mode": "junction"
-        },
-        {
-          "a": "road_1",
+          "a": "road_3",
           "b": "road_4",
           "at": [
-            704.08,
-            383.2
+            776.0,
+            312.0
+          ],
+          "mode": "junction"
+        },
+        {
+          "a": "road_4",
+          "b": "road_5",
+          "at": [
+            753.6,
+            316.8
+          ],
+          "mode": "junction"
+        },
+        {
+          "a": "road_4",
+          "b": "road_6",
+          "at": [
+            732.8,
+            320.0
+          ],
+          "mode": "junction"
+        },
+        {
+          "a": "road_4",
+          "b": "road_7",
+          "at": [
+            712.0,
+            324.0
+          ],
+          "mode": "junction"
+        },
+        {
+          "a": "road_4",
+          "b": "road_8",
+          "at": [
+            520.0,
+            328.0
+          ],
+          "mode": "junction"
+        },
+        {
+          "a": "road_4",
+          "b": "road_12",
+          "at": [
+            800.0,
+            317.76
+          ],
+          "mode": "junction"
+        },
+        {
+          "a": "road_8",
+          "b": "road_10",
+          "at": [
+            532.8,
+            385.6
+          ],
+          "mode": "junction"
+        },
+        {
+          "a": "road_12",
+          "b": "road_14",
+          "at": [
+            808.0,
+            432.0
+          ],
+          "mode": "junction"
+        },
+        {
+          "a": "road_12",
+          "b": "road_15",
+          "at": [
+            796.0,
+            416.0
           ],
           "mode": "junction"
         }
@@ -3211,5 +4934,22 @@
       "landmark_prominence": "geographic"
     }
   },
-  "map_specification_status": "Current agent-prepared generic Map App input; changing presentation does not change geography."
+  "map_specification_status": "Projected from the Vael v3 wireframe layout and the current location register.",
+  "offshore_features": [
+    {
+      "id": "C3",
+      "name": "Offshore Flagship Wreck",
+      "position": [
+        94.2,
+        48.8
+      ],
+      "kind": "wreck"
+    }
+  ],
+  "wireframe_source": {
+    "layout": "geography/wireframes/the-vael/vael-v3-layout.json",
+    "renderer": "geography/wireframes/the-vael/render_vael_v3_wireframes.py",
+    "generation_wireframe": "geography/wireframes/the-vael/vael-v3-generation-wireframe.png",
+    "reference_chart": "geography/wireframes/the-vael/vael-v3-reference-chart.png"
+  }
 }

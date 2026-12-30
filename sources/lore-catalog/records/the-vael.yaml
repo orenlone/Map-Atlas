@@ -48,6 +48,7 @@ provenance:
   transformations:
   - Created canonical continental landmass record for The Vael.
   - Map-Atlas update following the owner's 2026-12-04 regional clarification and the maintained Area-geography ruling; replaces the misleading sector model with named geographic regions.
+  - Updated on 2026-12-29 with continental layout amendment (Frost-Neck bridge to Noreval, Earth-science drainage, Oakhaven-to-Ironwood wooded passes, compact SW Drowned March, compact inland Harrowed Verge with living SE coast, Cliffharbor / Drowned Coast NE of Harrowed Verge, and Talon T-junction road network).
   notes: ''
 publication:
   intended_game: None
@@ -59,8 +60,9 @@ geography:
   child_location_ids:
   - location.severed-valleys.blackwood-basin
   - location.severed-valleys.alpine
+  - location.severed-valleys.drowned-coast
+  - location.severed-valleys.drowned-march
   - location.severed-valleys.eagles-nest
-  - location.severed-valleys.talon-outpost
   - location.severed-valleys.veys-dungeon
   - location.severed-valleys.needlewash-gorge
   - location.severed-valleys.elen-solaar
@@ -69,8 +71,8 @@ geography:
   contained_location_ids: []
   connected_location_ids: []
   biomes: []
-  access_notes: "Long-distance roads, mountain passes, warded paths and airship routes connect distinct regions. The Shroud can disrupt navigation; no radial diagram establishes their travel distances or world placement."
-  spatial_notes: "Macro scale spanning hundreds of miles across distinct regional country. Blackwood Basin contains the Oakhaven, Right Bank and Waterways, and Rural Outskirts/Deep Timber areas. Alpine is the mountainous country in northern Vael, including the mountain-route/Reliquary grouping and the Ghost Woods area, as well as the established Alpine settlements and gorge country. Regions are not biomes or map formats, and individual buildings are not world-scale regions."
+  access_notes: "A narrow sub-arctic rocky/tundra land bridge exits north-central The Vael (slightly west of center) northeastward to The Frost-Neck on Noreval — The Unlit North (restrained ice). Long-distance overland roads connect Oakhaven northward through wooded mountain openings into NW Ironwood Forest and the Reliquary ascent; from the T-junction south of Talon Outpost, the east-west regional road runs west past three southbound turns toward Dead Man's Curve and east across living coastal woodland toward Ilyrath. Clean single-channel river estuaries meet open ocean on the west, south, and east coasts. The Shroud can disrupt navigation."
+  spatial_notes: "Macro scale spanning hundreds of miles across distinct regional country. Granite-and-slate alpine ranges form real drainage divides (pale limestone is local only to Vey's Overlook shelf, with two low horizontal surface terraces and no tall tower). Dark-pine woodland extends continuously north of Oakhaven through wooded passes into NW Ironwood Forest. The SW Drowned March (Reedhook) and inland SE Harrowed Verge / Lands (Vael-Solaar) remain compact; living green coastal woodland and hills line the SE ocean shore. Cliffharbor / The Drowned Coast sits on the rugged dark sea-cliff coastline northeast of The Harrowed Verge. Closed southern coast with no southern peninsula."
 population:
   resident_ids: []
   creature_ids: []

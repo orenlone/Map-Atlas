@@ -63,6 +63,7 @@ provenance:
   - Extracted and reconciled into a schema-version-2 draft catalog record.
   - Volume 1 resident and faction links reconciled on 2026-09-10.
   - "Map-Atlas update following the owner's 2026-12-04 clarification: Blackwood Basin is a region of The Vael; geographic presentation is extracted as places and environments, not diagram divisions."
+  - "Updated on 2026-12-29: continuous dark-pine woodland extends north of Oakhaven through natural wooded mountain openings into NW Ironwood Forest; rivers drain via clean single-channel coastal estuaries without oversized deltas."
   notes: ''
 publication:
   intended_game: None
@@ -108,7 +109,7 @@ geography:
     Estate remain separate from and do not interfere with the airship routes. Crossing
     the outer Shroud requires a certified Grave-Wax lantern, trained guide, or exceptional
     warding.
-  spatial_notes: "A region of The Vael within the vast hundreds-of-miles expanse of the Blackwood Forest. Its practical geographic areas are Oakhaven, Right Bank and Waterways, and Rural Outskirts/Deep Timber. Settled ground includes a palisaded village, public square, chapel and orchard plots; worked riverside country includes cultivated fields, milling waterworks, timber flumes and market ground; rural woodland includes Thorne's Folly and forest clearings. These descriptions do not establish surveyed boundaries or short travel distances. Blackwood Basin is far removed from the Alpine mountain range (Eagle's Nest, Talon Outpost, Vey's Fortress), the Drowned March, Vael-Solaar and the Harrowed Verge."
+  spatial_notes: "A region of The Vael within the vast hundreds-of-miles expanse of the Blackwood Forest. Its practical geographic areas are Oakhaven, Right Bank and Waterways, and Rural Outskirts/Deep Timber. North of Oakhaven, dark-pine woodland extends continuously through natural wooded openings/passes in the western mountain ridges directly into the broad northwestern Ironwood Forest (no bare rock wall severs them). Basin rivers are dendritic tributaries merging into graded trunk rivers with clean single-channel coastal estuaries (no oversized splayed deltas). Blackwood Basin is far removed from the Alpine mountain range (Eagle's Nest, Talon Outpost, Vey's Fortress), the Drowned March, Vael-Solaar and the Harrowed Verge."
 population:
   resident_ids:
   - npc.severed-valleys.barkeep-garrick

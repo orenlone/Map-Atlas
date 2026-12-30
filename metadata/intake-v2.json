@@ -46,7 +46,7 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/1",
+          "pointer": "/map_specification/geometry/features/3",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         },
         {
@@ -63,7 +63,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/1",
+          "pointer": "/map_specification/geometry/features/3",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -78,14 +78,14 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/2",
+          "pointer": "/map_specification/geometry/features/6",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/2",
+          "pointer": "/map_specification/geometry/features/6",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -100,14 +100,14 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/3",
+          "pointer": "/map_specification/geometry/features/8",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/3",
+          "pointer": "/map_specification/geometry/features/8",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -122,14 +122,14 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/4",
+          "pointer": "/map_specification/geometry/features/1",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/4",
+          "pointer": "/map_specification/geometry/features/1",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -144,14 +144,14 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/5",
+          "pointer": "/map_specification/geometry/features/4",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/5",
+          "pointer": "/map_specification/geometry/features/4",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -166,14 +166,14 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/6",
+          "pointer": "/map_specification/geometry/features/7",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/6",
+          "pointer": "/map_specification/geometry/features/7",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -188,7 +188,7 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/7",
+          "pointer": "/map_specification/geometry/features/10",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         },
         {
@@ -200,7 +200,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/7",
+          "pointer": "/map_specification/geometry/features/10",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -215,14 +215,14 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/8",
+          "pointer": "/map_specification/geometry/features/9",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/8",
+          "pointer": "/map_specification/geometry/features/9",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -237,14 +237,14 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/9",
+          "pointer": "/map_specification/geometry/features/5",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/9",
+          "pointer": "/map_specification/geometry/features/5",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -259,14 +259,14 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/10",
+          "pointer": "/map_specification/geometry/features/12",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/10",
+          "pointer": "/map_specification/geometry/features/12",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -738,18 +738,34 @@
     {
       "id": "location.severed-valleys.drowned-coast",
       "name": "The Drowned Coast",
-      "short_description": "A jagged coast above a black sea, marked by decaying lighthouse towns, deep-sea threats, and creeping madness.",
-      "parent_id": null,
+      "short_description": "The rugged dark sea cliffs at Cliffharbor northeast of the Harrowed Verge, with a breakwater, whaling docks, tidal caves and Jonas’s Lighthouse.",
+      "parent_id": "sv:the-vael",
       "metadata_status": "curated",
       "biome_status": "partial",
       "source_refs": [
         {
           "path": "sources/lore-catalog/records/drowned-coast.yaml",
           "pointer": null,
-          "note": "Specific world placement remains unassigned in the Catalog. This is a selectable local scope, not a new island or a placement on The Vael."
+          "note": "Copied geographic description."
+        },
+        {
+          "path": "sources/the-vael/vael-layout-amendment-2026-12-29.md",
+          "pointer": null,
+          "note": "Approved placement on The Vael northeast of the Harrowed Verge."
         }
       ],
-      "geometry_refs": []
+      "geometry_refs": [
+        {
+          "path": "geography/layouts/The_Vael_Continent_Layout.json",
+          "pointer": "/map_specification/geometry/features/13",
+          "note": "Schematic coastal area footprint."
+        },
+        {
+          "path": "geography/layouts/The_Vael_Continent_Layout.json",
+          "pointer": "/map_specification/geometry/features/65",
+          "note": "Cliffharbor cove and dock anchor."
+        }
+      ]
     },
     {
       "id": "location.severed-valleys.ashen-wastes",
@@ -4826,7 +4842,7 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/1",
+          "pointer": "/map_specification/geometry/features/3",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -4841,7 +4857,7 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/2",
+          "pointer": "/map_specification/geometry/features/6",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -4856,7 +4872,7 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/3",
+          "pointer": "/map_specification/geometry/features/8",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -4871,7 +4887,7 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/4",
+          "pointer": "/map_specification/geometry/features/1",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -4886,7 +4902,7 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/5",
+          "pointer": "/map_specification/geometry/features/4",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -4901,7 +4917,7 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/6",
+          "pointer": "/map_specification/geometry/features/7",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -4916,7 +4932,7 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/7",
+          "pointer": "/map_specification/geometry/features/10",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -4931,7 +4947,7 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/8",
+          "pointer": "/map_specification/geometry/features/9",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -4946,7 +4962,7 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/9",
+          "pointer": "/map_specification/geometry/features/5",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -4961,7 +4977,7 @@
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/10",
+          "pointer": "/map_specification/geometry/features/12",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -5436,14 +5452,14 @@
       "area_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/1",
+          "pointer": "/map_specification/geometry/features/3",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/1",
+          "pointer": "/map_specification/geometry/features/3",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -5456,14 +5472,14 @@
       "area_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/2",
+          "pointer": "/map_specification/geometry/features/6",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/2",
+          "pointer": "/map_specification/geometry/features/6",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -5476,14 +5492,14 @@
       "area_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/3",
+          "pointer": "/map_specification/geometry/features/8",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/3",
+          "pointer": "/map_specification/geometry/features/8",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -5496,14 +5512,14 @@
       "area_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/4",
+          "pointer": "/map_specification/geometry/features/1",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/4",
+          "pointer": "/map_specification/geometry/features/1",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -5516,14 +5532,14 @@
       "area_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/5",
+          "pointer": "/map_specification/geometry/features/4",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/5",
+          "pointer": "/map_specification/geometry/features/4",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -5536,14 +5552,14 @@
       "area_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/6",
+          "pointer": "/map_specification/geometry/features/7",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/6",
+          "pointer": "/map_specification/geometry/features/7",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -5556,14 +5572,14 @@
       "area_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/7",
+          "pointer": "/map_specification/geometry/features/10",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/7",
+          "pointer": "/map_specification/geometry/features/10",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -5576,14 +5592,14 @@
       "area_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/8",
+          "pointer": "/map_specification/geometry/features/9",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/8",
+          "pointer": "/map_specification/geometry/features/9",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -5596,14 +5612,14 @@
       "area_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/9",
+          "pointer": "/map_specification/geometry/features/5",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/9",
+          "pointer": "/map_specification/geometry/features/5",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -5616,14 +5632,14 @@
       "area_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/10",
+          "pointer": "/map_specification/geometry/features/12",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ],
       "source_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/10",
+          "pointer": "/map_specification/geometry/features/12",
           "note": "Existing area footprint; do not move or enlarge it because of the description."
         }
       ]
@@ -6700,7 +6716,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/30",
+          "pointer": "/map_specification/geometry/features/68",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -6724,7 +6740,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/31",
+          "pointer": "/map_specification/geometry/features/69",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -6861,7 +6877,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/32",
+          "pointer": "/map_specification/geometry/features/70",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -6885,7 +6901,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/33",
+          "pointer": "/map_specification/geometry/features/71",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -6909,7 +6925,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/34",
+          "pointer": "/map_specification/geometry/features/72",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -6933,7 +6949,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/35",
+          "pointer": "/map_specification/geometry/features/73",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -6957,7 +6973,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/36",
+          "pointer": "/map_specification/geometry/features/74",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -6981,7 +6997,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/37",
+          "pointer": "/map_specification/geometry/features/75",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7005,7 +7021,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/38",
+          "pointer": "/map_specification/geometry/features/76",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7029,7 +7045,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/39",
+          "pointer": "/map_specification/geometry/features/77",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7053,7 +7069,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/40",
+          "pointer": "/map_specification/geometry/features/78",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7077,7 +7093,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/41",
+          "pointer": "/map_specification/geometry/features/79",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7101,7 +7117,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/42",
+          "pointer": "/map_specification/geometry/features/80",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7125,7 +7141,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/43",
+          "pointer": "/map_specification/geometry/features/81",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7149,7 +7165,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/44",
+          "pointer": "/map_specification/geometry/features/82",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7173,7 +7189,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/45",
+          "pointer": "/map_specification/geometry/features/83",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7197,7 +7213,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/46",
+          "pointer": "/map_specification/geometry/features/84",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7221,7 +7237,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/47",
+          "pointer": "/map_specification/geometry/features/85",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7245,7 +7261,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/48",
+          "pointer": "/map_specification/geometry/features/86",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7269,7 +7285,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/49",
+          "pointer": "/map_specification/geometry/features/87",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7293,7 +7309,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/50",
+          "pointer": "/map_specification/geometry/features/88",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7317,7 +7333,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/51",
+          "pointer": "/map_specification/geometry/features/89",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7341,7 +7357,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/52",
+          "pointer": "/map_specification/geometry/features/90",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7365,7 +7381,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/53",
+          "pointer": "/map_specification/geometry/features/91",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ],
@@ -7403,7 +7419,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/54",
+          "pointer": "/map_specification/geometry/features/92",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7432,7 +7448,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/55",
+          "pointer": "/map_specification/geometry/features/93",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7461,7 +7477,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/56",
+          "pointer": "/map_specification/geometry/features/94",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7485,7 +7501,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/57",
+          "pointer": "/map_specification/geometry/features/95",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ],
@@ -7518,7 +7534,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/58",
+          "pointer": "/map_specification/geometry/features/96",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ],
@@ -7551,7 +7567,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/59",
+          "pointer": "/map_specification/geometry/features/97",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ],
@@ -7584,7 +7600,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/60",
+          "pointer": "/map_specification/geometry/features/98",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7608,7 +7624,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/61",
+          "pointer": "/map_specification/geometry/features/99",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7632,7 +7648,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/62",
+          "pointer": "/map_specification/geometry/features/100",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7656,7 +7672,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/63",
+          "pointer": "/map_specification/geometry/features/101",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ],
@@ -7689,7 +7705,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/64",
+          "pointer": "/map_specification/geometry/features/102",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7713,7 +7729,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/65",
+          "pointer": "/map_specification/geometry/features/103",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7737,7 +7753,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/66",
+          "pointer": "/map_specification/geometry/features/104",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7761,7 +7777,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/67",
+          "pointer": "/map_specification/geometry/features/105",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7785,7 +7801,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/68",
+          "pointer": "/map_specification/geometry/features/106",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7809,7 +7825,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/69",
+          "pointer": "/map_specification/geometry/features/107",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7833,7 +7849,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/70",
+          "pointer": "/map_specification/geometry/features/108",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -7857,7 +7873,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/71",
+          "pointer": "/map_specification/geometry/features/109",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -8763,7 +8779,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/72",
+          "pointer": "/map_specification/geometry/features/110",
           "note": "Current schematic site anchor, not a measured building footprint."
         }
       ]
@@ -10650,7 +10666,13 @@
           "note": "Reviewed geographic record. Canon status and visibility are preserved in that source."
         }
       ],
-      "geometry_refs": []
+      "geometry_refs": [
+        {
+          "path": "geography/layouts/The_Vael_Continent_Layout.json",
+          "pointer": "/map_specification/geometry/features/12",
+          "note": "Compact inland blight footprint."
+        }
+      ]
     }
   ],
   "location_biomes": [
@@ -12744,7 +12766,7 @@
       "geometry_refs": [
         {
           "path": "geography/layouts/The_Vael_Continent_Layout.json",
-          "pointer": "/map_specification/geometry/features/9",
+          "pointer": "/map_specification/geometry/features/5",
           "note": "Consult the eastern elven-valley feature by identity; its broad area is context, not a surveyed ruin boundary."
         }
       ]
@@ -12776,7 +12798,13 @@
           "note": "Reviewed geographic record. Canon status and visibility are preserved in that source."
         }
       ],
-      "geometry_refs": []
+      "geometry_refs": [
+        {
+          "path": "geography/layouts/The_Vael_Continent_Layout.json",
+          "pointer": "/map_specification/geometry/features/47",
+          "note": "Schematic gorge anchor; the exact ravine footprint remains unspecified."
+        }
+      ]
     }
   ],
   "landmark_biomes": [

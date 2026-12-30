@@ -10,729 +10,1200 @@
       "land_key": "the-vael",
       "coastline": [
         [
-          582.0,
-          203.0
+          715.1,
+          215.1
         ],
         [
-          631.5,
-          192.0
+          738.75,
+          225.0
         ],
         [
-          670.0,
-          236.0
+          771.75,
+          220.6
         ],
         [
-          736.0,
-          219.5
+          813.0,
+          215.1
         ],
         [
-          791.0,
-          247.0
+          854.25,
+          225.0
         ],
         [
-          851.5,
-          236.0
+          890.0,
+          222.25
         ],
         [
-          901.0,
-          274.5
+          917.5,
+          241.5
         ],
         [
-          950.5,
-          296.5
+          912.0,
+          273.4
         ],
         [
-          972.5,
-          357.0
+          927.4,
+          291.0
         ],
         [
-          950.5,
-          417.5
+          923.0,
+          310.25
         ],
         [
-          983.5,
-          467.0
+          946.1,
+          329.5
         ],
         [
-          934.0,
-          511.0
-        ],
-        [
-          901.0,
-          560.5
-        ],
-        [
-          824.0,
-          582.5
-        ],
-        [
-          769.0,
-          566.0
-        ],
-        [
-          719.5,
-          599.0
-        ],
-        [
-          659.0,
-          582.5
-        ],
-        [
-          626.0,
-          549.5
-        ],
-        [
-          571.0,
-          555.0
-        ],
-        [
-          521.5,
-          511.0
-        ],
-        [
-          488.5,
-          461.5
-        ],
-        [
-          510.5,
-          406.5
-        ],
-        [
-          477.5,
+          960.4,
           362.5
         ],
         [
-          494.0,
-          307.5
+          954.9,
+          392.75
         ],
         [
-          516.0,
-          280.0
+          946.1,
+          407.6
         ],
         [
-          560.0,
+          937.3,
+          417.5
+        ],
+        [
+          941.7,
+          427.4
+        ],
+        [
+          954.9,
+          430.7
+        ],
+        [
+          949.4,
+          446.1
+        ],
+        [
+          930.7,
+          460.4
+        ],
+        [
+          905.4,
+          479.1
+        ],
+        [
+          885.6,
+          508.25
+        ],
+        [
+          857.0,
+          531.9
+        ],
+        [
+          819.6,
+          541.8
+        ],
+        [
+          788.25,
+          548.4
+        ],
+        [
+          759.1,
+          544.0
+        ],
+        [
+          727.2,
+          560.5
+        ],
+        [
+          692.0,
+          566.0
+        ],
+        [
+          660.1,
+          556.1
+        ],
+        [
+          632.6,
+          544.0
+        ],
+        [
+          593.0,
+          553.9
+        ],
+        [
+          555.6,
+          544.0
+        ],
+        [
+          528.1,
+          526.4
+        ],
+        [
+          507.2,
+          502.2
+        ],
+        [
+          495.1,
+          461.5
+        ],
+        [
+          501.7,
+          417.5
+        ],
+        [
+          490.7,
+          384.5
+        ],
+        [
+          512.7,
+          362.5
+        ],
+        [
+          539.1,
+          351.5
+        ],
+        [
+          521.5,
+          329.5
+        ],
+        [
+          499.5,
+          306.4
+        ],
+        [
+          506.1,
+          275.6
+        ],
+        [
+          532.5,
           252.5
         ],
         [
-          582.0,
-          203.0
+          571.0,
+          241.5
+        ],
+        [
+          606.75,
+          226.1
+        ],
+        [
+          642.5,
+          219.5
+        ],
+        [
+          675.5,
+          215.1
+        ],
+        [
+          697.5,
+          212.9
         ]
       ],
       "regions": [
         {
-          "name": "Northern alpine belt",
-          "color": "#e1e5e6",
+          "id": "central_living_plains",
+          "name": "Central Living Plains",
+          "color": "#e2d8b0",
           "points": [
             [
-              626.0,
-              296.5
+              727.2,
+              560.5
             ],
             [
-              692.0,
-              291.0
+              759.1,
+              544.0
             ],
             [
-              752.5,
-              302.0
+              788.25,
+              548.4
             ],
             [
-              818.5,
-              296.5
+              790.241258,
+              547.98079
             ],
             [
-              879.0,
-              324.0
+              780.0,
+              379.0
             ],
             [
-              901.0,
-              296.5
-            ],
-            [
-              851.5,
-              258.0
-            ],
-            [
-              791.0,
-              263.5
-            ],
-            [
-              741.5,
-              241.5
-            ],
-            [
-              675.5,
-              252.5
-            ],
-            [
-              631.5,
-              208.5
-            ],
-            [
-              587.5,
-              214.0
-            ],
-            [
-              554.5,
-              269.0
-            ],
-            [
-              576.5,
-              318.5
-            ]
-          ],
-          "description": "Northern alpine belt; use its supplied boundaries and ordinary physical terrain.",
-          "holes": []
-        },
-        {
-          "name": "Ironwood forest country",
-          "color": "#b1c8ae",
-          "points": [
-            [
-              565.5,
-              445.0
-            ],
-            [
-              604.0,
-              450.5
-            ],
-            [
-              637.0,
-              445.0
-            ],
-            [
-              664.5,
-              428.5
-            ],
-            [
-              670.0,
-              390.0
-            ],
-            [
-              626.0,
+              598.5,
               379.0
             ],
             [
               582.0,
-              384.5
+              478.0
             ],
             [
-              532.5,
-              379.0
+              608.965713,
+              549.908573
             ],
             [
-              532.5,
-              412.0
+              632.6,
+              544.0
+            ],
+            [
+              660.1,
+              556.1
+            ],
+            [
+              684.955837,
+              563.813882
+            ],
+            [
+              711.25,
+              562.992188
             ]
           ],
-          "description": "Ironwood forest country; use its supplied boundaries and ordinary physical terrain.",
+          "kind": "Central living plains",
+          "profile_id": "plain",
+          "description": "Central Living Plains. Follow the supplied geographic boundaries.",
           "holes": []
         },
         {
-          "name": "Mistwater wet corridor",
-          "color": "#b7d4ca",
+          "id": "western_foothills",
+          "name": "Western Foothills & Headland",
+          "color": "#e6dcbe",
           "points": [
             [
-              659.0,
-              384.5
+              625.77015,
+              545.707464
             ],
             [
-              714.0,
-              390.0
+              615.0,
+              368.0
             ],
             [
-              780.0,
-              395.5
+              518.75,
+              359.979169
             ],
             [
-              785.5,
-              379.0
-            ],
-            [
-              741.5,
+              512.7,
               362.5
             ],
             [
-              670.0,
-              357.0
-            ],
-            [
-              604.0,
-              362.5
-            ],
-            [
-              604.0,
-              379.0
-            ]
-          ],
-          "description": "Mistwater wet corridor; use its supplied boundaries and ordinary physical terrain.",
-          "holes": []
-        },
-        {
-          "name": "Central living plains",
-          "color": "#e1d9b3",
-          "points": [
-            [
-              659.0,
-              527.5
-            ],
-            [
-              719.5,
-              555.0
-            ],
-            [
-              763.5,
-              516.5
-            ],
-            [
-              769.0,
-              450.5
-            ],
-            [
-              747.0,
+              490.7,
               384.5
             ],
             [
-              653.5,
-              401.0
-            ],
-            [
-              637.0,
-              472.5
-            ]
-          ],
-          "description": "Central living plains; use its supplied boundaries and ordinary physical terrain.",
-          "holes": []
-        },
-        {
-          "name": "Eastern coastal forest",
-          "color": "#bdd3b7",
-          "points": [
-            [
-              873.5,
+              501.7,
               417.5
             ],
             [
-              934.0,
+              495.1,
+              461.5
+            ],
+            [
+              507.2,
+              502.2
+            ],
+            [
+              528.1,
+              526.4
+            ],
+            [
+              555.6,
+              544.0
+            ],
+            [
+              576.377779,
+              549.5
+            ],
+            [
+              610.6,
+              549.5
+            ]
+          ],
+          "kind": "Western Foothills & Headland",
+          "profile_id": "plain",
+          "description": "Western Foothills & Headland. Follow the supplied geographic boundaries.",
+          "holes": []
+        },
+        {
+          "id": "alpine_subarctic",
+          "name": "Northern alpine and sub-arctic highlands",
+          "color": "#c7c3bc",
+          "points": [
+            [
+              912.0,
+              273.4
+            ],
+            [
+              917.5,
+              241.5
+            ],
+            [
+              890.0,
+              222.25
+            ],
+            [
+              854.25,
+              225.0
+            ],
+            [
+              813.0,
+              215.1
+            ],
+            [
+              771.75,
+              220.6
+            ],
+            [
+              738.75,
+              225.0
+            ],
+            [
+              715.1,
+              215.1
+            ],
+            [
+              697.5,
+              212.9
+            ],
+            [
+              675.5,
+              215.1
+            ],
+            [
+              642.5,
+              219.5
+            ],
+            [
+              606.75,
+              226.1
+            ],
+            [
+              571.0,
+              241.5
+            ],
+            [
+              545.333331,
+              248.833331
+            ],
+            [
+              560.0,
+              274.5
+            ],
+            [
+              648.0,
+              291.0
+            ],
+            [
+              719.5,
+              318.5
+            ],
+            [
+              780.0,
+              302.0
+            ],
+            [
+              846.0,
+              291.0
+            ],
+            [
+              918.89552,
+              281.280598
+            ]
+          ],
+          "description": "Traversable granite-and-slate alpine terrain and rocky sub-arctic upland. Snow stays on high summits and in the far north.",
+          "kind": "Alpine",
+          "profile_id": "rock",
+          "holes": []
+        },
+        {
+          "id": "eastern_coastal_forest",
+          "name": "Eastern Coastal Forest",
+          "color": "#aac89f",
+          "points": [
+            [
+              954.9,
+              392.75
+            ],
+            [
+              960.4,
+              362.5
+            ],
+            [
+              946.1,
+              329.5
+            ],
+            [
+              923.0,
+              310.25
+            ],
+            [
+              927.4,
+              291.0
+            ],
+            [
+              846.0,
+              291.0
+            ],
+            [
+              840.5,
+              373.5
+            ],
+            [
+              890.0,
               406.5
             ],
             [
-              956.0,
+              952.444827,
+              396.893106
+            ]
+          ],
+          "kind": "Eastern coastal forest",
+          "profile_id": "forest",
+          "description": "Eastern Coastal Forest. Follow the supplied geographic boundaries.",
+          "holes": []
+        },
+        {
+          "id": "eastern_elven_valley",
+          "name": "Eastern Elven Valley (Elen-Solaar)",
+          "color": "#c7dab3",
+          "points": [
+            [
+              796.5,
+              439.5
+            ],
+            [
+              912.0,
+              439.5
+            ],
+            [
+              917.5,
               357.0
             ],
             [
-              939.5,
-              307.5
-            ],
-            [
-              857.0,
-              307.5
-            ],
-            [
-              829.5,
-              390.0
+              796.5,
+              351.5
             ]
           ],
-          "description": "Eastern coastal forest; use its supplied boundaries and ordinary physical terrain.",
+          "kind": "Eastern elven valley",
+          "profile_id": "forest",
+          "description": "Eastern Elven Valley (Elen-Solaar). Follow the supplied geographic boundaries.",
+          "holes": []
+        },
+        {
+          "id": "ironwood_forest",
+          "name": "Ironwood Forest and wooded mountain passes",
+          "color": "#9ab895",
+          "points": [
+            [
+              506.1,
+              275.6
+            ],
+            [
+              499.5,
+              306.4
+            ],
+            [
+              521.5,
+              329.5
+            ],
+            [
+              539.1,
+              351.5
+            ],
+            [
+              523.499998,
+              357.999999
+            ],
+            [
+              527.0,
+              362.5
+            ],
+            [
+              590.25,
+              376.25
+            ],
+            [
+              631.5,
+              398.25
+            ],
+            [
+              661.75,
+              412.0
+            ],
+            [
+              705.75,
+              414.75
+            ],
+            [
+              722.25,
+              384.5
+            ],
+            [
+              716.75,
+              324.0
+            ],
+            [
+              681.0,
+              285.5
+            ],
+            [
+              637.0,
+              252.5
+            ],
+            [
+              532.5,
+              252.5
+            ]
+          ],
+          "kind": "Ironwood forest country",
+          "profile_id": "forest",
+          "description": "Ironwood Forest and wooded mountain passes. Follow the supplied geographic boundaries.",
           "holes": []
         },
         {
           "name": "Western basin woodland",
-          "color": "#c2d0b5",
+          "color": "#a5bd9e",
+          "description": "Pines run continuously from north of Oakhaven through the wooded passes into Ironwood Forest, above the settlement clearing.",
           "points": [
             [
-              576.5,
-              516.5
-            ],
-            [
-              637.0,
-              505.5
-            ],
-            [
-              648.0,
-              478.0
-            ],
-            [
-              626.0,
-              445.0
-            ],
-            [
-              582.0,
-              445.0
-            ],
-            [
-              538.0,
-              434.0
-            ],
-            [
-              532.5,
-              489.0
-            ]
-          ],
-          "description": "Western basin woodland; use its supplied boundaries and ordinary physical terrain.",
-          "holes": []
-        },
-        {
-          "name": "Drowned March",
-          "color": "#9fc6bd",
-          "points": [
-            [
-              631.5,
-              533.0
-            ],
-            [
-              648.0,
-              516.5
-            ],
-            [
-              637.0,
-              494.5
+              593.0,
+              373.5
             ],
             [
               609.5,
-              494.5
+              395.5
             ],
             [
-              604.0,
-              522.0
-            ]
-          ],
-          "description": "Drowned March; use its supplied boundaries and ordinary physical terrain.",
-          "holes": []
-        },
-        {
-          "name": "Western wet woods",
-          "color": "#a9cbc0",
-          "points": [
-            [
-              725.0,
-              434.0
+              653.5,
+              412.0
             ],
             [
-              791.0,
-              434.0
+              670.0,
+              401.0
             ],
             [
-              807.5,
+              692.0,
               406.5
             ],
             [
+              708.5,
+              401.0
+            ],
+            [
+              714.0,
+              373.5
+            ],
+            [
+              692.0,
+              351.5
+            ],
+            [
+              653.5,
+              329.5
+            ],
+            [
+              615.0,
+              340.5
+            ]
+          ],
+          "kind": "Western basin woodland",
+          "profile_id": "forest",
+          "holes": []
+        },
+        {
+          "id": "mistwater_corridor",
+          "name": "Mistwater wet corridor",
+          "color": "#adc9bf",
+          "points": [
+            [
+              700.25,
+              359.75
+            ],
+            [
+              736.0,
+              365.25
+            ],
+            [
+              793.75,
+              359.75
+            ],
+            [
               791.0,
-              384.5
+              326.75
             ],
             [
-              697.5,
-              390.0
-            ],
-            [
-              686.5,
-              417.5
+              703.0,
+              324.0
             ]
           ],
-          "description": "Western wet woods; use its supplied boundaries and ordinary physical terrain.",
+          "kind": "Mistwater wet corridor",
+          "profile_id": "wetland",
+          "description": "Mistwater wet corridor. Follow the supplied geographic boundaries.",
           "holes": []
         },
         {
-          "name": "Eastern elven valley",
-          "color": "#c3d8bc",
+          "id": "western_wet_woods",
+          "name": "Western Wet Woods",
+          "color": "#b4cdc3",
           "points": [
             [
-              868.0,
-              467.0
+              736.0,
+              461.5
             ],
             [
-              901.0,
-              439.5
+              796.5,
+              456.0
             ],
             [
-              884.5,
-              390.0
+              793.75,
+              409.25
             ],
             [
-              813.0,
-              390.0
-            ],
-            [
-              824.0,
-              450.5
-            ]
-          ],
-          "description": "Eastern elven valley; use its supplied boundaries and ordinary physical terrain.",
-          "holes": []
-        },
-        {
-          "name": "Harrowed scar",
-          "color": "#b9a4bf",
-          "points": [
-            [
-              816.3,
-              434.0
-            ],
-            [
-              824.0,
-              428.5
-            ],
-            [
-              816.3,
-              402.1
-            ],
-            [
-              808.325,
-              400.45
-            ],
-            [
-              808.6,
+              738.75,
               412.0
             ]
           ],
-          "description": "Localized eastern necrotic disturbance in this small supplied patch only: pallid ground, sickened scrub and damaged roots. Do not spread it to the rest of The Vael.",
+          "kind": "Western wet woods",
+          "profile_id": "wetland",
+          "description": "Western Wet Woods. Follow the supplied geographic boundaries.",
+          "holes": []
+        },
+        {
+          "id": "drowned_march",
+          "name": "Compact Drowned March",
+          "color": "#98bfb8",
+          "points": [
+            [
+              538.0,
+              505.5
+            ],
+            [
+              565.5,
+              517.6
+            ],
+            [
+              594.1,
+              512.1
+            ],
+            [
+              597.4,
+              482.4
+            ],
+            [
+              573.75,
+              469.75
+            ],
+            [
+              540.75,
+              473.6
+            ]
+          ],
+          "kind": "Drowned March",
+          "profile_id": "wetland",
+          "description": "Compact Drowned March. Follow the supplied geographic boundaries.",
+          "holes": []
+        },
+        {
+          "id": "se_coastal_hills",
+          "name": "Living southeast coastal hills and woods",
+          "color": "#b9d2a8",
+          "points": [
+            [
+              788.25,
+              548.4
+            ],
+            [
+              819.6,
+              541.8
+            ],
+            [
+              857.0,
+              531.9
+            ],
+            [
+              885.6,
+              508.25
+            ],
+            [
+              905.4,
+              479.1
+            ],
+            [
+              918.344184,
+              469.532557
+            ],
+            [
+              912.0,
+              450.5
+            ],
+            [
+              769.0,
+              483.5
+            ],
+            [
+              769.0,
+              527.5
+            ],
+            [
+              780.871783,
+              547.286305
+            ]
+          ],
+          "description": "Continuous walkable green woodland and low coastal hills along the living southeast shore, below the inland blight.",
+          "kind": "Living southeast coastal hills and woods",
+          "profile_id": "forest",
+          "holes": []
+        },
+        {
+          "id": "harrowed_lands",
+          "name": "The Harrowed Lands",
+          "color": "#b89fc0",
+          "points": [
+            [
+              802.0,
+              475.25
+            ],
+            [
+              815.75,
+              505.5
+            ],
+            [
+              859.75,
+              502.75
+            ],
+            [
+              884.5,
+              475.25
+            ],
+            [
+              876.25,
+              439.5
+            ],
+            [
+              810.25,
+              445.0
+            ]
+          ],
+          "description": "Compact inland Harrowed blight south of the eastern gate, with pallid ground and damaged vegetation confined to this area.",
+          "kind": "Harrowed scar",
+          "profile_id": "plain",
+          "holes": []
+        },
+        {
+          "id": "cliffharbor_coast",
+          "name": "The Drowned Coast",
+          "color": "#9eaab5",
+          "points": [
+            [
+              930.7,
+              460.4
+            ],
+            [
+              949.4,
+              446.1
+            ],
+            [
+              954.9,
+              430.7
+            ],
+            [
+              941.7,
+              427.4
+            ],
+            [
+              937.3,
+              417.5
+            ],
+            [
+              946.1,
+              407.6
+            ],
+            [
+              954.9,
+              392.75
+            ],
+            [
+              956.200002,
+              385.6
+            ],
+            [
+              898.25,
+              385.6
+            ],
+            [
+              901.0,
+              406.5
+            ],
+            [
+              899.9,
+              439.5
+            ],
+            [
+              914.75,
+              464.25
+            ],
+            [
+              926.364135,
+              463.604773
+            ]
+          ],
+          "description": "Jagged dark sea cliffs at Cliffharbor northeast of the Harrowed Verge, with tidal caves, a breakwater and whaling docks.",
+          "kind": "The Drowned Coast",
+          "profile_id": "rock",
+          "holes": []
+        },
+        {
+          "id": "elven_highland_meadow",
+          "name": "Elven Highland Meadow",
+          "color": "#e5c878",
+          "points": [
+            [
+              858.1,
+              419.7
+            ],
+            [
+              879.0,
+              418.6
+            ],
+            [
+              876.8,
+              404.3
+            ],
+            [
+              859.2,
+              404.3
+            ]
+          ],
+          "kind": "Elven Highland Meadow",
+          "profile_id": "plain",
+          "description": "Elven Highland Meadow. Follow the supplied geographic boundaries.",
+          "holes": []
+        },
+        {
+          "name": "High summit snow",
+          "color": "#dfe6ea",
+          "description": "Restricted snow cover at the highest northern granite-and-slate summits.",
+          "points": [
+            [
+              804.75,
+              242.05
+            ],
+            [
+              826.75,
+              248.1
+            ],
+            [
+              848.75,
+              243.7
+            ],
+            [
+              839.4,
+              232.15
+            ],
+            [
+              815.75,
+              227.75
+            ],
+            [
+              788.25,
+              233.8
+            ]
+          ],
+          "kind": "High summit snow",
+          "profile_id": "snow",
           "holes": []
         }
       ],
       "ridges": [
         [
           [
-            554.5,
-            280.0
-          ],
-          [
-            598.5,
-            247.0
-          ],
-          [
-            659.0,
-            263.5
-          ],
-          [
-            714.0,
+            571.0,
             258.0
-          ],
-          [
-            774.5,
-            269.0
-          ],
-          [
-            835.0,
-            274.5
-          ],
-          [
-            890.0,
-            302.0
-          ]
-        ],
-        [
-          [
-            587.5,
-            225.0
           ],
           [
             609.5,
-            258.0
+            241.5
           ],
           [
-            648.0,
-            280.0
-          ]
-        ],
-        [
+            653.5,
+            241.5
+          ],
+          [
+            692.0,
+            232.7
+          ],
           [
             736.0,
-            280.0
-          ],
-          [
-            769.0,
-            296.5
-          ],
-          [
-            791.0,
-            335.0
-          ],
-          [
-            791.0,
-            379.0
-          ],
-          [
-            802.0,
-            423.0
+            236.0
           ],
           [
             780.0,
-            467.0
+            241.5
+          ],
+          [
+            829.5,
+            237.1
+          ],
+          [
+            884.5,
+            242.6
           ]
         ],
         [
           [
-            554.5,
-            307.5
+            857.0,
+            249.75
           ],
           [
-            538.0,
-            340.5
+            813.0,
+            262.4
           ],
           [
-            527.0,
-            384.5
+            769.0,
+            282.75
+          ],
+          [
+            727.75,
+            310.25
+          ],
+          [
+            711.25,
+            329.5
+          ]
+        ],
+        [
+          [
+            716.75,
+            332.25
+          ],
+          [
+            733.25,
+            359.75
+          ],
+          [
+            748.1,
+            390.0
+          ],
+          [
+            749.75,
+            428.5
+          ],
+          [
+            738.75,
+            461.5
+          ]
+        ],
+        [
+          [
+            586.4,
+            396.6
+          ],
+          [
+            602.9,
+            379.0
+          ],
+          [
+            616.1,
+            364.7
+          ]
+        ],
+        [
+          [
+            650.2,
+            372.4
+          ],
+          [
+            660.1,
+            361.4
+          ]
+        ],
+        [
+          [
+            606.75,
+            429.6
+          ],
+          [
+            623.25,
+            462.6
+          ],
+          [
+            633.7,
+            495.6
+          ],
+          [
+            638.1,
+            527.5
           ]
         ]
       ],
       "rivers": [
         [
           [
-            560.0,
-            302.0
+            714.0,
+            236.0
           ],
           [
-            549.0,
-            346.0
+            686.5,
+            269.0
           ],
           [
-            549.0,
-            390.0
-          ],
-          [
-            554.5,
-            428.5
-          ],
-          [
-            582.0,
-            450.5
-          ],
-          [
-            604.0,
-            461.5
-          ]
-        ],
-        [
-          [
-            637.0,
+            648.0,
             307.5
           ],
           [
-            642.5,
-            351.5
+            609.5,
+            346.0
           ],
           [
-            637.0,
-            390.0
+            576.5,
+            395.5
           ],
           [
-            637.0,
-            412.0
-          ],
-          [
-            637.0,
-            428.5
-          ],
-          [
-            631.5,
+            554.5,
             439.5
           ],
           [
-            604.0,
-            461.5
+            535.25,
+            479.1
+          ],
+          [
+            507.2,
+            502.2
           ]
         ],
         [
           [
-            604.0,
-            461.5
+            551.75,
+            285.5
           ],
           [
-            609.5,
-            478.0
+            572.1,
+            321.25
           ],
           [
-            620.5,
-            494.5
+            583.1,
+            358.1
           ],
           [
-            626.0,
-            511.0
-          ],
-          [
-            604.0,
-            527.5
-          ],
-          [
-            565.5,
-            533.0
-          ],
-          [
-            538.273735,
-            525.542049
-          ],
-          [
-            538.091036,
-            525.747585
+            576.5,
+            395.5
           ]
         ],
         [
-          [
-            769.0,
-            324.0
-          ],
-          [
-            747.0,
-            373.5
-          ],
-          [
-            703.0,
-            417.5
-          ],
           [
             708.5,
-            483.5
+            307.5
           ],
           [
-            730.5,
-            533.0
+            700.8,
+            341.6
           ],
           [
-            769.0,
+            693.1,
+            374.6
+          ],
+          [
+            686.5,
+            406.5
+          ]
+        ],
+        [
+          [
+            626.0,
+            385.6
+          ],
+          [
+            650.75,
+            393.3
+          ],
+          [
+            671.1,
+            401.0
+          ],
+          [
+            686.5,
+            406.5
+          ]
+        ],
+        [
+          [
+            726.1,
+            362.5
+          ],
+          [
+            712.9,
+            386.7
+          ],
+          [
+            700.25,
+            401.0
+          ],
+          [
+            686.5,
+            406.5
+          ]
+        ],
+        [
+          [
+            686.5,
+            406.5
+          ],
+          [
+            695.3,
+            440.6
+          ],
+          [
+            698.6,
+            479.1
+          ],
+          [
+            695.3,
+            522.0
+          ],
+          [
+            692.0,
             566.0
           ]
         ],
         [
           [
-            807.5,
-            318.5
+            818.5,
+            280.0
           ],
           [
-            813.0,
-            357.0
+            846.0,
+            319.6
           ],
           [
-            813.0,
-            390.0
+            862.5,
+            363.6
           ],
           [
-            835.0,
-            423.0
+            866.9,
+            410.9
           ],
           [
-            824.0,
-            472.5
+            850.4,
+            450.5
           ],
           [
-            835.0,
-            533.0
+            818.5,
+            484.6
           ],
           [
-            824.0,
-            582.5
+            797.6,
+            520.9
+          ],
+          [
+            788.25,
+            548.4
           ]
         ],
         [
           [
             879.0,
+            307.5
+          ],
+          [
+            913.1,
+            321.8
+          ],
+          [
+            946.1,
             329.5
-          ],
-          [
-            912.0,
-            340.5
-          ],
-          [
-            972.5,
-            357.0
           ]
         ]
       ],
@@ -741,16 +1212,16 @@
           "id": "H1",
           "name": "Eagle's Nest",
           "position": [
-            791.935,
-            359.97
+            802.0,
+            285.5
           ]
         },
         {
           "id": "H2",
           "name": "Ilyrath",
           "position": [
-            906.5,
-            335.0
+            920.25,
+            357.0
           ]
         }
       ],
@@ -2153,7 +2624,7 @@
       }
     }
   ],
-  "source": "Uniform transforms of the current continent layouts; one shared geography, reconciled 2026-12-03.",
+  "source": "Uniform transforms of the current landmass layouts including The Vael’s 29 December 2026 geographic revision.",
   "relationships": [
     "Avarra west across a shallow channel and partly drowned Sedge Neck",
     "Serevain south beyond the estuary passage",
